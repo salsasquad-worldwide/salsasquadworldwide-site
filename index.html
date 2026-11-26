@@ -424,6 +424,10 @@ const VENUES = {
     about:"Med-spa rooftop hosting a salsa and wellness night."},
   bandshell:{name:"Miami Beach Bandshell",type:"event",area:"Miami Beach",addr:"7275 Collins Ave, Miami Beach, FL 33141",lat:25.8607,lon:-80.1207,src:"site",seen:"2026-11-19",ig:"miamibeachbandshell",
     about:"Open-air North Beach venue with free Miami Beach ¡Baila! salsa, bachata and merengue socials and ticketed Latin concerts. Schedule: miamibeachbandshell.com/events."},
+  ovivis:{name:"Ovivi’s Restaurant",type:"event",area:"Broward",addr:"3333 N University Dr, Hollywood, FL 33024",lat:26.0310,lon:-80.2497,src:"lookup",seen:"2026-11-25",
+    about:"Hollywood restaurant hosting a “Speak Easy for Salsa Dancing” night with a salsa lesson and live band.",note:"Pin placed near University Dr & Sheridan St; use Directions for the exact spot."},
+  laoficina:{name:"La Oficina Doral (Bar & Lounge)",type:"event",area:"Doral & West",addr:"10505 NW 112th Ave, Medley, FL 33178",lat:25.8660,lon:-80.3790,src:"lookup",seen:"2026-11-25",
+    about:"Bar and lounge in Medley hosting Sábados de Fiesta live salsa nights with The Latin Band.",note:"Pin is approximate (within a block or two); use Directions for the exact spot."},
   interconti:{name:"InterContinental Miami",type:"event",area:"Central Miami",addr:"100 Chopin Plaza, Miami, FL 33131",lat:25.7724,lon:-80.1855,src:"chat",
     about:"Downtown hotel with Salsa Nights by Salsa Lovers (live bands, lessons) a few times a year, and the Miami Salsa Congress every June. Details: icmiamihotel.com/salsa-nights."}
 };
@@ -451,8 +455,12 @@ const EVENTS = [
    details:"Free class 6 PM by Rafelito El Rumberito. Performance by The Collective (Salsa Kings). Free cover and parking, all ages."},
   {id:"rooftop",title:"Salsaholics Broward Rooftop",start:"2026-11-22T15:00",end:"2026-11-22T21:00",venue:"aloft",tag:"Pool party",
    details:"Free class 3 PM by Mel In Motion. DJ Mike Calderon & DJ Jean Pierre with live percussion. Free cover, valet $15. Bring a swimsuit."},
+  {id:"ovivi1125",title:"Salsa Adrian: Thanksgiving Eve Lesson + Live Band",start:"2026-11-25T20:00",venue:"ovivis",tag:"Live band",
+   details:"2-hour salsa lesson by Adrian 8–10 PM, then live band show at 10 PM. Social dancing, all levels. $10 cover. End time not posted. Reservations recommended (number on the organizer’s flyer)."},
   {id:"thanksgiving",title:"Salsaholics: Thanksgiving",start:"2026-11-28T21:00",venue:"dancearts",tag:"Social",
    details:"On2 workshop 9 PM by Edwin Alvarez. Shows by Matthew Clemente and Las Zabaleras. Salsa and bachata rooms. $20 pre-sale until Nov 27, $25 door."},
+  {id:"oficina1128",title:"Sábados de Fiesta: The Latin Band",start:"2026-11-28T21:00",venue:"laoficina",tag:"Live band",
+   details:"Live salsa, rumba and more with The Latin Band, from 9 PM. With Cantimpalo’s. Cover and end time not posted."},
   {id:"mundial",title:"El Mundial: USA National Final",start:"2026-12-11",end:"2026-12-12",allDay:true,venue:"vivo",tag:"Competition",
    details:"Two days of competition, workshops and night parties. Times not posted yet. Register at elmundial.dance."},
   {id:"nye",title:"Salsaholics New Year’s Eve",start:"2026-12-31",end:"2027-01-02",allDay:true,venue:"aloft",tag:"New Year’s",
@@ -515,7 +523,7 @@ const DJS = [
   {name:"DJ Jean Pierre",plays:"Salsaholics Broward Rooftop"},
   {name:"DJ Noel",plays:"Prestige Dance Company events"},
   {name:"DJ Gerson Oieda",plays:"El Maní Salsa"},
-  {name:"The Latin Band",ig:"thelatinbandofficial",plays:"Live band, El Maní Salsa"}
+  {name:"The Latin Band",ig:"thelatinbandofficial",plays:"Live band, El Maní Salsa, La Oficina Doral"}
 ];
 </script>
 <script>
