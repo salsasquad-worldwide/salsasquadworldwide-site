@@ -455,6 +455,10 @@ const EVENTS = [
    details:"Free class 6 PM by Rafelito El Rumberito. Performance by The Collective (Salsa Kings). Free cover and parking, all ages."},
   {id:"rooftop",title:"Salsaholics Broward Rooftop",start:"2026-11-22T15:00",end:"2026-11-22T21:00",venue:"aloft",tag:"Pool party",
    details:"Free class 3 PM by Mel In Motion. DJ Mike Calderon & DJ Jean Pierre with live percussion. Free cover, valet $15. Bring a swimsuit."},
+  {id:"lamesa1125",title:"Thanksgiving Eve Salsa at La Mesa",start:"2026-11-25T20:00",end:"2026-11-26T00:00",venue:"lamesa",tag:"Social",
+   details:"Wednesday party by Miami Salsa Scene, replacing Copper Blues this week. Salsa class by Mi Salsa, music by El Pequeño Leo. No cover."},
+  {id:"dania1125",title:"Thanksgiving Eve Latin Night at Dania",start:"2026-11-25T21:00",end:"2026-11-26T01:00",venue:"dania",tag:"Social",
+   details:"Moved from Thursday for Thanksgiving. Salsa class by Rene & Barbarita (BARE), music by DJ Charun. No cover."},
   {id:"ovivi1125",title:"SalsAdrian: Thanksgiving Eve Lesson + Live Band",start:"2026-11-25T20:00",venue:"ovivis",tag:"Live band",
    details:"2-hour salsa lesson by Adrian Ruiz of SalsAdrian (IG @salsadrian.miami) 8–10 PM, then live band show at 10 PM. Social dancing, all levels. $10 cover. End time not posted. Reservations recommended (number on the organizer’s flyer)."},
   {id:"thanksgiving",title:"Salsaholics: Thanksgiving",start:"2026-11-28T21:00",venue:"dancearts",tag:"Social",
@@ -477,9 +481,9 @@ const WEEKLY = [
   {title:"Bailemos Down South",days:[2],time:"7:30 – 11:00 PM",venue:"sandbar",how:"check",kind:"Social",details:"Free class 8 PM, no cover. Not reposted since July."},
   {title:"La Vuelta del Martes",days:[2],time:"9:30 PM – 12:00 AM",venue:"terraza",how:"sometimes",kind:"Social",details:"DJ Randy Santos. No cover."},
   {title:"Amor Bachata Wednesdays",days:[3],time:"7:00 PM – 1:00 AM",venue:"blackbox",how:"check",kind:"Class + social",details:"$15 social / $30 with class. Listed online for Nov 18, 25 and Dec 2, but the organizer’s Eventbrite shows nothing planned."},
-  {title:"Bachata Wednesdays",days:[3],time:"9:00 PM – 1:00 AM",venue:"copper",how:"weekly",kind:"Social",details:"Free bachata class at 9, then DJ Charun. No cover."},
-  {title:"Salsa Thursdays",days:[4],time:"9:00 PM – 1:00 AM",venue:"copper",how:"weekly",kind:"Social",details:"Free class 9:15 by Mi Salsa. No cover, 21+."},
-  {title:"Latin Thursdays",days:[4],time:"9:00 PM – 1:00 AM",venue:"dania",how:"weekly",kind:"Social",details:"Free class 9:15 by BARE. No cover, 21+."},
+  {title:"Bachata Wednesdays",days:[3],time:"9:00 PM – 1:00 AM",venue:"copper",how:"weekly",kind:"Social",off:["2026-11-25"],details:"Free bachata class at 9, then DJ Charun. No cover. Off Nov 25 (Thanksgiving week)."},
+  {title:"Salsa Thursdays",days:[4],time:"9:00 PM – 1:00 AM",venue:"copper",how:"weekly",kind:"Social",off:["2026-11-26"],details:"Free class 9:15 by Mi Salsa. No cover, 21+. Off Nov 26 (Thanksgiving)."},
+  {title:"Latin Thursdays",days:[4],time:"9:00 PM – 1:00 AM",venue:"dania",how:"weekly",kind:"Social",off:["2026-11-26"],details:"Free class 9:15 by BARE. No cover, 21+. Off Nov 26 (Thanksgiving); moved to Wed Nov 25."},
   {title:"La Terraza de la Salsa",days:[4],time:"9:30 PM – 1:00 AM",venue:"tucandela",how:"weekly",kind:"Social",details:"DJ Randy Santos. No cover, free margaritas for ladies."},
   {title:"Live salsa: The Latin Band",days:[4],time:"8:00 PM – late",venue:"elmani",how:"sometimes",kind:"Live band",details:"Band starts around 10:30. Free entry."},
   {title:"Bailamos Fridays",days:[5],time:"9:00 PM – 1:00 AM",venue:"casarubia",how:"weekly",kind:"Social",details:"Free class at 9, free cover."},
@@ -592,6 +596,8 @@ for(const v of Object.values(DATA.miami.VENUES))v.seen=v.seen||"2026-11-12";
 Object.assign(DATA.miami.VENUES.sandbar,{seen:"2026-07"});Object.assign(DATA.miami.VENUES.flavor,{seen:"2026-11-13"});Object.assign(DATA.miami.VENUES.interconti,{seen:"2026-11-13"});Object.assign(DATA.miami.VENUES.blackbox,{seen:"2026-09"});
 // From the Nov 12–18 chat export
 Object.assign(DATA.miami.VENUES.copper,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.dania,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.tucandela,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.salsadrian,{seen:"2026-11-25"});Object.assign(DATA.miami.VENUES.vivo,{seen:"2026-11-13"});Object.assign(DATA.miami.VENUES.cam,{seen:"2026-11-14"});Object.assign(DATA.miami.VENUES.lamesa,{seen:"2026-11-15"});
+// Miami Salsa Scene IG post, Nov 25 (Thanksgiving week changes)
+Object.assign(DATA.miami.VENUES.copper,{seen:"2026-11-25"});Object.assign(DATA.miami.VENUES.dania,{seen:"2026-11-25"});Object.assign(DATA.miami.VENUES.lamesa,{seen:"2026-11-25"});
 // New York data. Researched Nov 13, 2026 from public listings and venue/organizer websites.
 // src: "site" = confirmed on the venue's or organizer's own website; "check" = public listings only, not yet confirmed.
 // seen: date the listing was last seen or confirmed. Pins are placed from street addresses and may be off by a block.
@@ -1184,7 +1190,7 @@ function enterRegion(r){
 
 // ---------- calendar ----------
 function specialsOn(d){return D.EVENTS.filter(e=>{const s=day0(parse(e.start)),en=e.allDay&&e.end?day0(parse(e.end)):s;return d>=s&&d<=en})}
-function weeklyOn(d,how){return D.WEEKLY.filter(w=>w.days.includes(d.getDay())&&(how?how.includes(w.how):true))}
+function weeklyOn(d,how){const k=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;return D.WEEKLY.filter(w=>w.days.includes(d.getDay())&&!(w.off&&w.off.includes(k))&&(how?how.includes(w.how):true))}
 function renderGrid(){
   $("mtitle").textContent=`${MONL[cur.getMonth()]} ${cur.getFullYear()}`;
   $("prev").disabled=cur<=first;$("next").disabled=cur>=last;
