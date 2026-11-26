@@ -379,7 +379,7 @@ const AREAS = ["Kendall & South","Doral & West","Central Miami","Miami Beach","N
 const VENUES = {
   // Dance schools & studios
   salsadrian:{name:"SalsAdrian",type:"school",area:"Kendall & South",addr:"Near SW 40th St & SW 127th Ave, Miami",lat:25.7308,lon:-80.3996,src:"check",ig:"salsadrian.miami",
-    about:"Adrian Ruiz’s salsa school: casino (Cuban) and on1 line classes, a performance team and studio socials.",
+    about:"Adrian Ruiz’s salsa school: casino (Cuban) and on1 line classes, a performance team and studio socials. Adrian also teaches at special events, like Thanksgiving Eve at Ovivi’s in Hollywood.",
     note:"Approximate pin. Exact address not posted in the chat."},
   flavor:{name:"Flavor Factory Dance",type:"school",area:"North Miami & Aventura",addr:"2004 NE 164th St, North Miami Beach, FL 33162",lat:25.9271,lon:-80.1598,src:"chat",
     about:"Dance studio with Friday socials: class at 9 PM, then social dancing and shows (Mel In Motion’s Hora Loca sets)."},
@@ -425,7 +425,7 @@ const VENUES = {
   bandshell:{name:"Miami Beach Bandshell",type:"event",area:"Miami Beach",addr:"7275 Collins Ave, Miami Beach, FL 33141",lat:25.8607,lon:-80.1207,src:"site",seen:"2026-11-19",ig:"miamibeachbandshell",
     about:"Open-air North Beach venue with free Miami Beach ¡Baila! salsa, bachata and merengue socials and ticketed Latin concerts. Schedule: miamibeachbandshell.com/events."},
   ovivis:{name:"Ovivi’s Restaurant",type:"event",area:"Broward",addr:"3333 N University Dr, Hollywood, FL 33024",lat:26.0310,lon:-80.2497,src:"lookup",seen:"2026-11-25",
-    about:"Hollywood restaurant hosting a “Speak Easy for Salsa Dancing” night with a salsa lesson and live band.",note:"Pin placed near University Dr & Sheridan St; use Directions for the exact spot."},
+    about:"Hollywood restaurant hosting a “Speak Easy for Salsa Dancing” night with a SalsAdrian salsa lesson and live band.",note:"Pin placed near University Dr & Sheridan St; use Directions for the exact spot."},
   laoficina:{name:"La Oficina Doral (Bar & Lounge)",type:"event",area:"Doral & West",addr:"10505 NW 112th Ave, Medley, FL 33178",lat:25.8660,lon:-80.3790,src:"lookup",seen:"2026-11-25",
     about:"Bar and lounge in Medley hosting Sábados de Fiesta live salsa nights with The Latin Band.",note:"Pin is approximate (within a block or two); use Directions for the exact spot."},
   interconti:{name:"InterContinental Miami",type:"event",area:"Central Miami",addr:"100 Chopin Plaza, Miami, FL 33131",lat:25.7724,lon:-80.1855,src:"chat",
@@ -455,8 +455,8 @@ const EVENTS = [
    details:"Free class 6 PM by Rafelito El Rumberito. Performance by The Collective (Salsa Kings). Free cover and parking, all ages."},
   {id:"rooftop",title:"Salsaholics Broward Rooftop",start:"2026-11-22T15:00",end:"2026-11-22T21:00",venue:"aloft",tag:"Pool party",
    details:"Free class 3 PM by Mel In Motion. DJ Mike Calderon & DJ Jean Pierre with live percussion. Free cover, valet $15. Bring a swimsuit."},
-  {id:"ovivi1125",title:"Salsa Adrian: Thanksgiving Eve Lesson + Live Band",start:"2026-11-25T20:00",venue:"ovivis",tag:"Live band",
-   details:"2-hour salsa lesson by Adrian 8–10 PM, then live band show at 10 PM. Social dancing, all levels. $10 cover. End time not posted. Reservations recommended (number on the organizer’s flyer)."},
+  {id:"ovivi1125",title:"SalsAdrian: Thanksgiving Eve Lesson + Live Band",start:"2026-11-25T20:00",venue:"ovivis",tag:"Live band",
+   details:"2-hour salsa lesson by Adrian Ruiz of SalsAdrian (IG @salsadrian.miami) 8–10 PM, then live band show at 10 PM. Social dancing, all levels. $10 cover. End time not posted. Reservations recommended (number on the organizer’s flyer)."},
   {id:"thanksgiving",title:"Salsaholics: Thanksgiving",start:"2026-11-28T21:00",venue:"dancearts",tag:"Social",
    details:"On2 workshop 9 PM by Edwin Alvarez. Shows by Matthew Clemente and Las Zabaleras. Salsa and bachata rooms. $20 pre-sale until Nov 27, $25 door."},
   {id:"oficina1128",title:"Sábados de Fiesta: The Latin Band",start:"2026-11-28T21:00",venue:"laoficina",tag:"Live band",
@@ -591,7 +591,7 @@ const DATA={miami:{AREAS,VENUES,EVENTS,WEEKLY,UNMAPPED_SCHOOLS,DJS}};
 for(const v of Object.values(DATA.miami.VENUES))v.seen=v.seen||"2026-11-12";
 Object.assign(DATA.miami.VENUES.sandbar,{seen:"2026-07"});Object.assign(DATA.miami.VENUES.flavor,{seen:"2026-11-13"});Object.assign(DATA.miami.VENUES.interconti,{seen:"2026-11-13"});Object.assign(DATA.miami.VENUES.blackbox,{seen:"2026-09"});
 // From the Nov 12–18 chat export
-Object.assign(DATA.miami.VENUES.copper,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.dania,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.tucandela,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.salsadrian,{seen:"2026-11-13"});Object.assign(DATA.miami.VENUES.vivo,{seen:"2026-11-13"});Object.assign(DATA.miami.VENUES.cam,{seen:"2026-11-14"});Object.assign(DATA.miami.VENUES.lamesa,{seen:"2026-11-15"});
+Object.assign(DATA.miami.VENUES.copper,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.dania,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.tucandela,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.salsadrian,{seen:"2026-11-25"});Object.assign(DATA.miami.VENUES.vivo,{seen:"2026-11-13"});Object.assign(DATA.miami.VENUES.cam,{seen:"2026-11-14"});Object.assign(DATA.miami.VENUES.lamesa,{seen:"2026-11-15"});
 // New York data. Researched Nov 13, 2026 from public listings and venue/organizer websites.
 // src: "site" = confirmed on the venue's or organizer's own website; "check" = public listings only, not yet confirmed.
 // seen: date the listing was last seen or confirmed. Pins are placed from street addresses and may be off by a block.
