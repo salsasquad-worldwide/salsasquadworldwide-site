@@ -428,8 +428,12 @@ const VENUES = {
     about:"Hollywood restaurant hosting a “Speak Easy for Salsa Dancing” night with a SalsAdrian salsa lesson and live band.",note:"Pin placed near University Dr & Sheridan St; use Directions for the exact spot."},
   laoficina:{name:"La Oficina Doral (Bar & Lounge)",type:"event",area:"Doral & West",addr:"10505 NW 112th Ave, Medley, FL 33178",lat:25.8660,lon:-80.3790,src:"lookup",seen:"2026-11-25",
     about:"Bar and lounge in Medley hosting Sábados de Fiesta live salsa nights with The Latin Band.",note:"Pin is approximate (within a block or two); use Directions for the exact spot."},
+  kubacabana:{name:"Kuba Cabana Doral",type:"event",area:"Doral & West",addr:"3450 NW 83rd Ave, Doral, FL 33122 (CityPlace Doral)",lat:25.8073,lon:-80.3320,src:"chat",seen:"2026-12-02",
+    about:"Cuban restaurant at CityPlace Doral (same complex as Copper Blues). Hosting El Domingazo’s 2-year anniversary party."},
+  goldcoast:{name:"Goldcoast Ballroom",type:"event",area:"Broward",addr:"1415 Lyons Rd, Coconut Creek, FL 33063",lat:26.2470,lon:-80.2000,src:"site",seen:"2026-12-02",
+    about:"Coconut Creek ballroom. Boca Latin Dance Studio (BLDS) holds a monthly salsa and bachata social here on the first Friday (per goldcoastballroom.com).",note:"Pin is approximate; use Directions for the exact spot."},
   interconti:{name:"InterContinental Miami",type:"event",area:"Central Miami",addr:"100 Chopin Plaza, Miami, FL 33131",lat:25.7724,lon:-80.1855,src:"chat",
-    about:"Downtown hotel with Salsa Nights by Salsa Lovers (live bands, lessons) a few times a year, and the Miami Salsa Congress every June. Details: icmiamihotel.com/salsa-nights."}
+    about:"Downtown hotel with Salsa Nights by Salsa Lovers (live bands, lessons) a few times a year. Details: icmiamihotel.com/salsa-nights."}
 };
 
 const EVENTS = [
@@ -467,8 +471,15 @@ const EVENTS = [
    details:"Live salsa, rumba and more with The Latin Band, from 9 PM. With Cantimpalo’s. Cover and end time not posted."},
   {id:"mundial",title:"El Mundial: USA National Final",start:"2026-12-11",end:"2026-12-12",allDay:true,venue:"vivo",tag:"Competition",
    details:"Two days of competition, workshops and night parties. Times not posted yet. Register at elmundial.dance."},
+  {id:"blds1204",title:"BLDS Anniversary Party",start:"2026-12-04T20:30",venue:"goldcoast",tag:"Social",
+   details:"Boca Latin Dance Studio’s anniversary: salsa class 8:30 PM by BLDS instructors, performances and social dancing, music by DJ Mike Calderon. $25 cover, free parking. End time not posted."},
+  {id:"domingazo1206",title:"El Domingazo: 2-Year Anniversary",start:"2026-12-06T19:00",end:"2026-12-06T23:30",venue:"kubacabana",tag:"Social",
+   details:"Salsa, bachata, merengue and more with DJ Pekeno Leo. Free cover, happy hour 7–9 PM. Dress code: 305."},
   {id:"nye",title:"Salsaholics New Year’s Eve",start:"2026-12-31",end:"2027-01-02",allDay:true,venue:"aloft",tag:"New Year’s",
-   details:"Rooftop dancing, live music, pool parties and fireworks, 9 PM–3 AM. Pass $40 pre-sale / $60 door; Jan 1 pool pass $25."},
+   details:"Dec 31: rooftop party 9 PM–3 AM with fireworks and a midnight champagne toast; pass $40 pre-sale / $60 door. Jan 1: Zumba 1 PM (Marisol Rivera), pool party from 2 PM until 3 AM; $25 cover. DJs Mike Calderon, Compay and Jean Pierre, live congas and timbales, bachata room by Pantea Hearts. Hotel rooms $249/night; a room + 2 passes gets 2 free Jan 1 passes. Tickets at miamisalsaevents.com."},
+  {id:"msc2027",title:"Miami Salsa Congress 2027",start:"2027-07-21",end:"2027-07-26",allDay:true,venue:null,tag:"Congress",
+   where:"Miami (venue: see MiamiSalsaCongress.com)",
+   details:"Six days of workshops, shows and night parties. Passes went from $199 to $219 in December. Tickets at MiamiSalsaCongress.com."},
   {id:"cruise",title:"Salsa Cruise 2027",start:"2027-01-25",end:"2027-01-29",allDay:true,venue:null,tag:"Trip",
    where:"Norwegian Jewel, Miami to Cozumel",
    details:"Dancing on board all week. Booking contact posted in the chat: code Zoraida B., 877-405-4277."}
@@ -486,7 +497,7 @@ const WEEKLY = [
   {title:"Latin Thursdays",days:[4],time:"9:00 PM – 1:00 AM",venue:"dania",how:"weekly",kind:"Social",off:["2026-11-26"],details:"Free class 9:15 by BARE. No cover, 21+. Off Nov 26 (Thanksgiving); moved to Wed Nov 25."},
   {title:"La Terraza de la Salsa",days:[4],time:"9:30 PM – 1:00 AM",venue:"tucandela",how:"weekly",kind:"Social",details:"DJ Randy Santos. No cover, free margaritas for ladies."},
   {title:"Live salsa: The Latin Band",days:[4],time:"8:00 PM – late",venue:"elmani",how:"sometimes",kind:"Live band",details:"Band starts around 10:30. Free entry."},
-  {title:"Bailamos Fridays",days:[5],time:"9:00 PM – 1:00 AM",venue:"casarubia",how:"weekly",kind:"Social",details:"Free class at 9, free cover."},
+  {title:"Bailamos Fridays",days:[5],time:"9:00 PM – 1:00 AM",venue:"casarubia",how:"weekly",kind:"Social",details:"Free class at 9, free cover. Nov 27: class by Carlos Saoco, music by DJ Compay."},
   {title:"Friday social",days:[5],time:"9:00 PM – late",venue:"flavor",how:"weekly",kind:"Class + social",details:"Class at 9, shows later. Confirmed by Luke, Nov 13."},
   {title:"Vivo Saturdays",days:[6],time:"9:00 PM – 2:00 AM",venue:"vivo",how:"sometimes",kind:"Social",details:"Free class 9 PM by Dame Salsa."},
   {title:"Timbero Sundays",days:[0],time:"8:00 PM – 12:00 AM",venue:"lamesa",how:"weekly",kind:"Social",details:"Free class 8 PM by Salsa Fina. Free cover and parking, 18+."},
@@ -495,7 +506,7 @@ const WEEKLY = [
 
 // Schools/teachers from the chat with no confirmed location yet
 const UNMAPPED_SCHOOLS = [
-  {name:"Rumbón Latin Party",about:"Ran the Sunday Domingazo at El Maní for two years; it ended Nov 15. They say a new Sunday home is coming soon."},
+  {name:"Rumbón Latin Party",about:"Ran the Sunday Domingazo at El Maní for two years; it ended there Nov 15. El Domingazo’s 2-year anniversary is Sun Dec 6 at Kuba Cabana Doral; no new weekly home announced yet."},
   {name:"Salsa Ninja Dance Social",about:"Broward salsa social recommended by DJ Mike Calderon (venue not posted in the chat)."},
   {name:"Salsa In Miami",about:"Miami salsa socials, like the Friendsgiving Edition on Nov 13 (venue not posted in the chat)."},
   {name:"Salsa Onyx",about:"Themed salsa parties with DJ Charun, like the Safari Party on Nov 13 (venue not posted in the chat)."},
@@ -517,13 +528,13 @@ const UNMAPPED_SCHOOLS = [
 
 const DJS = [
   {name:"DJ Charun",ig:"jorgecharun",plays:"Copper Blues, Vivo, La Mesa Kendall, Casa La Rubia, CAM socials"},
-  {name:"DJ Mike Calderon",ig:"miamisalsaevents",plays:"Salsaholics (DanceArts, Aloft rooftop, Starpoint WPB), DanceCrush"},
+  {name:"DJ Mike Calderon",ig:"miamisalsaevents",plays:"Salsaholics (DanceArts, Aloft rooftop, Starpoint WPB), DanceCrush, Goldcoast Ballroom (BLDS)"},
   {name:"DJ Randy Santos",plays:"Tucandela Kendall, La Terraza de Doral, Buenos Muchachos, La Mesa Kendall"},
   {name:"DJ Dachay",plays:"Copper Blues, Vivo, La Mesa Kendall"},
   {name:"DJ Ivan",plays:"Copper Blues, Vivo"},
   {name:"DJ Pablo",plays:"Dania Casino, Casa La Rubia"},
   {name:"DJ Fredo",plays:"La Mesa Kendall"},
-  {name:"DJ Compay",plays:"Salsaholics, Dania Casino (also spelled Compai)"},
+  {name:"DJ Compay",plays:"Salsaholics, Dania Casino, Casa La Rubia (also spelled Compai)"},
   {name:"DJ Jean Pierre",plays:"Salsaholics Broward Rooftop"},
   {name:"DJ Noel",plays:"Prestige Dance Company events"},
   {name:"DJ Gerson Oieda",plays:"El Maní Salsa"},
@@ -598,6 +609,8 @@ Object.assign(DATA.miami.VENUES.sandbar,{seen:"2026-07"});Object.assign(DATA.mia
 Object.assign(DATA.miami.VENUES.copper,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.dania,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.tucandela,{seen:"2026-11-12"});Object.assign(DATA.miami.VENUES.salsadrian,{seen:"2026-11-25"});Object.assign(DATA.miami.VENUES.vivo,{seen:"2026-11-13"});Object.assign(DATA.miami.VENUES.cam,{seen:"2026-11-14"});Object.assign(DATA.miami.VENUES.lamesa,{seen:"2026-11-15"});
 // Miami Salsa Scene IG post, Nov 25 (Thanksgiving week changes)
 Object.assign(DATA.miami.VENUES.copper,{seen:"2026-11-25"});Object.assign(DATA.miami.VENUES.dania,{seen:"2026-11-25"});Object.assign(DATA.miami.VENUES.lamesa,{seen:"2026-11-25"});
+// From the Nov 23 – Dec 2 chat export
+Object.assign(DATA.miami.VENUES.tucandela,{seen:"2026-11-23"});Object.assign(DATA.miami.VENUES.casarubia,{seen:"2026-11-27"});Object.assign(DATA.miami.VENUES.vivo,{seen:"2026-11-27"});Object.assign(DATA.miami.VENUES.dancearts,{seen:"2026-11-27"});Object.assign(DATA.miami.VENUES.lamesa,{seen:"2026-11-29"});Object.assign(DATA.miami.VENUES.aloft,{seen:"2026-11-30"});Object.assign(DATA.miami.VENUES.salsadrian,{seen:"2026-12-01"});
 // New York data. Researched Nov 13, 2026 from public listings and venue/organizer websites.
 // src: "site" = confirmed on the venue's or organizer's own website; "check" = public listings only, not yet confirmed.
 // seen: date the listing was last seen or confirmed. Pins are placed from street addresses and may be off by a block.
