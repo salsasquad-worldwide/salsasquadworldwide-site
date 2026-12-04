@@ -1260,10 +1260,9 @@ const areaSel=$("area");
 function visible(v){return (filter==="all"||v.type===filter)&&(!area||v.area===area)}
 function initMap(){
   if(map||typeof L==="undefined")return;
-  map=L.map("map",{scrollWheelZoom:false,minZoom:R.minZoom||9,maxZoom:18,maxBounds:R.bounds,tap:true});
-  const root=document.documentElement,dark=root.dataset.theme==="dark"||(root.dataset.theme!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches);
-  const live=L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dark?"dark_all":"rastertiles/voyager"}/{z}/{x}/{y}{r}.png`,{subdomains:"abcd",minZoom:R.minZoom||9,maxZoom:18,
-    attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors © <a href="https://carto.com/attributions">CARTO</a>'}).addTo(map);
+  map=L.map("map",{scrollWheelZoom:false,minZoom:R.minZoom||9,maxZoom:19,maxBounds:R.bounds,tap:true});
+  const live=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{minZoom:R.minZoom||9,maxZoom:19,
+    attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
   // If the live map can't load (offline, blocked), fall back to the simple outline drawn from the page data.
   let tileFails=0,outlined=false;
   const outline=()=>{if(outlined)return;outlined=true;
