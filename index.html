@@ -432,8 +432,32 @@ const VENUES = {
     about:"Cuban restaurant at CityPlace Doral (same complex as Copper Blues). Hosting El Domingazo’s 2-year anniversary party."},
   goldcoast:{name:"Goldcoast Ballroom",type:"event",area:"Broward",addr:"1415 Lyons Rd, Coconut Creek, FL 33063",lat:26.2470,lon:-80.2000,src:"site",seen:"2026-12-02",
     about:"Coconut Creek ballroom. Boca Latin Dance Studio (BLDS) holds a monthly salsa and bachata social here on the first Friday (per goldcoastballroom.com).",note:"Pin is approximate; use Directions for the exact spot."},
-  interconti:{name:"InterContinental Miami",type:"event",area:"Central Miami",addr:"100 Chopin Plaza, Miami, FL 33131",lat:25.7724,lon:-80.1855,src:"chat",
-    about:"Downtown hotel with Salsa Nights by Salsa Lovers (live bands, lessons) a few times a year. Details: icmiamihotel.com/salsa-nights."}
+  interconti:{name:"InterContinental Miami",type:"event",area:"Central Miami",addr:"100 Chopin Plaza, Miami, FL 33131",lat:25.7724,lon:-80.1855,src:"chat",seen:"2026-11-13",
+    about:"Downtown hotel with Salsa Nights by Salsa Lovers (live bands, lessons) a few times a year. Details: icmiamihotel.com/salsa-nights. Salsa Nights at InterContinental Miami: once a month, date varies."},
+  zeyzeymiamizak:{name:"ZeyZey Miami (Zaku Stage)",type:"night",area:"Central Miami",addr:"353 NE 61st St, Miami, FL 33137",lat:25.8325,lon:-80.1891,src:"site",seen:"2026-12-09",
+    about:"Styles: Other Latin, Salsa. Salsa Z: once a month, date varies (see dated events below)."},
+  ranchookeechob:{name:"Rancho Okeechobee",type:"event",area:"Doral & West",addr:"17015 West Okeechobee Road, Hialeah, FL 33018",lat:25.927,lon:-80.4206,src:"site",seen:"2026-12-04",
+    about:"Styles: Bachata, Other Latin, Salsa."},
+  brickellarchal:{name:"Brickell Arch, a Luxury Collection Hotel (25th floor)",type:"event",area:"Central Miami",addr:"1395 Brickell Avenue, Miami, FL 33131",lat:25.7604,lon:-80.1921,src:"site",seen:"2026-12-04",
+    about:"Styles: Other Latin, Salsa."},
+  elpatiowynwood:{name:"El Patio Wynwood",type:"night",area:"Central Miami",addr:"167 NW 23rd St, Miami, FL 33127",lat:25.7992,lon:-80.1982,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Merengue."},
+  mangostropical:{name:"Mango’s Tropical Cafe South Beach",type:"night",area:"Miami Beach",addr:"900 Ocean Dr, Miami Beach, FL 33139",lat:25.7792,lon:-80.131,src:"site",seen:"2026-12-09",
+    about:"Latin music most nights."},
+  dyclandancestu:{name:"Dy.Clan Dance Studios",type:"school",area:"Kendall & South",addr:"12751 SW 42nd St, Miami, FL 33175",lat:25.7297,lon:-80.4002,src:"site",seen:"2026-12-05",
+    about:"Dance classes (Salsa)."},
+  miamielkslodge:{name:"Miami Elks Lodge #948",type:"school",area:"Kendall & South",addr:"10301 SW 72nd St, Miami, FL 33173",lat:25.7013,lon:-80.3604,src:"site",seen:"2026-12-05",
+    about:"Dance classes (Salsa)."},
+  banyanbowlatpi:{name:"Banyan Bowl at Pinecrest Gardens",type:"event",area:"Kendall & South",addr:"11000 Red Road, Pinecrest, FL 33156",lat:25.6685,lon:-80.2842,src:"site",seen:"2026-12-09",
+    about:"Styles: Salsa."},
+  poweraccessmai:{name:"Power Access Main Stage, Lincoln Road",type:"event",area:"Miami Beach",addr:"1100 Lincoln Road Mall, Miami Beach, FL 33139",lat:25.7904,lon:-80.14,src:"site",seen:"2026-12-09",
+    about:"Styles: Salsa."},
+  eltiestocafe:{name:"El Tiesto Cafe",type:"event",area:"Broward",addr:"210 SW 2nd Ave, Fort Lauderdale, FL 33301",lat:26.1203,lon:-80.1456,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata."},
+  sunsetclubroof:{name:"Sunset Club Rooftop Bar & Lounge, Costa Resort",type:"event",area:"North Miami & Aventura",addr:"777 N Ocean Dr, Hollywood, FL 33019",lat:26.0168,lon:-80.1171,src:"site",seen:"2026-12-09",
+    about:"Styles: Salsa."},
+  powerumba:{name:"PoweRumba",type:"night",area:"Miami Beach",addr:"16117 Biscayne Blvd, North Miami Beach, FL 33160",lat:25.9237,lon:-80.1544,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa."}
 };
 
 const EVENTS = [
@@ -475,14 +499,28 @@ const EVENTS = [
    details:"Boca Latin Dance Studio’s anniversary: salsa class 8:30 PM by BLDS instructors, performances and social dancing, music by DJ Mike Calderon. $25 cover, free parking. End time not posted."},
   {id:"domingazo1206",title:"El Domingazo: 2-Year Anniversary",start:"2026-12-06T19:00",end:"2026-12-06T23:30",venue:"kubacabana",tag:"Social",
    details:"Salsa, bachata, merengue and more with DJ Pekeno Leo. Free cover, happy hour 7–9 PM. Dress code: 305."},
-  {id:"nye",title:"Salsaholics New Year’s Eve",start:"2026-12-31",end:"2027-01-02",allDay:true,venue:"aloft",tag:"New Year’s",
-   details:"Dec 31: rooftop party 9 PM–3 AM with fireworks and a midnight champagne toast; pass $40 pre-sale / $60 door. Jan 1: Zumba 1 PM (Marisol Rivera), pool party from 2 PM until 3 AM; $25 cover. DJs Mike Calderon, Compay and Jean Pierre, live congas and timbales, bachata room by Pantea Hearts. Hotel rooms $249/night; a room + 2 passes gets 2 free Jan 1 passes. Tickets at miamisalsaevents.com."},
   {id:"msc2027",title:"Miami Salsa Congress 2027",start:"2027-07-21",end:"2027-07-26",allDay:true,venue:null,tag:"Congress",
    where:"Miami (venue: see MiamiSalsaCongress.com)",
    details:"Six days of workshops, shows and night parties. Passes went from $199 to $219 in December. Tickets at MiamiSalsaCongress.com."},
   {id:"cruise",title:"Salsa Cruise 2027",start:"2027-01-25",end:"2027-01-29",allDay:true,venue:null,tag:"Trip",
    where:"Norwegian Jewel, Miami to Cozumel",
-   details:"Dancing on board all week. Booking contact posted in the chat: code Zoraida B., 877-405-4277."}
+   details:"Dancing on board all week. Booking contact posted in the chat: code Zoraida B., 877-405-4277."},
+  {id:"nochedivin1211",title:"Noche Divina Salsa Bachata: Holiday Edition (Pablo’s Bday Bash)",start:"2026-12-11",allDay:true,venue:"powerumba",tag:"Social",details:"By Noche Divina. Styles: Salsa, Bachata. Price: $25 door, $15 before 9 PM (no presale). Time not posted."},
+  {id:"unpartydeb1213",title:"Un Party De Bachata USA Tour: Fort Lauderdale",start:"2026-12-13T13:00",end:"2026-12-13T20:00",venue:"eltiestocafe",tag:"Social",details:"1:00 PM - 8:00 PM (show 5:30-6 PM). By SPECIAL EVENTS (Eventbrite organizer). Styles: Bachata."},
+  {id:"salsasunse1213",title:"Salsa & Sunset Rooftop Party",start:"2026-12-13T15:00",end:"2026-12-13T20:00",venue:"sunsetclubroof",tag:"Social",details:"3:00 PM - 8:00 PM. By Kimberly Dance. Styles: Salsa. Price: Free entry with food or drink purchase (entry not guaranteed)."},
+  {id:"naughtyorn1218",title:"Naughty or Nice Christmas Party",start:"2026-12-18T21:30",end:"2026-12-19T02:00",venue:"ranchookeechob",tag:"Social",details:"9:30 PM - 2:00 AM. By Dame Salsa. Styles: Salsa, Bachata, Other Latin. Price: From $25."},
+  {id:"salsaz1219",title:"Salsa Z",start:"2026-12-19T19:00",venue:"zeyzeymiamizak",tag:"Social",details:"7:00 PM. By Salsa Z. Styles: Salsa. Price: $18.95."},
+  {id:"orquestala1219",title:"Orquesta La Oferta Honors El Gran Combo de Puerto Rico (concert)",start:"2026-12-19T20:00",end:"2026-12-19T22:00",venue:"banyanbowlatpi",tag:"Live band",details:"8:00 PM - 10:00 PM. Styles: Salsa. Price: Level A $55-60, Level B $45-50 (incl. $5 fee)."},
+  {id:"daymarocen1219",title:"Daymé Arocena: La Última Rumba (concert)",start:"2026-12-19T21:00",venue:"zeyzeymiamizak",tag:"Live band",details:"9:00 PM. By Salsa Z (presenter). Styles: Other Latin. Price: $29.25 - $52.85."},
+  {id:"newyearsev1231",title:"New Year’s Eve Party at Ball & Chain",start:"2026-12-31T20:00",end:"2027-01-01T02:00",venue:"ballchain",tag:"New Year’s",details:"8:00 PM - 2:00 AM. Styles: Salsa. Price: Free general admission with RSVP; VIP packages available."},
+  {id:"havanaafte1231",title:"Havana After Dark: A New Year’s Eve Affair",start:"2026-12-31T20:00",end:"2027-01-01T00:15",venue:"brickellarchal",tag:"New Year’s",details:"8:00 PM - 12:15 AM. By Brickell Arch Hotel. Styles: Salsa, Other Latin. Price: $198 ($148 with non-alcoholic drinks); food and drinks included."},
+  {id:"salsaholic1231",title:"Salsaholics New Year’s Eve Experience",start:"2026-12-31T21:00",end:"2027-01-01T03:00",venue:"aloft",tag:"New Year’s",details:"Dec 31 9 PM - 3 AM; Jan 1 1 PM - 3 AM (pool party from 2 PM). By Salsaholics / Miami Salsa Events. Styles: Salsa, Bachata, Other Latin. Price: $40 presale / $60 door; Jan 1 pool party pass $25."},
+  {id:"nochedivin0108",title:"Noche Divina Salsa Bachata Social",start:"2027-01-08",allDay:true,venue:"powerumba",tag:"Social",details:"By Noche Divina. Styles: Salsa, Bachata. Time not posted."},
+  {id:"salsanight0108",title:"Salsa Nights at InterContinental Miami",start:"2027-01-08T21:00",end:"2027-01-09T02:00",venue:"interconti",tag:"Social",details:"9 PM - 2 AM. By InterContinental Miami (lessons by Salsa Lovers). Styles: Salsa."},
+  {id:"melinahers0117",title:"Melina & Her Salsa Orchestra (South Beach Jazz Festival)",start:"2027-01-17T16:30",venue:"poweraccessmai",tag:"Festival",details:"4:30 PM (end 5:15 or 5:45 PM; page conflicts). Styles: Salsa. Price: Free."},
+  {id:"salsanight0205",title:"Salsa Nights at InterContinental Miami",start:"2027-02-05T21:00",end:"2027-02-06T02:00",venue:"interconti",tag:"Social",details:"9 PM - 2 AM. By InterContinental Miami (lessons by Salsa Lovers). Styles: Salsa."},
+  {id:"nochedivin0212",title:"Noche Divina Salsa Bachata Social",start:"2027-02-12",allDay:true,venue:"powerumba",tag:"Social",details:"Monthly edition (second friday of the month). By Noche Divina. Styles: Salsa, Bachata. Time not posted."},
+  {id:"nochedivin0312",title:"Noche Divina Salsa Bachata Social",start:"2027-03-12",allDay:true,venue:"powerumba",tag:"Social",details:"Monthly edition (second friday of the month). By Noche Divina. Styles: Salsa, Bachata. Time not posted."}
 ];
 
 // how: "weekly" | "sometimes" | "check" (weekly but not reposted lately)
@@ -493,7 +531,6 @@ const WEEKLY = [
   {title:"La Vuelta del Martes",days:[2],time:"9:30 PM – 12:00 AM",venue:"terraza",how:"sometimes",kind:"Social",details:"DJ Randy Santos. No cover."},
   {title:"Amor Bachata Wednesdays",days:[3],time:"7:00 PM – 1:00 AM",venue:"blackbox",how:"check",kind:"Class + social",details:"$15 social / $30 with class. Listed online for Nov 18, 25 and Dec 2, but the organizer’s Eventbrite shows nothing planned."},
   {title:"Bachata Wednesdays",days:[3],time:"9:00 PM – 1:00 AM",venue:"copper",how:"weekly",kind:"Social",off:["2026-11-25"],details:"Free bachata class at 9, then DJ Charun. No cover. Off Nov 25 (Thanksgiving week)."},
-  {title:"Salsa Thursdays",days:[4],time:"9:00 PM – 1:00 AM",venue:"copper",how:"weekly",kind:"Social",off:["2026-11-26"],details:"Free class 9:15 by Mi Salsa. No cover, 21+. Off Nov 26 (Thanksgiving)."},
   {title:"Latin Thursdays",days:[4],time:"9:00 PM – 1:00 AM",venue:"dania",how:"weekly",kind:"Social",off:["2026-11-26"],details:"Free class 9:15 by BARE. No cover, 21+. Off Nov 26 (Thanksgiving); moved to Wed Nov 25."},
   {title:"La Terraza de la Salsa",days:[4],time:"9:30 PM – 1:00 AM",venue:"tucandela",how:"weekly",kind:"Social",details:"DJ Randy Santos. No cover, free margaritas for ladies."},
   {title:"Live salsa: The Latin Band",days:[4],time:"8:00 PM – late",venue:"elmani",how:"sometimes",kind:"Live band",details:"Band starts around 10:30. Free entry."},
@@ -501,7 +538,11 @@ const WEEKLY = [
   {title:"Friday social",days:[5],time:"9:00 PM – late",venue:"flavor",how:"weekly",kind:"Class + social",details:"Class at 9, shows later. Confirmed by Luke, Nov 13."},
   {title:"Vivo Saturdays",days:[6],time:"9:00 PM – 2:00 AM",venue:"vivo",how:"sometimes",kind:"Social",details:"Free class 9 PM by Dame Salsa."},
   {title:"Timbero Sundays",days:[0],time:"8:00 PM – 12:00 AM",venue:"lamesa",how:"weekly",kind:"Social",details:"Free class 8 PM by Salsa Fina. Free cover and parking, 18+."},
-  {title:"Domingo Tempranito",days:[0],time:"7:00 PM – 12:00 AM",venue:"buenos",how:"sometimes",kind:"Social",details:"About once a month (Sep 6, Oct 4, Nov 1). $10 cover."}
+  {title:"Domingo Tempranito",days:[0],time:"7:00 PM – 12:00 AM",venue:"buenos",how:"sometimes",kind:"Social",details:"About once a month (Sep 6, Oct 4, Nov 1). $10 cover."},
+  {title:"Salsa Night Thursdays at Copper Blues",days:[4],time:"9:00 PM – 1:00 AM",venue:"copper",how:"weekly",kind:"Social",details:"By Copper Blues Miami / DJ Charun (Miami Salsa Scene). Styles: Salsa. Price: Free cover."},
+  {title:"Pegaito Mondays",days:[1],time:"7:00 PM – 3:00 AM",venue:"elpatiowynwood",how:"weekly",kind:"Social",details:"Styles: Bachata, Merengue. Price: $5."},
+  {title:"Salsa Casino by Salsa Lovers",days:[1,3],time:"8:00 PM – 10:00 PM",venue:"dyclandancestu",how:"weekly",kind:"Class",details:"8-10 PM (8-9 PM Beginner 1-3 & Intermediate; 9-10 PM Intermediate & Advanced). By Salsa Lovers. Styles: Salsa."},
+  {title:"SalsaFina Casino and Rueda Classes",days:[1,3],time:"7:30 PM",venue:"miamielkslodge",how:"weekly",kind:"Class",details:"7:30 PM casino partnerwork; 8:30 PM Rueda de Casino. By SalsaFina Miami. Styles: Salsa. Price: $14 drop-in; 3 for $39 up to 20 for $180; $130 monthly unlimited."}
 ];
 
 // Schools/teachers from the chat with no confirmed location yet
@@ -560,12 +601,16 @@ const REGIONS=[
   {id:"tampa-bay",name:"Tampa Bay",group:"Florida",towns:"Tampa, St. Pete and Clearwater",lat:27.95,lon:-82.46,live:true,
    bounds:[[27.45,-82.95],[28.25,-82.15]],view:[[27.74,-82.76],[28.05,-82.35]],tiles:false,minZoom:9,shapes:"TPA",lines:"TPA",
    foot:"Researched Nov 13, 2026 from public event listings and organizer pages. Every Tampa Bay listing is marked “Confirm first” until the organizer or a local chat confirms it. The map is a simplified outline, so use Directions for exact locations."},
-  {id:"sarasota",name:"Sarasota",group:"Florida",towns:"Sarasota, Bradenton and Venice",lat:27.34,lon:-82.53},
+  {id:"sarasota",name:"Sarasota",group:"Florida",towns:"Sarasota, Bradenton and Venice",lat:27.34,lon:-82.53,live:true,
+   bounds:[[26.88,-82.98],[27.79,-82.08]],view:[[27.29,-82.57],[27.38,-82.49]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Sarasota are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
   {id:"naples",name:"Naples",group:"Florida",towns:"Naples, Fort Myers and Marco Island",lat:26.14,lon:-81.79},
   {id:"orlando",name:"Orlando",group:"Florida",towns:"Orlando, Kissimmee and Winter Park",lat:28.54,lon:-81.38,live:true,
    bounds:[[28.25,-81.75],[28.85,-81.05]],view:[[28.32,-81.62],[28.62,-81.21]],tiles:false,minZoom:9,shapes:"ORL",lines:"ORL",
    foot:"Researched Nov 13, 2026 from public event listings and venue pages. Most Orlando listings are marked “Confirm first” until the organizer or a local chat confirms them. The map is a simplified outline with major roads, so use Directions for exact locations."},
-  {id:"treasure-coast",name:"Treasure Coast",group:"Florida",towns:"Port St. Lucie, Stuart, Fort Pierce and Vero Beach",lat:27.35,lon:-80.35},
+  {id:"treasure-coast",name:"Treasure Coast",group:"Florida",towns:"Port St. Lucie, Stuart, Fort Pierce and Vero Beach",lat:27.35,lon:-80.35,live:true,
+   bounds:[[26.79,-80.8],[27.8,-79.86]],view:[[27.2,-80.39],[27.39,-80.27]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Treasure Coast are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
   {id:"jacksonville",name:"Jacksonville",group:"Florida",towns:"Jacksonville and the Beaches",lat:30.33,lon:-81.66,live:true,
    bounds:[[29.95,-81.95],[30.55,-81.35]],view:[[30.18,-81.76],[30.34,-81.57]],tiles:false,minZoom:9,shapes:"JAX",lines:"JAX",
    foot:"Researched Nov 13, 2026 from organizer websites and Meetup pages plus public listings. Listings not confirmed by the organizer are marked “Confirm first.” The map is a simplified outline with the river and I-95, so use Directions for exact locations."},
@@ -584,9 +629,24 @@ const REGIONS=[
   {id:"new-york",name:"New York",group:"More of the US",towns:"the five boroughs and nearby",lat:40.71,lon:-74.0,live:true,
    bounds:[[40.45,-74.35],[41.05,-73.6]],view:[[40.63,-74.05],[40.88,-73.86]],tiles:false,minZoom:10,shapes:"NYC",
    foot:"Researched Nov 13, 2026 from public event listings and venue and organizer websites. Most New York listings are marked “Confirm first” until the organizer or a local chat confirms them. The map is a simplified outline, so use Directions for exact locations."},
-  {id:"los-angeles",name:"Los Angeles",group:"More of the US",towns:"Los Angeles and nearby",lat:34.05,lon:-118.24},
-  {id:"chicago",name:"Chicago",group:"More of the US",towns:"Chicago and nearby",lat:41.88,lon:-87.63},
-  {id:"houston",name:"Houston",group:"More of the US",towns:"Houston and nearby",lat:29.76,lon:-95.37},
+  {id:"los-angeles",name:"Los Angeles",group:"More of the US",towns:"Los Angeles and nearby",lat:34.05,lon:-118.24,live:true,
+   bounds:[[33.32,-118.9],[34.57,-117.68]],view:[[33.73,-118.49],[34.16,-118.09]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Los Angeles are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"chicago",name:"Chicago",group:"More of the US",towns:"Chicago and nearby",lat:41.88,lon:-87.63,live:true,
+   bounds:[[41.42,-88.31],[42.46,-87.18]],view:[[41.83,-87.9],[42.05,-87.59]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Chicago are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"houston",name:"Houston",group:"More of the US",towns:"Houston and nearby",lat:29.76,lon:-95.37,live:true,
+   bounds:[[29.29,-95.94],[30.22,-94.92]],view:[[29.7,-95.53],[29.81,-95.33]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Houston are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"milwaukee",name:"Milwaukee",group:"More of the US",towns:"Milwaukee and nearby",lat:43.04,lon:-87.91,live:true,
+   bounds:[[42.57,-88.36],[43.49,-87.46]],view:[[42.98,-87.95],[43.08,-87.87]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Milwaukee are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"san-diego",name:"San Diego",group:"More of the US",towns:"San Diego and nearby",lat:32.72,lon:-117.16,live:true,
+   bounds:[[32.27,-117.61],[33.27,-116.68]],view:[[32.68,-117.2],[32.86,-117.09]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for San Diego are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"raleigh-durham",name:"Raleigh-Durham",group:"More of the US",towns:"Raleigh, Durham and Chapel Hill",lat:35.85,lon:-78.79,live:true,
+   bounds:[[35.4,-79.24],[36.31,-78.26]],view:[[35.81,-78.83],[35.9,-78.67]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Raleigh-Durham are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
   {id:"madrid",country:"spain",name:"Madrid",group:"Spain",towns:"Madrid and its southern suburbs",live:true,
    bounds:[[40.20,-4.05],[40.60,-3.50]],view:[[40.26,-3.95],[40.48,-3.65]],tiles:false,minZoom:9,shapes:"MAD",lines:"MAD",
    foot:"Researched Nov 13, 2026 from public listings and dancer guides. Every Madrid listing is marked “Confirm first,” and several pins are placed by neighborhood because no street address is published. Use Directions or the venue’s own page before going."},
@@ -594,7 +654,9 @@ const REGIONS=[
    bounds:[[41.30,2.00],[41.50,2.30]],view:[[41.36,2.11],[41.42,2.20]],tiles:false,minZoom:11,shapes:"BCN",lines:"BCN",
    foot:"Researched Nov 13, 2026 from public listings and dancer guides. Every Barcelona listing is marked “Confirm first,” and several pins are placed by neighborhood because no street address is published. Use Directions or the venue’s own page before going."},
   {id:"valencia",country:"spain",name:"Valencia",group:"Spain",towns:"Valencia and nearby"},
-  {id:"london",country:"uk",name:"London",group:"United Kingdom",towns:"Greater London"},
+  {id:"london",country:"uk",name:"London",group:"United Kingdom",towns:"Greater London",lat:51.51,lon:-0.13,live:true,
+   bounds:[[51.06,-0.58],[51.96,0.32]],view:[[51.47,-0.17],[51.55,-0.09]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for London are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
   {id:"cali",country:"colombia",name:"Cali",group:"Colombia",towns:"Cali and nearby"},
   {id:"medellin",country:"colombia",name:"Medellín",group:"Colombia",towns:"Medellín and nearby"},
   {id:"havana",country:"cuba",name:"Havana",group:"Cuba",towns:"Havana and nearby"},
@@ -611,6 +673,8 @@ Object.assign(DATA.miami.VENUES.copper,{seen:"2026-11-12"});Object.assign(DATA.m
 Object.assign(DATA.miami.VENUES.copper,{seen:"2026-11-25"});Object.assign(DATA.miami.VENUES.dania,{seen:"2026-11-25"});Object.assign(DATA.miami.VENUES.lamesa,{seen:"2026-11-25"});
 // From the Nov 23 – Dec 2 chat export
 Object.assign(DATA.miami.VENUES.tucandela,{seen:"2026-11-23"});Object.assign(DATA.miami.VENUES.casarubia,{seen:"2026-11-27"});Object.assign(DATA.miami.VENUES.vivo,{seen:"2026-11-27"});Object.assign(DATA.miami.VENUES.dancearts,{seen:"2026-11-27"});Object.assign(DATA.miami.VENUES.lamesa,{seen:"2026-11-29"});Object.assign(DATA.miami.VENUES.aloft,{seen:"2026-11-30"});Object.assign(DATA.miami.VENUES.salsadrian,{seen:"2026-12-01"});
+// From the Salsa Squad Research sheet (Updater), Dec 9, 2026
+Object.assign(DATA.miami.VENUES.aloft,{seen:"2026-12-04"});Object.assign(DATA.miami.VENUES.ballchain,{seen:"2026-12-04"});Object.assign(DATA.miami.VENUES.copper,{seen:"2026-12-04"});Object.assign(DATA.miami.VENUES.interconti,{seen:"2026-12-09"});
 // New York data. Researched Nov 13, 2026 from public listings and venue/organizer websites.
 // src: "site" = confirmed on the venue's or organizer's own website; "check" = public listings only, not yet confirmed.
 // seen: date the listing was last seen or confirmed. Pins are placed from street addresses and may be off by a block.
@@ -624,8 +688,8 @@ VENUES:{
     about:"Salsa On2, bachata, cha cha and merengue classes, with a Latin social on weekend nights."},
   lorenzgl:{name:"Lorenz Latin Dance Studio (Glendale)",type:"school",area:"Queens",addr:"65-52 Myrtle Ave, Glendale, NY 11385",lat:40.7006,lon:-73.8838,src:"site",seen:"2026-11-13",ig:"llds_glendale",
     about:"Salsa On2, bachata and more. Friday night Latin social."},
-  emp224:{name:"Empire Dance Studio / LVG Studio",type:"school",area:"Manhattan",addr:"224 W 35th St, Floor 15, New York, NY 10001",lat:40.7517,lon:-73.9925,src:"check",seen:"2026-11-13",
-    about:"Midtown studio floor that hosts Sensual Movement’s Friday bachata nights, La Vieja Guardia salsa socials and Palladium-style mambo parties.",note:"From public event listings; confirm with the organizer."},
+  emp224:{name:"Empire Dance Studio / LVG Studio",type:"school",area:"Manhattan",addr:"224 W 35th St, Floor 15, New York, NY 10001",lat:40.7517,lon:-73.9925,src:"site",seen:"2026-12-09",
+    about:"Midtown studio floor that hosts Sensual Movement’s Friday bachata nights, La Vieja Guardia salsa socials and Palladium-style mambo parties. Upcoming socials: One More Night at the Palladium (Dec 19); Empire Mambo 6th Anniversary: Juan Matos Workshops + Night Social & Shows (Jan 9)."},
   ktown:{name:"KTown Dance Studio",type:"school",area:"Manhattan",addr:"38 W 32nd St, Suite 404, New York, NY 10001",lat:40.7477,lon:-73.9867,src:"check",seen:"2026-11-13",
     about:"Koreatown studio with bachata classes and socials (KS Bachata Sensual Saturdays, The Social by SBKZ Congress) and salsa/bachata parties.",note:"From public event listings; confirm with the organizer."},
   ysbd:{name:"You Should Be Dancing",type:"school",area:"Manhattan",addr:"37 W 26th St, 2nd Floor, New York, NY 10010",lat:40.7443,lon:-73.9897,src:"check",seen:"2026-11-13",
@@ -634,14 +698,14 @@ VENUES:{
     about:"Cuban-style salsa school with Friday Timba Night socials and free summer socials at Bethesda Fountain.",note:"From public event listings; confirm with the school."},
   nieves:{name:"Nieves Latin Dance Studio",type:"school",area:"Manhattan",addr:"134 W 29th St, 6th Floor, Suite 602, New York, NY 10001",lat:40.7476,lon:-73.9917,src:"check",seen:"2026-11-13",
     about:"Salsa and bachata school with a Bronx branch. Throws the annual Nieves Winter Dance Gala.",note:"From public listings; confirm class times with the studio."},
-  cucala:{name:"Cucala Dance Company",type:"school",area:"Queens",addr:"47-10 32nd Pl, 2nd Floor, Long Island City, NY",lat:40.7417,lon:-73.9338,src:"check",seen:"2026-11-13",
-    about:"Long Island City studio hosting AfroSabor salsa socials, live salsa dura nights and a winter ball.",note:"From public event listings; confirm with the studio."},
-  fuerza:{name:"Fuerza Dance Studio",type:"school",area:"Manhattan",addr:"148 Post Ave, New York, NY 10034",lat:40.8653,lon:-73.9245,src:"check",seen:"2026-11-13",
-    about:"Inwood studio hosting Kachimbo socials.",note:"From public event listings; confirm with the studio."},
-  bachatwins:{name:"Bachatwins (Pearl Studios)",type:"school",area:"Manhattan",addr:"500 8th Ave, New York, NY 10018",lat:40.7527,lon:-73.9937,src:"check",seen:"2026-11-13",
-    about:"Bachata courses, including Tuesday beginner and Saturday afternoon classes.",note:"From public listings; confirm the schedule at bachatwins.com."},
+  cucala:{name:"Cucala Dance Company",type:"school",area:"Queens",addr:"47-10 32nd Pl, 2nd Floor, Long Island City, NY",lat:40.7417,lon:-73.9338,src:"site",seen:"2026-12-05",
+    about:"Long Island City studio hosting AfroSabor salsa socials, live salsa dura nights and a winter ball. Upcoming socials: Cucala 2026 Winter Ball (Dec 19)."},
+  fuerza:{name:"Fuerza Dance Studio",type:"school",area:"Manhattan",addr:"148 Post Ave, New York, NY 10034",lat:40.8653,lon:-73.9245,src:"site",seen:"2026-12-09",
+    about:"Inwood studio hosting Kachimbo socials. Upcoming socials: Kachimbo Holiday Social (Dec 11); Fuerza Practice Social (Dec 16, Jan 20); Fuerza New Year’s Eve Party (Ring in 2027) (Dec 31)."},
+  bachatwins:{name:"Bachatwins (Pearl Studios)",type:"school",area:"Manhattan",addr:"500 8th Ave, New York, NY 10018",lat:40.7527,lon:-73.9937,src:"site",seen:"2026-12-09",
+    about:"Bachata courses, including Tuesday beginner and Saturday afternoon classes."},
   // Venues with Latin nights
-  gyg:{name:"Gonzalez y Gonzalez",type:"night",area:"Manhattan",addr:"192 Mercer St, New York, NY 10012",lat:40.7268,lon:-73.9973,src:"site",seen:"2026-11-13",
+  gyg:{name:"Gonzalez y Gonzalez",type:"night",area:"Manhattan",addr:"192 Mercer St, New York, NY 10012",lat:40.7268,lon:-73.9973,src:"site",seen:"2026-12-09",
     about:"Restaurant and club with free salsa classes and live salsa bands Thursday to Sunday. Open to 2 AM Thu & Sun, 4 AM Fri & Sat."},
   solas:{name:"Solas Bar",type:"night",area:"Manhattan",addr:"232 E 9th St, New York, NY 10003",lat:40.7294,lon:-73.9874,src:"site",seen:"2026-11-13",
     about:"East Village bar with Baila Wednesdays (On2 mambo) and Passion Thursdays (bachata)."},
@@ -653,8 +717,8 @@ VENUES:{
     about:"Free Salsa Fridays with a class, DJ and live percussion.",note:"From public listings; confirm before going."},
   stone:{name:"Stone Street (Havana Social)",type:"night",area:"Manhattan",addr:"45 Stone St, New York, NY 10004",lat:40.7043,lon:-74.0103,src:"check",seen:"2026-11-13",
     about:"Havana Social: salsa and bachata class and social on Stone Street on Fridays.",note:"From public listings; confirm at stonestreetnyc.com."},
-  concord:{name:"The Concord",type:"night",area:"Manhattan",addr:"92 Ludlow St, New York, NY 10002",lat:40.7180,lon:-73.9888,src:"check",seen:"2026-11-13",
-    about:"NYC Bachata Fridays, a late traditional bachata night.",note:"From public listings; confirm before going."},
+  concord:{name:"The Concord",type:"night",area:"Manhattan",addr:"92 Ludlow St, New York, NY 10002",lat:40.718,lon:-73.9888,src:"site",seen:"2026-12-04",
+    about:"NYC Bachata Fridays, a late traditional bachata night."},
   copa:{name:"The Copacabana",type:"night",area:"Manhattan",addr:"625 W 51st St, New York, NY 10019",lat:40.7681,lon:-73.9963,src:"check",seen:"2026-11-13",
     about:"Classic Latin nightclub with live music and salsa on weekends.",note:"Organizer hasn’t posted recently and nights may be mixed Latin; confirm first."},
   chelsea:{name:"Chelsea Market",type:"night",area:"Manhattan",addr:"75 9th Ave, New York, NY 10011",lat:40.7424,lon:-74.0061,src:"check",seen:"2026-11-13",
@@ -691,7 +755,23 @@ VENUES:{
   centroesp:{name:"Centro Español de Queens",type:"event",area:"Queens",addr:"41-01 Broadway, Astoria, NY 11103",lat:40.7574,lon:-73.9175,src:"check",seen:"2026-11-13",
     about:"Hosts Paraíso, Tu Noche de Salsa.",note:"From public event listings."},
   dancecentral:{name:"Dance Central NY",type:"event",area:"Staten Island",addr:"1267 Forest Ave, 2nd Floor, Staten Island, NY 10302",lat:40.6265,lon:-74.1309,src:"check",seen:"2026-11-13",
-    about:"Staten Island studio hosting Ay Sazón! salsa and bachata socials.",note:"From public event listings."}
+    about:"Staten Island studio hosting Ay Sazón! salsa and bachata socials.",note:"From public event listings."},
+  sobs:{name:"SOB’s",type:"night",area:"Manhattan",addr:"204 Varick Street, New York, NY 10014",lat:40.7287,lon:-74.0052,src:"site",seen:"2026-12-04",
+    about:"Styles: Bachata, Merengue, Other Latin, Salsa. Salsa Groove: Dance Class & Happy Hour: once a month, date varies (see dated events below)."},
+  lovesclub:{name:"Love’s Club",type:"night",area:"Brooklyn",addr:"106 Melrose St, Brooklyn, NY 11206",lat:40.6991,lon:-73.9338,src:"site",seen:"2026-12-06",
+    about:"Styles: Salsa. Upcoming socials: Love’s Club Social (Happy Holidays) (Dec 28)."},
+  longislandcity:{name:"Long Island City School of Ballet",type:"school",area:"Queens",addr:"44-02 23rd St, 2nd Fl, Long Island City, NY 11101",lat:40.7485,lon:-73.9448,src:"site",seen:"2026-12-05",
+    about:"Dance classes (Salsa)."},
+  cucalajacksonh:{name:"Cucala Jackson Heights (rented space)",type:"school",area:"Queens",addr:"97-12 Roosevelt Ave, 2nd Fl, Corona, NY 11368",lat:40.7492,lon:-73.8683,src:"site",seen:"2026-12-05",
+    about:"Dance classes (Salsa)."},
+  cathysdancestu:{name:"Cathy’s Dance Studio",type:"school",area:"Queens",addr:"33-19 Crescent St, Astoria, NY 11106",lat:40.7623,lon:-73.9294,src:"site",seen:"2026-12-05",
+    about:"Dance classes (Salsa)."},
+  salsasalsadanc:{name:"Salsa Salsa Dance Studio",type:"school",area:"Brooklyn",addr:"55 4th Ave, Brooklyn, NY 11217",lat:40.6826,lon:-73.9795,src:"site",seen:"2026-12-06",
+    about:"Dance classes (Bachata, Other Latin, Salsa)."},
+  nycsalsadances:{name:"NYC Salsa Dance studio",type:"school",area:"Brooklyn",addr:"1427 DeKalb Ave, Brooklyn, NY 11237",lat:40.7004,lon:-73.9232,src:"site",seen:"2026-12-06",
+    about:"Dance classes (Salsa)."},
+  loftonfifth:{name:"Loft on Fifth",type:"school",area:"Manhattan",addr:"20 W 23rd St, Suite 5, New York, NY 10010",lat:40.7418,lon:-73.9903,src:"site",seen:"2026-12-07",
+    about:"Dance classes (Salsa)."}
 },
 EVENTS:[
   {title:"¡VAYA! Luisito Gómez & Calle 107",start:"2026-11-13T19:00",end:"2026-11-13T21:00",venue:"lincoln",tag:"Live band",details:"Free Latin social dance night. Doors 6:30 PM, first come, first served."},
@@ -710,13 +790,27 @@ EVENTS:[
   {title:"Capicú x La Clave",start:"2026-12-10T21:00",end:"2026-12-11T02:00",venue:"carousel",tag:"Social",details:"Salsa all night on vinyl. Free, 21+."},
   {title:"¡VAYA! César Orozco & SonAhead",start:"2026-12-11T19:30",venue:"lincoln",tag:"Live band",details:"Free Latin social dance night with live Cuban son and timba."},
   {title:"Último Salsa Boat Party del Año",start:"2026-12-12T22:45",venue:"skyport",tag:"Boat party",details:"Yacht cruise with a live orquesta and DJ. From $35 (Eventbrite)."},
-  {title:"One More Night at the Palladium",start:"2026-12-19T21:00",end:"2026-12-20T02:00",venue:"emp224",tag:"Live band",details:"Mambo night with a live orchestra."},
-  {title:"Cucala Winter Ball",start:"2026-12-19T21:00",venue:"cucala",tag:"Gala",details:"Formal ball with open bar and buffet. $55–75."},
-  {title:"Live Salsa Holiday Bash",start:"2026-12-19T20:00",end:"2026-12-20T02:00",venue:"noma",tag:"Live band",details:"Toby Rivera live, bands 9:30 & 11 PM. Free entry."},
+    {title:"Live Salsa Holiday Bash",start:"2026-12-19T20:00",end:"2026-12-20T02:00",venue:"noma",tag:"Live band",details:"Toby Rivera live, bands 9:30 & 11 PM. Free entry."},
   {title:"Nieves Winter Dance Gala",start:"2026-12-20T20:00",end:"2026-12-21T00:00",venue:"roulette",tag:"Gala",details:"15th annual. Orquesta de Nieves live, open bar and buffet. $75–85."},
   {title:"Capicú x La Clave",start:"2026-12-27T17:00",end:"2026-12-28T01:00",venue:"carousel",tag:"Social",details:"Salsa all night on vinyl. Free, 21+."},
   {title:"New Year’s Eve Live Salsa",start:"2026-12-31T19:30",venue:"noma",tag:"New Year’s",details:"Live salsa with dinner buffet and champagne toast. $155, 21+."},
-  {title:"New York SBKZ Congress",start:"2027-01-29",end:"2027-02-01",allDay:true,venue:null,tag:"Congress",where:"New York City (venue on nysbkzcongress.com)",details:"Salsa, bachata, kizomba and zouk congress: workshops and night parties."}
+  {title:"New York SBKZ Congress",start:"2027-01-29",end:"2027-02-01",allDay:true,venue:null,tag:"Congress",where:"New York City (venue on nysbkzcongress.com)",details:"Salsa, bachata, kizomba and zouk congress: workshops and night parties."},
+  {id:"kachimboho1211",title:"Kachimbo Holiday Social",start:"2026-12-11T22:00",end:"2026-12-12T03:00",venue:"fuerza",tag:"Social",details:"10:00 PM - 3:00 AM. Price: $25 advance."},
+  {id:"fuerzaprac12162",title:"Fuerza Practice Social",start:"2026-12-16T19:00",end:"2026-12-16T21:00",venue:"fuerza",tag:"Social",details:"7:00 PM - 9:00 PM. Price: $15."},
+  {id:"uncoritona1218",title:"Un Corito Navideño: A Caribbean Holiday Party",start:"2026-12-18T18:00",venue:"sobs",tag:"Social",details:"Doors 6:00 PM; ends 10:00 PM. Styles: Bachata, Merengue, Salsa. Price: $40 online."},
+  {id:"cucala20261219",title:"Cucala 2026 Winter Ball",start:"2026-12-19T19:30",venue:"cucala",tag:"Gala",details:"Doors 7:30 PM; show 8:00 PM; social from 9:00 PM. Styles: Salsa, Bachata. Price: $65 standard / $75 door."},
+  {id:"onemorenig1219",title:"One More Night at the Palladium",start:"2026-12-19T21:00",end:"2026-12-20T02:00",venue:"emp224",tag:"Social",details:"9:00 PM - 2:00 AM. Styles: Salsa."},
+  {id:"bailabacha1226",title:"¡Baila Bachata! Holiday Party: Dance Class & Happy Hour",start:"2026-12-26T18:00",venue:"sobs",tag:"Social",details:"Doors 6:00 PM; class 7:00 PM; ends 10:00 PM. Styles: Bachata. Price: $0-$25 online; free with RSVP 6:00-6:30 PM if space."},
+  {id:"thenycconf1227",title:"The NYC Con Flow Experience (bachata bootcamp) + Bachata Musicality workshop",start:"2026-12-27T12:00",end:"2026-12-27T21:30",venue:"fuerza",tag:"Workshop",details:"Dec 27: workshop 12-2 PM, bootcamp 2-4 PM; Dec 29-30: 7:30-9:30 PM. Styles: Bachata. Price: Workshop $30 early bird to Dec 13, then $40; bootcamp $150 early bird, then $175."},
+  {id:"lovesclubs12282",title:"Love’s Club Social (Happy Holidays)",start:"2026-12-28T19:00",end:"2026-12-28T23:00",venue:"lovesclub",tag:"Social",details:"7:00 PM - 11:00 PM. By NYC Salsa Dance. Styles: Salsa."},
+  {id:"fuerzanewy1231",title:"Fuerza New Year’s Eve Party (Ring in 2027)",start:"2026-12-31T22:00",end:"2027-01-01T03:00",venue:"fuerza",tag:"New Year’s",details:"10:00 PM - 3:00 AM. Price: $25 advance."},
+  {id:"empiremamb0109",title:"Empire Mambo 6th Anniversary: Juan Matos Workshops + Night Social & Shows",start:"2027-01-09T14:00",end:"2027-01-10T02:00",venue:"emp224",tag:"Workshop",details:"Workshops from 2 PM; social 9 PM - 2 AM (workshop 9-10 PM, shows midnight). Styles: Salsa. Price: Social + shows $30 early bird (first 20), then $40; full day $65."},
+  {id:"fuerzaprac01202",title:"Fuerza Practice Social",start:"2027-01-20T19:00",end:"2027-01-20T21:00",venue:"fuerza",tag:"Social",details:"7:00 PM - 9:00 PM. Styles: Salsa, Bachata. Price: $15."},
+  {id:"lovesclubs0125",title:"Love’s Club Salsa Social",start:"2027-01-25T19:00",end:"2027-01-25T23:00",venue:"lovesclub",tag:"Social",details:"Monthly edition (last monday of the month). 7 PM - 11 PM. By NYC Salsa Dance (Jacob Lugo). Styles: Salsa."},
+  {id:"fuerzaprac0217",title:"Fuerza Practice Social",start:"2027-02-17T19:00",end:"2027-02-17T21:00",venue:"fuerza",tag:"Social",details:"Monthly edition (third wednesday of the month). 7:00 PM - 9:00 PM. Price: $15."},
+  {id:"lovesclubs0222",title:"Love’s Club Salsa Social",start:"2027-02-22T19:00",end:"2027-02-22T23:00",venue:"lovesclub",tag:"Social",details:"Monthly edition (last monday of the month). 7 PM - 11 PM. By NYC Salsa Dance (Jacob Lugo). Styles: Salsa."},
+  {id:"fuerzaprac0317",title:"Fuerza Practice Social",start:"2027-03-17T19:00",end:"2027-03-17T21:00",venue:"fuerza",tag:"Social",details:"Monthly edition (third wednesday of the month). 7:00 PM - 9:00 PM. Price: $15."},
+  {id:"lovesclubs0329",title:"Love’s Club Salsa Social",start:"2027-03-29T19:00",end:"2027-03-29T23:00",venue:"lovesclub",tag:"Social",details:"Monthly edition (last monday of the month). 7 PM - 11 PM. By NYC Salsa Dance (Jacob Lugo). Styles: Salsa."}
 ],
 WEEKLY:[
   {title:"Latin Mondays",days:[1],time:"7:00 PM – 1:00 AM",venue:"fifthmad",how:"check",details:"Class 7 PM, live sets 9 & 11 PM. About $15–20."},
@@ -726,7 +820,6 @@ WEEKLY:[
   {title:"Roofchata Wednesdays",days:[3],time:"10:00 PM – 1:00 AM",venue:"twothirty",how:"weekly",details:"Bachata party by Sensual Movement. About $15."},
   {title:"Mi Salsa Dura Baile",days:[3],time:"6:00 PM",venue:"washsq",how:"sometimes",details:"Free outdoor salsa, weather permitting."},
   {title:"Passion Thursdays",days:[4],time:"7:00 PM – 1:00 AM",venue:"solas",how:"check",details:"Bachata night (passionthursdays.com)."},
-  {title:"Live Salsa Thursdays",days:[4],time:"8:00 PM – 2:00 AM",venue:"gyg",how:"weekly",details:"Free lesson 8:30 PM, live bands 10 & 11:30 PM. $10 after 9 PM."},
   {title:"Salsa Craze",days:[4],time:"8:00 PM – 1:00 AM",venue:"atolye",how:"check",details:"Free class 8–9 PM with Lucy Luu, then social."},
   {title:"Señora Salsa (live)",days:[4],time:"8:00 PM – 11:30 PM",venue:"noche",how:"check",details:"Ricardo Stevan & Skala Orquesta. Free with reservation ($25 minimum). Through December."},
   {title:"Free Salsa Thursdays",days:[4],time:"8:00 PM – 12:30 AM",venue:"noma",how:"check",details:"Two free On2 classes 8–9 PM, DJ El Gringo Latino. Free entry and parking."},
@@ -735,7 +828,6 @@ WEEKLY:[
   {title:"Timba Night",days:[5],time:"8:00 PM – 11:00 PM",venue:"salsasabrosa",how:"check",details:"Cuban salsa social. $10, free after class. BYOB."},
   {title:"Friday Latin Social",days:[5],time:"9:00 PM – 12:00 AM",venue:"lorenzgl",how:"check",details:"$10 students, $15 others. May be a mixed Latin night."},
   {title:"Friday Bachata Sensual Nights",days:[5],time:"10:00 PM – 2:30 AM",venue:"emp224",how:"weekly",details:"By Sensual Movement. About $20 online, $25 later."},
-  {title:"NYC Bachata Fridays",days:[5],time:"11:00 PM – 4:00 AM",venue:"concord",how:"check",details:"Traditional bachata. From about $10."},
   {title:"Live Salsa Party",days:[5,6],time:"11:00 PM – 4:00 AM",venue:"gyg",how:"weekly",details:"Live salsa bands. $20 after 10 PM."},
   {title:"Latin Social",days:[6],time:"9:00 PM – 12:00 AM",venue:"lorenzman",how:"check",details:"$10 students, $15 others."},
   {title:"KS Bachata Sensual Saturdays",days:[6],time:"9:00 PM – 2:00 AM",venue:"ktown",how:"check",details:"Weekly bachata sensual social."},
@@ -743,7 +835,43 @@ WEEKLY:[
   {title:"Copa Saturdays",days:[6],time:"8:00 PM – late",venue:"copa",how:"check",details:"Live music, salsa social."},
   {title:"Jimmy Anton Salsa Social",days:[0],time:"6:00 PM – 10:00 PM",venue:"ysbd",how:"sometimes",details:"1st, 3rd & 5th Sundays. About $20. Check @jimmyantonsocial."},
   {title:"La Vieja Guardia Salsa Social",days:[0],time:"6:00 PM – 10:00 PM",venue:"emp224",how:"sometimes",details:"2nd & 4th Sundays. About $20."},
-  {title:"Sunday Live Salsa",days:[0],time:"8:30 PM – 2:00 AM",venue:"gyg",how:"sometimes",details:"Free lesson 8:30 PM, live band, free entry. Listed for Nov 15, Nov 29 and Dec 13."}
+  {title:"Sunday Live Salsa",days:[0],time:"8:30 PM – 2:00 AM",venue:"gyg",how:"sometimes",details:"Free lesson 8:30 PM, live band, free entry. Listed for Nov 15, Nov 29 and Dec 13."},
+  {title:"Sensual Movement Bachata Classes (Monday)",days:[1],time:"7:00 PM – 8:30 PM",venue:"emp224",how:"weekly",details:"By Sensual Movement USA. Styles: Bachata (sensual). Price: $119/mo (4 classes), $149/mo (8), $199/mo (12), $249/mo (16); first class free."},
+  {title:"Sensual Movement Bachata Classes (Tuesday)",days:[2],time:"7:00 PM – 10:00 PM",venue:"emp224",how:"weekly",details:"By Sensual Movement USA. Styles: Bachata (sensual). Price: $119/mo (4 classes), $149/mo (8), $199/mo (12), $249/mo (16); first class free."},
+  {title:"Sensual Movement Bachata Classes (Wednesday)",days:[3],time:"7:00 PM – 10:00 PM",venue:"emp224",how:"weekly",details:"By Sensual Movement USA. Styles: Bachata (sensual). Price: $119/mo (4 classes), $149/mo (8), $199/mo (12), $249/mo (16); first class free."},
+  {title:"Bachata Fridays at Hotel Chantelle",days:[5],time:"11:00 PM – 4:00 AM",venue:"concord",how:"weekly",details:"By The Latin Social. Styles: Bachata."},
+  {title:"Gonzalez y Gonzalez Live Salsa (Thursday)",days:[4],time:"8:30 PM",venue:"gyg",how:"weekly",details:"Free lesson 8:30 PM; band sets 10 PM and 11:30 PM. Styles: Salsa. Price: $10 at the door after 9 PM."},
+  {title:"Fuerza Monday Classes",days:[1],time:"7:00 PM – 9:00 PM",venue:"fuerza",how:"weekly",details:"7-8 PM Bachata Level 1; 8-9 PM Salsa Level 1. Styles: Salsa, Bachata."},
+  {title:"Fuerza Thursday Classes",days:[4],time:"7:00 PM",venue:"fuerza",how:"weekly",details:"7 PM Bachata; 8 PM Salsa. Styles: Salsa, Bachata. Price: Intro cycle 4 classes $110."},
+  {title:"Fuerza Saturday Walk-in Classes",days:[6],time:"12:00 PM – 3:00 PM",venue:"fuerza",how:"weekly",details:"12-1 PM Merengue; 1-2 PM Bachata; 2-3 PM Salsa (Level 1). Styles: Salsa, Bachata, Merengue. Price: $25 drop-in; 4 classes $90."},
+  {title:"Cucala Monday Classes",days:[1],time:"7:00 PM",venue:"cucala",how:"weekly",details:"7 PM Beginner Salsa 101 & 102. Styles: Salsa. Price: $24 drop-in; 5 for $100; 10 for $180; first class free."},
+  {title:"Cucala Tuesday Classes",days:[2],time:"7:00 PM",venue:"cucala",how:"weekly",details:"7 PM Adv. Beginner Salsa Shines (103); 8 PM Adv. Beginner Partnerwork (103). Styles: Salsa. Price: $24 drop-in; 5 for $100; 10 for $180; first class free."},
+  {title:"Cucala Tuesday Classes at LIC School of Ballet",days:[2],time:"7:00 PM",venue:"longislandcity",how:"weekly",details:"7 PM Beginner Salsa Shines; 8 PM Beginner Salsa Partnerwork. By Cucala Dance Company. Styles: Salsa. Price: $24 drop-in; 5 for $100; 10 for $180; first class free."},
+  {title:"Cucala Wednesday Classes",days:[3],time:"7:00 PM",venue:"cucala",how:"weekly",details:"7 PM Open Level Bachata (Stan). Styles: Bachata. Price: $24 drop-in; 5 for $100; 10 for $180; first class free."},
+  {title:"Cucala Thursday Classes",days:[4],time:"7:00 PM",venue:"cucala",how:"weekly",details:"7 PM Adv. Beginner Salsa Shines (104); 8 PM Adv. Beginner Partnerwork (104). Styles: Salsa. Price: $24 drop-in; 5 for $100; 10 for $180; first class free."},
+  {title:"Cucala Thursday Classes in Jackson Heights",days:[4],time:"6:00 PM",venue:"cucalajacksonh",how:"weekly",details:"6 PM Beginner Salsa Shines; 7 PM Beginner Salsa Partnerwork. By Cucala Dance Company. Styles: Salsa. Price: $24 drop-in; 5 for $100; 10 for $180; first class free."},
+  {title:"Cucala Saturday Classes",days:[6],time:"2:00 PM",venue:"cucala",how:"weekly",details:"2 PM Intermediate Salsa Shines; 3 PM Intermediate Salsa Partnerwork. Styles: Salsa. Price: $24 drop-in; 5 for $100; 10 for $180; first class free."},
+  {title:"Cucala Saturday Classes in Astoria",days:[6],time:"4:00 PM",venue:"cathysdancestu",how:"weekly",details:"4 PM Beginner Salsa Shines; 5 PM Beginner Salsa Partnerwork. By Cucala Dance Company. Styles: Salsa. Price: $24 drop-in; 5 for $100; 10 for $180; first class free."},
+  {title:"Cucala Sunday Classes",days:[0],time:"3:00 PM",venue:"cucala",how:"weekly",details:"3 PM Beginner Salsa Shines; 4 PM Beginner Salsa Partnerwork. Styles: Salsa. Price: $24 drop-in; 5 for $100; 10 for $180; first class free."},
+  {title:"Fuerza Tuesday Reggaeton Class",days:[2],time:"8:00 PM – 9:00 PM",venue:"fuerza",how:"weekly",details:"8-9 PM Reggaeton (Cris Moreno). Styles: Other Latin."},
+  {title:"Salsa Salsa Monday Classes",days:[1],time:"4:00 PM",venue:"salsasalsadanc",how:"weekly",details:"4 PM Intermediate Salsa; 5:30 PM Intermediate Salsa; 7 PM Int/Adv Salsa; 8:30 PM Advanced Salsa (90 min each). Styles: Salsa."},
+  {title:"Salsa Salsa Tuesday Classes",days:[2],time:"4:00 PM",venue:"salsasalsadanc",how:"weekly",details:"4 PM Int/Adv Salsa; 5:30 PM Advanced Salsa; 7 PM Advanced Salsa; 8:30 PM Beginner Salsa (90 min each). Styles: Salsa."},
+  {title:"Salsa Salsa Wednesday Classes",days:[3],time:"4:00 PM",venue:"salsasalsadanc",how:"weekly",details:"4 PM Int/Adv Salsa; 5:30 PM Intermediate Bachata; 7 PM Advanced Salsa (new Beginner Salsa series from Jan 6); 8:30 PM Beginner Salsa (90 min each). Styles: Salsa, Bachata."},
+  {title:"Salsa Salsa Thursday Classes",days:[4],time:"5:30 PM",venue:"salsasalsadanc",how:"weekly",details:"5:30 PM Int/Adv Salsa; 7 PM Intermediate Salsa; 8:30 PM Intermediate Salsa (90 min each). Styles: Salsa."},
+  {title:"Salsa Salsa Friday Classes",days:[5],time:"4:00 PM",venue:"salsasalsadanc",how:"weekly",details:"4 PM Beg/Int Salsa; 5:30 PM Int/Adv Salsa; 7 PM Int/Adv Salsa (new Beginner Salsa series from Jan 8); 8:30 PM Intermediate Salsa (90 min each). Styles: Salsa."},
+  {title:"Salsa Salsa Saturday Classes",days:[6],time:"10:30 AM",venue:"salsasalsadanc",how:"weekly",details:"10:30 AM Intermediate Salsa; 12 PM Beg/Int Salsa; 1:30 PM Advanced Salsa; 3 PM Beg/Int Bachata; 4:30 PM Int/Adv Salsa; 6 PM Intermediate Salsa (90 min each). Styles: Salsa, Bachata."},
+  {title:"Salsa Salsa Sunday Classes",days:[0],time:"11:00 AM",venue:"salsasalsadanc",how:"weekly",details:"11 AM open-level specialty (1st Sun Ladies Styling, 2nd Spinning, 3rd Body Movement, 4th Cha-cha, 5th Turns); 12 PM Beg/Int Salsa; 1:30 PM Advanced Salsa; 3 PM Intermediate Salsa; 4:30 PM Int/Adv Salsa; 6 PM Beg/Int Salsa. Styles: Salsa, Other Latin."},
+  {title:"NYC Salsa Dance Tuesday Classes",days:[2],time:"7:00 PM",venue:"nycsalsadances",how:"weekly",details:"7 PM Beginner Salsa On2 Footwork & Partnerwork; 8:30 PM Intermediate Salsa On2 (90 min each). Styles: Salsa. Price: $30 drop-in; 4 for $110; 8 for $200; new students 4 for $75."},
+  {title:"NYC Salsa Dance Wednesday Classes",days:[3],time:"8:30 PM",venue:"nycsalsadances",how:"weekly",details:"8:30 PM Intermediate Salsa On2 Footwork & Partnerwork (90 min). Styles: Salsa. Price: $30 drop-in."},
+  {title:"Salsa Foundations (On2 beginner course)",days:[0],time:"2:00 PM – 4:00 PM",venue:"loftonfifth",how:"weekly",details:"By MAMBROSO NYC (Xavier Tejeda). Styles: Salsa. Price: $390 per 12-week course (or 3 x $140)."},
+  {title:"Piel Canela Monday Salsa On2 classes",days:[1],time:"6:30 PM – 9:30 PM",venue:"bachatwins",how:"weekly",details:"By Piel Canela Dance (Joe Burgos). Styles: Salsa. Missing: drop-in price (new students $30 for 30 days unlimited)."},
+  {title:"Piel Canela Tuesday salsa & bachata classes",days:[2],time:"6:30 PM – 9:30 PM",venue:"bachatwins",how:"weekly",details:"By Piel Canela Dance (Joe Burgos). Styles: Salsa, Bachata. Missing: drop-in price (new students $30 for 30 days unlimited)."},
+  {title:"Piel Canela Wednesday Latin classes",days:[3],time:"6:30 PM – 9:30 PM",venue:"bachatwins",how:"weekly",details:"By Piel Canela Dance (Joe Burgos). Styles: Salsa, Bachata, Other Latin. Missing: drop-in price (new students $30 for 30 days unlimited)."},
+  {title:"Piel Canela Thursday salsa, bachata & cumbia classes",days:[4],time:"6:30 PM – 9:30 PM",venue:"bachatwins",how:"weekly",details:"By Piel Canela Dance (Joe Burgos). Styles: Salsa, Bachata, Other Latin. Missing: drop-in price (new students $30 for 30 days unlimited)."},
+  {title:"Piel Canela Friday salsa & bachata classes",days:[5],time:"6:30 PM – 8:30 PM",venue:"bachatwins",how:"weekly",details:"By Piel Canela Dance (Joe Burgos). Styles: Salsa, Bachata. Missing: drop-in price (new students $30 for 30 days unlimited)."},
+  {title:"Bachatwins Tuesday modern bachata cycles",days:[2],time:"6:00 PM – 9:00 PM",venue:"bachatwins",how:"weekly",details:"By Bachatwins. Styles: Bachata."},
+  {title:"Bachatwins Wednesday modern bachata cycles",days:[3],time:"6:00 PM – 9:00 PM",venue:"bachatwins",how:"weekly",details:"By Bachatwins. Styles: Bachata."},
+  {title:"Bachatwins Saturday beginner bachata cycle",days:[6],time:"2:00 PM – 3:30 PM",venue:"bachatwins",how:"weekly",details:"By Bachatwins. Styles: Bachata."}
 ],
 UNMAPPED_SCHOOLS:[
   {name:"Piel Canela Dance Company",about:"Salsa school; runs free socials at Hard Rock Cafe and summer Outdoor Sundays at Riverside Park."},
@@ -780,34 +908,41 @@ const SHAPES={NYC:[
 DATA["orlando"]={
 AREAS:["Downtown Orlando","International Drive","East Orlando","Winter Park","Kissimmee"],
 VENUES:{
-  salsaheat:{name:"Salsa Heat Dance Studio",type:"school",area:"East Orlando",addr:"10685 E Colonial Dr, Orlando, FL 32817",lat:28.5675,lon:-81.2300,src:"check",seen:"2026-11-13",
-    about:"Salsa, bachata and Salsa On2 school (salsaorlando.com) with a Friday class-and-social night.",note:"From public listings; confirm with the studio."},
-  anthem:{name:"Anthem Orlando",type:"night",area:"Downtown Orlando",addr:"100 N Orange Ave, Orlando, FL 32801",lat:28.5430,lon:-81.3790,src:"site",seen:"2026-11-13",ig:"anthemorlando",
+  salsaheat:{name:"Salsa Heat Dance Studio",type:"school",area:"East Orlando",addr:"10685 E Colonial Dr, Orlando, FL 32817",lat:28.5675,lon:-81.23,src:"site",seen:"2026-12-09",
+    about:"Salsa, bachata and Salsa On2 school (salsaorlando.com) with a Friday class-and-social night. Upcoming socials: Salsa Heat Christmas Gala 2026 at Hilton Orlando (Dec 19); Salsa Heat New Year’s Eve Social (Dec 31)."},
+  anthem:{name:"Anthem Orlando",type:"night",area:"Downtown Orlando",addr:"100 N Orange Ave, Orlando, FL 32801",lat:28.543,lon:-81.379,src:"site",seen:"2026-12-09",ig:"anthemorlando",
     about:"Latin Night every Thursday: free beginner salsa and bachata lessons at 8:30 PM, DJ Jery 10 PM–2:30 AM. Free entry, 21+."},
-  robinson:{name:"The Robinson Cafe & Cocktail Lounge",type:"night",area:"Downtown Orlando",addr:"63 E Pine St, Orlando, FL 32801",lat:28.5410,lon:-81.3780,src:"check",seen:"2026-11-13",
-    about:"Salsa Synergy Dance Night on Tuesdays: free 45-minute beginner salsa lesson at 10 PM, then salsa, bachata and cha-cha. No cover.",note:"From public listings; confirm at salsasynergy.com."},
+  robinson:{name:"The Robinson Cafe & Cocktail Lounge",type:"night",area:"Downtown Orlando",addr:"63 E Pine St, Orlando, FL 32801",lat:28.541,lon:-81.378,src:"site",seen:"2026-12-09",
+    about:"Salsa Synergy Dance Night on Tuesdays: free 45-minute beginner salsa lesson at 10 PM, then salsa, bachata and cha-cha. No cover."},
   eola:{name:"Eola Lounge",type:"night",area:"Downtown Orlando",addr:"100 S Eola Dr, Suite 104, Orlando, FL 32801",lat:28.5425,lon:-81.3720,src:"check",seen:"2026-11-13",
     about:"Bachata After Dark by Daniel Sensual on Wednesdays: free bachata class, then social. Free with advance reservation, up to $10.",note:"From public listings; confirm at danielsensual.com."},
-  cubalibre:{name:"Cuba Libre Orlando",type:"night",area:"International Drive",addr:"9101 International Dr, Orlando, FL 32819 (Pointe Orlando)",lat:28.4335,lon:-81.4712,src:"check",seen:"2026-11-13",
-    about:"Restaurant and club with Tropical Fridays (live music, salsa and bachata) and Saturday salsa nights, 10 PM–2 AM. 21+.",note:"From public listings; confirm on the guest list page."},
+  cubalibre:{name:"Cuba Libre Orlando",type:"night",area:"International Drive",addr:"9101 International Dr, Orlando, FL 32819 (Pointe Orlando)",lat:28.4335,lon:-81.4712,src:"site",seen:"2026-12-09",
+    about:"Restaurant and club with Tropical Fridays (live music, salsa and bachata) and Saturday salsa nights, 10 PM–2 AM. 21+."},
   bluemartini:{name:"Blue Martini Orlando",type:"night",area:"International Drive",addr:"9101 International Dr #1182, Orlando, FL 32819",lat:28.4328,lon:-81.4703,src:"check",seen:"2026-11-13",
     about:"Noches Azul Latin Thursdays: free salsa and bachata classes 5–7 PM, live Latin bands 7–11 PM, DJs to 2 AM. Free before 7 PM.",note:"From public listings; confirm on the Noches Azul Facebook page."},
-  axetrap:{name:"The Axe Trap",type:"night",area:"Winter Park",addr:"2600 Lee Rd, Winter Park, FL 32789",lat:28.6075,lon:-81.3830,src:"check",seen:"2026-11-13",
-    about:"MamboYá Sunday Social: salsa class 5–6 PM, then On1, On2, bachata and cha-cha to 10 PM. Free parking.",note:"From public listings; confirm at mamboyadance.com."},
+  axetrap:{name:"The Axe Trap",type:"night",area:"Winter Park",addr:"2600 Lee Rd, Winter Park, FL 32789",lat:28.6075,lon:-81.383,src:"site",seen:"2026-12-09",
+    about:"MamboYá Sunday Social: salsa class 5–6 PM, then On1, On2, bachata and cha-cha to 10 PM. Free parking."},
   promenade:{name:"Promenade at Sunset Walk",type:"night",area:"Kissimmee",addr:"Promenade at Sunset Walk, Kissimmee, FL 34747",lat:28.3335,lon:-81.5965,src:"check",seen:"2026-11-13",
-    about:"Latin Sunday: free outdoor salsa class and social at 6 PM.",note:"Approximate pin and no organizer listed; confirm first."}
+    about:"Latin Sunday: free outdoor salsa class and social at 6 PM.",note:"Approximate pin and no organizer listed; confirm first."},
+  hiltonorlando:{name:"Hilton Orlando",type:"event",area:"International Drive",addr:"6001 Destination Parkway, Orlando, FL 32819",lat:28.4239,lon:-81.4605,src:"site",seen:"2026-12-04",
+    about:"Styles: Bachata, Salsa."},
+  winterparkball:{name:"Winter Park Ballroom",type:"night",area:"Winter Park",addr:"6904 Aloma Ave, Winter Park, FL 32792",lat:28.6067,lon:-81.2962,src:"site",seen:"2026-12-09",
+    about:"Styles: Other Latin, Zouk. Nexus Zouk Sunday Social: once a month, date varies (see dated events below)."}
 },
-EVENTS:[],
+EVENTS:[
+  {id:"nexuszouke1213",title:"Nexus Zouk End of Year Social",start:"2026-12-13T15:00",end:"2026-12-13T19:00",venue:"winterparkball",tag:"Social",details:"3:00 PM - 7:00 PM. By Nexus Zouk LLC. Styles: Zouk, Other Latin. Price: $20 online / $25 door (class included)."},
+  {id:"salsaheatc1219",title:"Salsa Heat Christmas Gala 2026",start:"2026-12-19T10:00",end:"2026-12-20T05:00",venue:"hiltonorlando",tag:"Gala",details:"Workshops 10 AM–4 PM, shows 7:30–10 PM, social 10 PM–5 AM. Semi-formal. Parking $14. By Salsa Heat Dance Studio. Styles: Salsa, Bachata. Missing: price (tickets on the organizer’s Ticket Tailor page)."},
+  {id:"salsaheatn1231",title:"Salsa Heat New Year’s Eve Social",start:"2026-12-31T21:00",end:"2027-01-01T03:00",venue:"salsaheat",tag:"New Year’s",details:"9:00 PM - 3:00 AM (intermediate salsa class 9-10 PM). Styles: Salsa. Price: $30 + $0.75 fee."}
+],
 WEEKLY:[
   {title:"Latin Sunday",days:[0],time:"6:00 PM",venue:"promenade",how:"check",details:"Free salsa class and social, outdoors."},
-  {title:"MamboYá Sunday Social",days:[0],time:"5:00 PM – 10:00 PM",venue:"axetrap",how:"check",details:"Class 5–6 PM, social 6–10 PM. $15 advance, $20 door."},
-  {title:"Salsa Synergy Dance Night",days:[2],time:"10:00 PM – 2:00 AM",venue:"robinson",how:"check",details:"Free beginner salsa lesson at 10 PM, then social. No cover."},
-  {title:"Bachata After Dark",days:[3],time:"9:00 PM – 12:00 AM",venue:"eola",how:"check",details:"Free bachata class, then social. Free with reservation, up to $10."},
-  {title:"Latin Night",days:[4],time:"8:30 PM – 2:30 AM",venue:"anthem",how:"weekly",details:"Free salsa & bachata lessons 8:30 PM, DJ Jery from 10 PM. Free, 21+."},
+    {title:"Bachata After Dark",days:[3],time:"9:00 PM – 12:00 AM",venue:"eola",how:"check",details:"Free bachata class, then social. Free with reservation, up to $10."},
   {title:"Noches Azul",days:[4],time:"5:00 PM – 2:00 AM",venue:"bluemartini",how:"check",details:"Free classes 5–7 PM, live Latin bands 7–11 PM. Free before 7 PM."},
   {title:"Friday Night Social",days:[5],time:"7:00 PM – 2:00 AM",venue:"salsaheat",how:"check",details:"Salsa classes 7 & 8:15 PM, bachata 9:15 PM, then social. $10, free with a class."},
-  {title:"Tropical Fridays LIVE!",days:[5],time:"10:00 PM – 2:00 AM",venue:"cubalibre",how:"check",details:"Live music, salsa and bachata. 21+."},
-  {title:"Saturday salsa night",days:[6],time:"10:00 PM – 2:00 AM",venue:"cubalibre",how:"check",details:"Salsa social. 21+."}
+  {title:"MamboYá Sunday Social",days:[0],time:"5:00 PM – 10:00 PM",venue:"axetrap",how:"weekly",details:"By MamboYá Dance Company. Styles: Salsa, Bachata, Other Latin. Price: $15 presale / $20 door (military and student discounts)."},
+  {title:"Latin Night at Anthem Orlando",days:[4],time:"8:30 PM – 2:30 AM",venue:"anthem",how:"weekly",details:"Styles: Salsa, Bachata, Merengue. Price: Free."},
+  {title:"Salsa Night at The Robinson",days:[2],time:"10:00 PM – 2:00 AM",venue:"robinson",how:"weekly",details:"By The Robinson / class by Salsa Synergy. Styles: Salsa, Bachata, Other Latin. Price: Free, no cover."},
+  {title:"Cuba Libre Latin Nights",days:[5,6],time:"7:30 PM – 2:00 AM",venue:"cubalibre",how:"weekly",details:"Fri: live Latin band 7:30 PM - 12:15 AM, Latin DJ & dancing 10 PM - 2 AM; Sat (Viva La Noche): DJ & dancing 10 PM - 2 AM. Styles: Salsa, Bachata. Missing: price."}
 ],
 UNMAPPED_SCHOOLS:[
   {name:"Salsa Synergy Dance Company",about:"Runs Tuesday nights at The Robinson and socials at its own studio (salsasynergy.com)."},
@@ -823,36 +958,132 @@ DJS:[
 DATA["tampa-bay"]={
 AREAS:["Tampa","St. Petersburg","Clearwater & Pinellas"],
 VENUES:{
-  dancefactory:{name:"Dance Factory Tampa Bay",type:"school",area:"Tampa",addr:"334 Westshore Plaza, Suite A10, Tampa, FL 33609",lat:27.9447,lon:-82.5246,src:"check",seen:"2026-11-13",
-    about:"Studio inside Westshore Plaza with Friday Latin Nights: bachata classes 7 & 8 PM, intro class 9 PM, social from 10 PM. Run by RELPro Events.",note:"From public listings; confirm before going."},
-  iroko:{name:"Iroko Dance Academy",type:"school",area:"Tampa",addr:"8211 N Florida Ave, Tampa, FL 33604",lat:28.0225,lon:-82.4590,src:"check",seen:"2026-11-13",
-    about:"Salsa classes Monday, Tuesday, Thursday and Saturday evenings. About $25 a class, packages available.",note:"From public listings; confirm the schedule at irokodanceacademy.com."},
-  districtdance:{name:"District Dance Academy",type:"school",area:"Clearwater & Pinellas",addr:"11141 US Hwy 19 N, Clearwater, FL",lat:27.8800,lon:-82.7020,src:"check",seen:"2026-11-13",
-    about:"Bachata Sensual Wednesdays at 6:30 PM.",note:"From public listings; approximate pin. Confirm first."},
-  dancepassion:{name:"Dance Passion",type:"school",area:"St. Petersburg",addr:"6626 Central Ave, St. Petersburg, FL",lat:27.7710,lon:-82.7275,src:"check",seen:"2026-10-08",
-    about:"Studio with a beginner-friendly Wednesday 7 PM class in rotating styles. Publishes a Tampa Bay ‘where to dance’ guide.",note:"From the studio’s guide (Oct 8, 2026)."},
-  casa21:{name:"Casa 21 Restaurant Bar & Grill",type:"night",area:"Tampa",addr:"4235 W Waters Ave, Tampa, FL 33614",lat:28.0247,lon:-82.5085,src:"check",seen:"2026-11-13",
-    about:"Salsa World Wednesdays and Latin Vibes Fridays by Stormy Bay Entertainment, each with a free class.",note:"From public listings; confirm on Stormy Bay’s Facebook."},
-  lbar:{name:"L Bar, Seminole Hard Rock Tampa",type:"night",area:"Tampa",addr:"5223 Orient Rd, Tampa, FL 33610",lat:27.9947,lon:-82.3685,src:"check",seen:"2026-11-13",
-    about:"Latin Thursdays ‘Noche Latina’ by Stormy Bay Entertainment. Free admission.",note:"From public listings; confirm before going."},
+  dancefactory:{name:"Dance Factory Tampa Bay",type:"school",area:"Tampa",addr:"334 Westshore Plaza, Suite A10, Tampa, FL 33609",lat:27.9447,lon:-82.5246,src:"site",seen:"2026-12-09",
+    about:"Studio inside Westshore Plaza with Friday Latin Nights: bachata classes 7 & 8 PM, intro class 9 PM, social from 10 PM. Run by RELPro Events."},
+  iroko:{name:"Iroko Dance Academy",type:"school",area:"Tampa",addr:"8211 N Florida Ave, Tampa, FL 33604",lat:28.0225,lon:-82.459,src:"site",seen:"2026-12-09",
+    about:"Salsa classes Monday, Tuesday, Thursday and Saturday evenings. About $25 a class, packages available. Upcoming socials: IRÔKO Fuego Salsa & Bachata Social (Dec 12, Dec 26); IRÔKO December Beginner Práctica (Dec 18)."},
+  districtdance:{name:"District Dance Academy",type:"school",area:"Clearwater & Pinellas",addr:"11141 US Hwy 19 N, Clearwater, FL",lat:27.88,lon:-82.702,src:"check",seen:"2026-12-09",
+    about:"Bachata Sensual Wednesdays at 6:30 PM.",
+    note:"From public listings; approximate pin. Confirm first."},
+  dancepassion:{name:"Dance Passion",type:"school",area:"St. Petersburg",addr:"6626 Central Ave, St. Petersburg, FL",lat:27.771,lon:-82.7275,src:"site",seen:"2026-12-09",
+    about:"Studio with a beginner-friendly Wednesday 7 PM class in rotating styles. Publishes a Tampa Bay ‘where to dance’ guide."},
+  casa21:{name:"Casa 21 Restaurant Bar & Grill",type:"night",area:"Tampa",addr:"4235 W Waters Ave, Tampa, FL 33614",lat:28.0247,lon:-82.5085,src:"site",seen:"2026-12-09",
+    about:"Salsa World Wednesdays and Latin Vibes Fridays by Stormy Bay Entertainment, each with a free class."},
+  lbar:{name:"L Bar, Seminole Hard Rock Tampa",type:"night",area:"Tampa",addr:"5223 Orient Rd, Tampa, FL 33610",lat:27.9947,lon:-82.3685,src:"site",seen:"2026-12-09",
+    about:"Latin Thursdays ‘Noche Latina’ by Stormy Bay Entertainment. Free admission."},
   riverwalk:{name:"MacDill Park, Tampa Riverwalk",type:"night",area:"Tampa",addr:"100 N Ashley Dr, Tampa, FL 33602",lat:27.9445,lon:-82.4592,src:"check",seen:"2026-11-13",
     about:"Outdoor Latin dance class and salsa party by RELPro, usually the 4th Saturday. $1 suggested donation.",note:"Outdoors and not every week; confirm the date."},
   redthread:{name:"Red Thread",type:"night",area:"St. Petersburg",addr:"300 1st Ave N, St. Petersburg, FL 33701",lat:27.7728,lon:-82.6390,src:"check",seen:"2026-09-20",
     about:"Salsa Society socials with a class, on irregular Sundays. Last edition seen Sept 20, 2026.",note:"No newer date posted; confirm first."},
-  steep:{name:"Steep Station Kava Bar",type:"night",area:"St. Petersburg",addr:"2235 1st Ave S, St. Petersburg, FL",lat:27.7693,lon:-82.6640,src:"check",seen:"2026-09-24",
-    about:"Bachata Jungle: bachata-heavy socials with a class, on irregular Thursdays. Last edition seen Sept 24, 2026.",note:"No newer date posted; confirm first."}
+  steep:{name:"Steep Station Kava Bar",type:"night",area:"St. Petersburg",addr:"2235 1st Ave S, St. Petersburg, FL",lat:27.7693,lon:-82.664,src:"site",seen:"2026-12-09",
+    about:"Bachata Jungle: bachata-heavy socials with a class, on irregular Thursdays. Last edition seen Sept 24, 2026."},
+  royalpalmballr:{name:"Royal Palm Ballroom, Saddlebrook Resort",type:"night",area:"Tampa",addr:"5700 Saddlebrook Way, Wesley Chapel, FL 33543",lat:28.2349,lon:-82.3293,src:"site",seen:"2026-12-09",
+    about:"Styles: Salsa."},
+  launinmartmace:{name:"La Unión Martí-Maceo",type:"event",area:"Tampa",addr:"1226 E 7th Ave, Tampa, FL 33605",lat:27.9603,lon:-82.4464,src:"site",seen:"2026-12-09",
+    about:"Styles: Other Latin, Salsa."},
+  bluemiragenigh:{name:"Blue Mirage Nightclub (formerly Hefe Nightclub)",type:"night",area:"Tampa",addr:"5305 N Armenia Ave, Tampa, FL 33603",lat:27.9944,lon:-82.4844,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Other Latin, Salsa."},
+  thebricks:{name:"The Bricks",type:"night",area:"Tampa",addr:"1327 E 7th Ave, Tampa, FL 33605",lat:27.9602,lon:-82.4451,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa."},
+  gasparilladist:{name:"Gasparilla Distillery & Cocktail Bar",type:"night",area:"Tampa",addr:"2102 E 4th Ave, Tampa, FL 33605",lat:27.9581,lon:-82.4354,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa. Thursday de Rumba: once a month, date varies (see dated events below)."},
+  tatosalsadance:{name:"TaToSalsa Dance Studio",type:"school",area:"Tampa",addr:"2901 W Busch Blvd, Suite 1024, Tampa, FL 33618",lat:28.0358,lon:-82.4905,src:"site",seen:"2026-12-09",
+    about:"Dance classes (Bachata, Salsa, Salsa (Cuban/Casino), Salsa (On1), Salsa On2 (Mambo))."},
+  laherenciadeyb:{name:"La Herencia de Ybor",type:"night",area:"Tampa",addr:"1817 E 7th Ave, Tampa, FL 33605",lat:27.9602,lon:-82.439,src:"site",seen:"2026-12-09",
+    about:"Styles: Salsa. Upcoming socials: Sabrosura Sundays (Dec 27)."},
+  hydeparkcafe:{name:"Hyde Park Cafe",type:"night",area:"Tampa",addr:"1806 W Platt St, Tampa, FL 33606",lat:27.9418,lon:-82.478,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Other Latin, Salsa."},
+  bellobarkitche:{name:"Bello Bar & Kitchen",type:"night",area:"Tampa",addr:"1811 N 15th St, Tampa, FL 33605",lat:27.9604,lon:-82.4429,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Other Latin, Salsa."},
+  outcastbrewing:{name:"Outcast Brewing Company",type:"night",area:"St. Petersburg",addr:"1776 11th Ave N, St. Petersburg, FL 33713",lat:27.7829,lon:-82.6571,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa. Salsa Dancing + Tacos with Salsa My Love: once a month, date varies (see dated events below)."},
+  omaddysbargril:{name:"O’Maddy’s Bar & Grille (2nd deck)",type:"night",area:"Tampa",addr:"5405 Shore Blvd S, Gulfport, FL 33707",lat:27.7378,lon:-82.7066,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa."},
+  robertsrecreat:{name:"Roberts Recreation Center",type:"school",area:"St. Petersburg",addr:"1246 50th Ave N, St. Petersburg, FL 33703",lat:27.8175,lon:-82.6514,src:"site",seen:"2026-12-09",
+    about:"Dance classes (Bachata)."},
+  cubancivicclub:{name:"Cuban Civic Club",type:"event",area:"Tampa",addr:"10905 Memorial Hwy, Tampa, FL 33615",lat:28.0139,lon:-82.6031,src:"site",seen:"2026-12-09",
+    about:"Styles: Salsa."},
+  imaginemuseum:{name:"Imagine Museum",type:"event",area:"St. Petersburg",addr:"1901 Central Ave, St. Petersburg, FL 33713",lat:27.7712,lon:-82.659,src:"site",seen:"2026-12-09",
+    about:"Styles: Salsa."},
+  tavernaontheba:{name:"Taverna On The Bay",type:"event",area:"Tampa",addr:"5501 Gulf Blvd, Suite 113, St. Pete Beach, FL 33706",lat:27.7294,lon:-82.7431,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa."},
+  redstarlivetam:{name:"Red Star Live Tampa Bar & Grill",type:"event",area:"Tampa",addr:"9847 E Adamo Dr, Tampa, FL 33619",lat:27.9473,lon:-82.3424,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa."},
+  hiltonstpeters:{name:"Hilton St. Petersburg Carillon Park (poolside)",type:"event",area:"St. Petersburg",addr:"950 Lake Carillon Dr, St. Petersburg, FL 33716",lat:27.8914,lon:-82.6664,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa."},
+  centennialpark:{name:"Centennial Park",type:"event",area:"Tampa",addr:"1800 E 8th Ave, Tampa, FL 33605",lat:27.961,lon:-82.4392,src:"site",seen:"2026-12-09",
+    about:"Styles: Salsa."}
 },
-EVENTS:[],
+EVENTS:[
+  {id:"gulfportgr12102",title:"Gulfport Groove: Bachata & Salsa Overlooking the Water",start:"2026-12-10T19:00",end:"2026-12-11T00:00",venue:"omaddysbargril",tag:"Social",details:"7 PM - 12 AM (beginner class 7 PM). By RELPro Events & Entertainment. Styles: Bachata, Salsa. Price: $10."},
+  {id:"christmass1211",title:"Christmas Social with TaToSalsa",start:"2026-12-11T20:00",end:"2026-12-12T02:00",venue:"tatosalsadance",tag:"Social",details:"8 PM - 2 AM. Styles: Salsa, Bachata. Price: $25."},
+  {id:"bachatainv1211",title:"Bachata Invasion",start:"2026-12-11T20:00",end:"2026-12-12T01:00",venue:"dancefactory",tag:"Social",details:"Monthly edition (second friday). 8 PM bachata workshop; social 9 PM - 1 AM. By RELPro Events & Entertainment. Styles: Bachata, Salsa. Price: $12 (workshop included)."},
+  {id:"irkofuegos1212",title:"IRÔKO Fuego Salsa & Bachata Social",start:"2026-12-12T21:00",end:"2026-12-13T03:00",venue:"iroko",tag:"Social",details:"9:00 PM - 3:00 AM. Styles: Salsa, Bachata. Price: $15 presale / $20 door."},
+  {id:"salsadanci1213",title:"Salsa Dancing + Tacos with Salsa My Love",start:"2026-12-13T16:00",end:"2026-12-13T20:30",venue:"outcastbrewing",tag:"Social",details:"4:00 PM - 8:30 PM (free bachata class 4-5 PM). Styles: Salsa, Bachata. Price: Free."},
+  {id:"thursdayde1217",title:"Thursday de Rumba",start:"2026-12-17T19:00",end:"2026-12-18T00:00",venue:"gasparilladist",tag:"Social",details:"7 PM meet & greet, 8 PM class, 9 PM - 12 AM social. By Tonos Latin Dance. Styles: Salsa, Bachata. Price: $15 general / $12 Tonos students."},
+  {id:"labnightwi1218",title:"Lab Night with AI Urbano",start:"2026-12-18T19:00",end:"2026-12-19T00:00",venue:"dancefactory",tag:"Social",details:"7 PM - 12 AM (free class 7-8 PM). By AI Urbano x Official Dance Theory. Styles: Bachata. Price: $12; free for Wednesday class members."},
+  {id:"irkodecemb1218",title:"IRÔKO December Beginner Práctica",start:"2026-12-18T20:00",end:"2026-12-18T23:00",venue:"iroko",tag:"Social",details:"8:00 PM - 11:00 PM. Price: $10 plus card fees."},
+  {id:"randygonza1218",title:"Randy Gonzalez & Guests: New Artist Reveal",start:"2026-12-18T20:30",end:"2026-12-18T22:30",venue:"cubancivicclub",tag:"Social",details:"8:30 PM - 10:30 PM (doors 7:30). By Roxy Barreiro. Styles: Salsa."},
+  {id:"latindance1219",title:"Latin Dance Winter Wonderland Night",start:"2026-12-19T18:00",end:"2026-12-19T19:30",venue:"imaginemuseum",tag:"Social",details:"6:00 PM - 7:30 PM (doors 5 PM). By Imagine Museum (performers Flair Entertainment). Styles: Salsa. Price: Museum admission included."},
+  {id:"navidadcon1219",title:"Navidad con Salsa: Live Salsa Christmas Concert",start:"2026-12-19T19:00",end:"2026-12-20T01:00",venue:"royalpalmballr",tag:"Live band",details:"7:00 PM - 1:00 AM (beginner salsa lesson 7:30 PM). By Maloof Entertainment. Styles: Salsa. Price: GA about $25-30 (early bird $25); tables $200-350."},
+  {id:"bachatajun1224",title:"Bachata Jungle: Grinchmas Edition",start:"2026-12-24T19:00",end:"2026-12-25T00:00",venue:"steep",tag:"Social",details:"7 PM - 12 AM. By RELPro Events & Entertainment. Styles: Bachata, Salsa. Price: $15."},
+  {id:"irkofuegos1226",title:"IRÔKO Fuego Salsa & Bachata Social",start:"2026-12-26T21:00",end:"2026-12-27T03:00",venue:"iroko",tag:"Social",details:"9:00 PM - 3:00 AM. Styles: Salsa, Bachata. Price: $20 presale / $25 door."},
+  {id:"sabrosuras1227",title:"Sabrosura Sundays",start:"2026-12-27T15:00",end:"2026-12-27T20:00",venue:"laherenciadeyb",tag:"Social",details:"3 PM - 8 PM (free class). By TaToSalsa. Styles: Salsa. Price: $20 / $15 TaToSalsa students."},
+  {id:"latindance1229",title:"Latin Dance Singles Mixer",start:"2026-12-29T19:00",end:"2026-12-29T22:00",venue:"tavernaontheba",tag:"Social",details:"7 PM - 10 PM. By LUV TALK INC. with Playa Weekender. Styles: Salsa, Bachata."},
+  {id:"ringin20271231",title:"Ring In 2027: NYE Latin Dance Party",start:"2026-12-31T20:00",venue:"redstarlivetam",tag:"New Year’s",details:"8:00 PM. By RELPro Events & Entertainment. Styles: Salsa, Bachata. Price: About $31 with fees."},
+  {id:"celebraten1231",title:"Celebrate NYE: Honoring Your Achievements and Resilience",start:"2026-12-31T21:00",end:"2027-01-01T01:00",venue:"launinmartmace",tag:"New Year’s",details:"9:00 PM - 1:00 AM. By Jesus Puerto (Eventbrite organizer). Styles: Salsa."},
+  {id:"bachatacit0107",title:"Bachata (city rec class)",start:"2027-01-07",allDay:true,venue:"robertsrecreat",tag:"Class",details:"Monthly edition (thursday (session jan 7 - jan 28 2027)). By St. Petersburg Parks & Recreation (teacher Carlos Bardales). Styles: Bachata. Price: $35 for the 4-week session. Time not posted."},
+  {id:"bachatainv01082",title:"Bachata Invasion",start:"2027-01-08T20:00",end:"2027-01-09T01:00",venue:"dancefactory",tag:"Social",details:"8 PM workshop; social 9 PM - 1 AM. By RELPro Events & Entertainment. Styles: Bachata, Salsa. Price: $12 (workshop included)."},
+  {id:"salsaconcr0113",title:"Salsa con Cristo: Salsa & Bachata Night",start:"2027-01-13T18:30",end:"2027-01-13T22:00",venue:"thebricks",tag:"Social",details:"Monthly edition (second wednesday). 6:30 PM beginner class; social 7:30-10 PM. By La Caleña. Styles: Salsa, Bachata. Price: $15 presale / $20 door."},
+  {id:"bachatacit0114",title:"Bachata (city rec class)",start:"2027-01-14",allDay:true,venue:"robertsrecreat",tag:"Class",details:"Monthly edition (thursday (session jan 7 - jan 28 2027)). By St. Petersburg Parks & Recreation (teacher Carlos Bardales). Styles: Bachata. Price: $35 for the 4-week session. Time not posted."},
+  {id:"gulfportgr0114",title:"Gulfport Groove: Bachata & Salsa Overlooking the Water",start:"2027-01-14T19:00",end:"2027-01-15T00:00",venue:"omaddysbargril",tag:"Social",details:"Monthly edition (second thursday). 7 PM - 12 AM (beginner class 7 PM). By RELPro Events & Entertainment. Styles: Bachata, Salsa. Price: $10."},
+  {id:"tumbathurs0114",title:"Tumbaó Thursday Dance Social",start:"2027-01-14T21:00",end:"2027-01-15T01:00",venue:"tatosalsadance",tag:"Social",details:"9 PM - 1 AM (free class 9-9:30 PM). Styles: Salsa, Bachata. Price: $20 / $15 TaToSalsa students."},
+  {id:"saddlebroo0116",title:"Saddlebrook Live",start:"2027-01-16",allDay:true,venue:"royalpalmballr",tag:"Social",details:"Monthly edition (third saturday). By Maloof Entertainment. Styles: Salsa. Time not posted."},
+  {id:"2daymusica0116",title:"2 Day Musicality Workshops with Mario B Gonzalez",start:"2027-01-16T13:00",end:"2027-01-16T15:00",venue:"dancefactory",tag:"Workshop",details:"Jan 16 1-3 PM (timing); Jan 17 12-2 PM (intermediate musicality). By RELPro Events & Entertainment. Styles: Salsa. Price: Early bird $100 both days / $50 day 1; day-of $150 / $75."},
+  {id:"culturaasu0117",title:"Cultura: A Sunday of Music, Dance & Culture",start:"2027-01-17T16:00",end:"2027-01-17T21:00",venue:"launinmartmace",tag:"Social",details:"4:00 PM - 9:00 PM (class 4 PM). By RELPro Events & Entertainment. Styles: Salsa, Other Latin. Price: $15 advance, $20 door."},
+  {id:"bachatacit0121",title:"Bachata (city rec class)",start:"2027-01-21",allDay:true,venue:"robertsrecreat",tag:"Class",details:"Monthly edition (thursday (session jan 7 - jan 28 2027)). By St. Petersburg Parks & Recreation (teacher Carlos Bardales). Styles: Bachata. Price: $35 for the 4-week session. Time not posted."},
+  {id:"sundaydesa0124",title:"Sunday de Sabrosura",start:"2027-01-24T15:00",end:"2027-01-24T20:00",venue:"laherenciadeyb",tag:"Social",details:"Monthly edition (fourth sunday). 3 PM - 8 PM (free class). By TaToSalsa. Styles: Salsa. Price: $20 / $15 TaToSalsa students."},
+  {id:"bachatacit0128",title:"Bachata (city rec class)",start:"2027-01-28",allDay:true,venue:"robertsrecreat",tag:"Class",details:"Monthly edition (thursday (session jan 7 - jan 28 2027)). By St. Petersburg Parks & Recreation (teacher Carlos Bardales). Styles: Bachata. Price: $35 for the 4-week session. Time not posted."},
+  {id:"salsahouse0206",title:"Salsa House ft. DJ MamboTribe",start:"2027-02-06T21:00",end:"2027-02-07T02:00",venue:"redstarlivetam",tag:"Social",details:"9 PM - 2 AM (salsa class 9 PM). By RELPro Events & Entertainment. Styles: Salsa. Price: $12 advance / $15 door."},
+  {id:"salsaconcr0210",title:"Salsa con Cristo: Salsa & Bachata Night",start:"2027-02-10T18:30",end:"2027-02-10T22:00",venue:"thebricks",tag:"Social",details:"Monthly edition (second wednesday). 6:30 PM beginner class; social 7:30-10 PM. By La Caleña. Styles: Salsa, Bachata. Price: $15 presale / $20 door."},
+  {id:"gulfportgr0211",title:"Gulfport Groove: Bachata & Salsa Overlooking the Water",start:"2027-02-11T19:00",end:"2027-02-12T00:00",venue:"omaddysbargril",tag:"Social",details:"Monthly edition (second thursday). 7 PM - 12 AM (beginner class 7 PM). By RELPro Events & Entertainment. Styles: Bachata, Salsa. Price: $10."},
+  {id:"bachatainv0212",title:"Bachata Invasion",start:"2027-02-12T20:00",end:"2027-02-13T01:00",venue:"dancefactory",tag:"Social",details:"Monthly edition (second friday). 8 PM bachata workshop; social 9 PM - 1 AM. By RELPro Events & Entertainment. Styles: Bachata, Salsa. Price: $12 (workshop included)."},
+  {id:"saddlebroo0220",title:"Saddlebrook Live",start:"2027-02-20",allDay:true,venue:"royalpalmballr",tag:"Social",details:"Monthly edition (third saturday). By Maloof Entertainment. Styles: Salsa. Time not posted."},
+  {id:"sundaydesa0228",title:"Sunday de Sabrosura",start:"2027-02-28T15:00",end:"2027-02-28T20:00",venue:"laherenciadeyb",tag:"Social",details:"Monthly edition (fourth sunday). 3 PM - 8 PM (free class). By TaToSalsa. Styles: Salsa. Price: $20 / $15 TaToSalsa students."},
+  {id:"besodelsol0307",title:"Beso del Sol Tampa Bay Latin Dance Pool Party",start:"2027-03-07T16:00",venue:"hiltonstpeters",tag:"Pool party",details:"4:00 PM. By RELPro Events & Entertainment. Styles: Salsa, Bachata. Price: About $19 with fees."},
+  {id:"salsaconcr0310",title:"Salsa con Cristo: Salsa & Bachata Night",start:"2027-03-10T18:30",end:"2027-03-10T22:00",venue:"thebricks",tag:"Social",details:"Monthly edition (second wednesday). 6:30 PM beginner class; social 7:30-10 PM. By La Caleña. Styles: Salsa, Bachata. Price: $15 presale / $20 door."},
+  {id:"gulfportgr0311",title:"Gulfport Groove: Bachata & Salsa Overlooking the Water",start:"2027-03-11T19:00",end:"2027-03-12T00:00",venue:"omaddysbargril",tag:"Social",details:"Monthly edition (second thursday). 7 PM - 12 AM (beginner class 7 PM). By RELPro Events & Entertainment. Styles: Bachata, Salsa. Price: $10."},
+  {id:"bachatainv0312",title:"Bachata Invasion",start:"2027-03-12T20:00",end:"2027-03-13T01:00",venue:"dancefactory",tag:"Social",details:"Monthly edition (second friday). 8 PM bachata workshop; social 9 PM - 1 AM. By RELPro Events & Entertainment. Styles: Bachata, Salsa. Price: $12 (workshop included)."},
+  {id:"saddlebroo0320",title:"Saddlebrook Live",start:"2027-03-20",allDay:true,venue:"royalpalmballr",tag:"Social",details:"Monthly edition (third saturday). By Maloof Entertainment. Styles: Salsa. Time not posted."},
+  {id:"cubansandw0321",title:"Cuban Sandwich Festival Ybor City",start:"2027-03-21T12:00",end:"2027-03-21T18:00",venue:"centennialpark",tag:"Festival",details:"12 PM - 6 PM. By Hispanic CRF. Styles: Salsa. Price: Free general admission."},
+  {id:"sundaydesa0328",title:"Sunday de Sabrosura",start:"2027-03-28T15:00",end:"2027-03-28T20:00",venue:"laherenciadeyb",tag:"Social",details:"Monthly edition (fourth sunday). 3 PM - 8 PM (free class). By TaToSalsa. Styles: Salsa. Price: $20 / $15 TaToSalsa students."}
+],
 WEEKLY:[
-  {title:"Salsa classes",days:[1,2,4,6],time:"7:00 PM – 10:00 PM",venue:"iroko",how:"check",details:"Group salsa classes. About $25."},
-  {title:"Salsa World Wednesdays",days:[3],time:"8:00 PM – 1:00 AM",venue:"casa21",how:"check",details:"Free class 8:30 PM, then DJ. Free before 9 PM with preregistration, $10 after."},
-  {title:"Bachata Sensual Wednesdays",days:[3],time:"6:30 PM",venue:"districtdance",how:"check",details:"Bachata sensual class and practice."},
-  {title:"Latin Thursdays ‘Noche Latina’",days:[4],time:"8:00 PM – 1:00 AM",venue:"lbar",how:"check",details:"Salsa and Latin social. Free."},
-  {title:"Friday Latin Nights",days:[5],time:"7:00 PM – 2:00 AM",venue:"dancefactory",how:"check",details:"Bachata classes 7 & 8 PM, intro class 9 PM, social from 10 PM. $10, BYOB ($15 corkage)."},
-  {title:"Latin Vibes Fridays",days:[5],time:"9:00 PM – 3:00 AM",venue:"casa21",how:"check",details:"Free salsa lesson by Tonos Latin Dance at 9 PM. $10."},
+        {title:"Friday Latin Nights",days:[5],time:"7:00 PM – 2:00 AM",venue:"dancefactory",how:"check",off:["2026-12-11","2026-12-18","2027-01-08","2027-02-12","2027-03-12"],details:"Bachata classes 7 & 8 PM, intro class 9 PM, social from 10 PM. $10, BYOB ($15 corkage)."},
   {title:"Salsa on the Riverwalk",days:[6],time:"6:00 PM – 8:00 PM",venue:"riverwalk",how:"sometimes",details:"Class then social, usually the 4th Saturday. $1 donation."},
   {title:"Salsa Society",days:[0],time:"5:00 PM – 10:00 PM",venue:"redthread",how:"sometimes",details:"Irregular Sundays with a 5 PM class. About $15."},
-  {title:"Bachata Jungle",days:[4],time:"7:00 PM – 12:00 AM",venue:"steep",how:"sometimes",details:"Irregular Thursdays. Class 7 PM, then mostly bachata."}
+  {title:"Bachata Jungle",days:[4],time:"7:00 PM – 12:00 AM",venue:"steep",how:"sometimes",off:["2026-12-24"],details:"Irregular Thursdays. Class 7 PM, then mostly bachata."},
+  {title:"IRÔKO Monday Classes",days:[1],time:"6:00 PM",venue:"iroko",how:"weekly",details:"6:00 PM (last class starts 8:00 PM). Styles: Salsa, body movement. Price: $25 drop-in; 4 classes $100."},
+  {title:"IRÔKO Tuesday Classes",days:[2],time:"6:00 PM",venue:"iroko",how:"weekly",details:"6:00 PM (last class starts 8:00 PM). Styles: Salsa, Bachata. Price: $25 drop-in; 4 classes $100."},
+  {title:"IRÔKO Wednesday Classes",days:[3],time:"6:00 PM",venue:"iroko",how:"weekly",details:"6:00 PM (last class starts 8:00 PM). Styles: Salsa, Cali-style salsa. Price: $25 drop-in; 4 classes $100."},
+  {title:"IRÔKO Thursday Classes",days:[4],time:"6:00 PM",venue:"iroko",how:"weekly",details:"6:00 PM (last class starts 9:00 PM). Styles: Salsa, Afro-Cuban. Price: $25 drop-in; 4 classes $100."},
+  {title:"IRÔKO Bachata Fridays",days:[5],time:"6:00 PM",venue:"iroko",how:"weekly",details:"6:00 PM (last class starts 7:00 PM). Styles: Bachata. Price: $25 drop-in; 4 classes $100."},
+  {title:"IRÔKO Saturday Classes",days:[6],time:"12:00 PM",venue:"iroko",how:"weekly",details:"12:00 PM (last class starts 3:00 PM). Styles: Salsa (Cali, Casino/Rueda), ladies styling. Price: $25 drop-in; 4 classes $100."},
+  {title:"Salsa World Wednesdays Latin Night",days:[3],time:"8:00 PM – 1:00 AM",venue:"casa21",how:"weekly",details:"8 PM - 1 AM (salsa class 8-9 PM, social after). By Stormy Bay Entertainment. Styles: Salsa, Bachata, Other Latin."},
+  {title:"Latin Vibes Fridays",days:[5],time:"9:00 PM – 3:00 AM",venue:"bluemiragenigh",how:"weekly",details:"By Stormy Bay Entertainment with Tonos Latin Dance. Styles: Salsa, Bachata, Other Latin."},
+  {title:"Latin Nights at L Bar",days:[4],time:"8:00 PM – 1:00 AM",venue:"lbar",how:"weekly",details:"Styles: Other Latin. Price: No cover listed."},
+  {title:"Spanglish Saturdays",days:[6],time:"9:00 PM – 11:00 PM",venue:"hydeparkcafe",how:"weekly",details:"Doors 9 PM (open bar 9-11 PM), to 3 AM. By Stormy Bay Entertainment with Candela Pura. Styles: Salsa, Bachata, Other Latin."},
+  {title:"TAMPA VICE Latin Night",days:[4],time:"8:00 PM – 12:00 AM",venue:"bellobarkitche",how:"weekly",details:"8 PM - 12 AM (free beginner salsa class 8:30 PM). By DJ Dempsy. Styles: Salsa, Bachata, Other Latin. Price: Class free; cover not listed."},
+  {title:"TaToSalsa Monday Classes",days:[1],time:"6:30 PM – 9:30 PM",venue:"tatosalsadance",how:"weekly",details:"Styles: Salsa (On1). Price: $25 drop-in; 4/6/8 classes $75/$95/$115; unlimited $145/mo."},
+  {title:"TaToSalsa Tuesday Classes",days:[2],time:"7:30 PM – 9:30 PM",venue:"tatosalsadance",how:"weekly",details:"Styles: Salsa On2 (Mambo). Price: $25 drop-in; 4/6/8 classes $75/$95/$115; unlimited $145/mo."},
+  {title:"TaToSalsa Wednesday Classes",days:[3],time:"7:00 PM",venue:"tatosalsadance",how:"weekly",details:"7:00 PM (last class starts 8:15 PM). Styles: Bachata. Price: $25 drop-in; 4/6/8 classes $75/$95/$115; unlimited $145/mo."},
+  {title:"Casino Classes at TaToSalsa (Salsa Xtreme)",days:[4],time:"7:00 PM – 10:00 PM",venue:"tatosalsadance",how:"weekly",details:"By Salsa Xtreme Dance (at TaToSalsa). Styles: Salsa (Cuban/Casino). Price: $15 drop-in; packages available."},
+  {title:"Rueda de Casino Mondays (Dame Salsa Cubana)",days:[1],time:"6:30 PM – 9:30 PM",venue:"dancefactory",how:"weekly",details:"By Dame Salsa Cubana. Styles: Salsa (Cuban/Casino), Rueda. Price: $20 walk-in; 5-class card $60."},
+  {title:"Tuesday Salsa with Jae Phillips",days:[2],time:"7:00 PM – 10:00 PM",venue:"dancefactory",how:"weekly",details:"By Jae Phillips Dance Studios. Styles: Salsa. Price: $30 drop-in or $120 / 4 weeks; 9 PM practice social $10 (free for class members)."},
+  {title:"Wednesday Bachata with AI Urbano",days:[3],time:"7:00 PM – 10:00 PM",venue:"dancefactory",how:"weekly",details:"By AI Urbano / Official Dance Theory. Styles: Bachata (urban). Price: $80 per 4-week track; $15 holiday drop-in."},
+  {title:"Thursday Bachata with BSO",days:[4],time:"7:00 PM – 9:30 PM",venue:"dancefactory",how:"weekly",details:"By BSO Latin Dance. Styles: Bachata, Bachata (sensual). Price: $25 per class or $40 both; $10 first-class trial."},
+  {title:"Ésmooth Wednesday Classes",days:[3],time:"6:30 PM – 9:30 PM",venue:"districtdance",how:"weekly",details:"By Ésmooth Motions (Julio Herrera). Styles: Bachata (sensual), Salsa (Cuban). Price: $15 per class."},
+  {title:"Dance Passion Wednesday Group Class",days:[3],time:"7:00 PM",venue:"dancepassion",how:"weekly",details:"By Dance Passion FL. Styles: Salsa, Bachata, ballroom. Price: $20."}
 ],
 UNMAPPED_SCHOOLS:[
   {name:"Tato Salsa Dance Studio",about:"Tampa school for salsa, bachata and On2 (tatosalsa.com)."},
@@ -1043,23 +1274,35 @@ DJS:[]};
 DATA["tallahassee"]={
 AREAS:["Tallahassee"],
 VENUES:{
-  studiod:{name:"Studio D (Tallahassee Salsa Dancers)",type:"school",area:"Tallahassee",addr:"2525 Apalachee Pkwy, Suite 8, Tallahassee, FL 32301",lat:30.4300,lon:-84.2400,src:"check",seen:"2026-07-25",
-    about:"Latin dance studio and home of Tallahassee Salsa Dancers: group and private lessons, workshops and monthly salsa & bachata socials with DJ Dev (about $10–25).",
-    note:"No social posted since July 25, 2026. Check tallahasseesalsa.com or their Facebook group for the next date."}
+  studiod:{name:"Studio D (Tallahassee Salsa Dancers)",type:"school",area:"Tallahassee",addr:"2525 Apalachee Pkwy, Suite 8, Tallahassee, FL 32301",lat:30.43,lon:-84.24,src:"site",seen:"2026-12-09",
+    about:"Latin dance studio and home of Tallahassee Salsa Dancers: group and private lessons, workshops and monthly salsa & bachata socials with DJ Dev (about $10–25). Studio D Monthly Salsa Bachata Social: once a month, date varies."}
 },
-EVENTS:[],
-WEEKLY:[],
+EVENTS:[
+  {id:"strictlysa1209",title:"Strictly Salsa Party",start:"2026-12-09T20:00",end:"2026-12-09T21:30",venue:"studiod",tag:"Social",details:"Monthly edition (second wednesday of the month). 8:00 PM - 9:30 PM. By Studio D (Tallahassee Latin Dance). Styles: Salsa. Price: $5."},
+  {id:"studiodlat1212",title:"Studio D Latin Dance Holiday Party",start:"2026-12-12T20:00",end:"2026-12-13T00:00",venue:"studiod",tag:"Social",details:"8:00 PM - midnight. By Studio D (Tallahassee Latin Dance). Styles: Salsa, Bachata, Other Latin. Price: Advance $15 workshop+social, $10 social only; door $20 / $15."},
+  {id:"nyepartyat1231",title:"NYE Party at Studio D",start:"2026-12-31T22:00",end:"2027-01-01T01:00",venue:"studiod",tag:"New Year’s",details:"10:00 PM - 1:00 AM. By Studio D (Tallahassee Latin Dance). Styles: Salsa, Bachata, Other Latin. Price: $15 advance / $20 door (food included)."},
+  {id:"bachatafev0107",title:"Bachata Fever (Open Level Bachata + party)",start:"2027-01-07T20:00",end:"2027-01-08T00:00",venue:"studiod",tag:"Social",details:"Monthly edition (first thursday of the month). Class 8:00 PM - 9:30 PM; party 9:30 PM - midnight. By Studio D (Tallahassee Latin Dance). Styles: Bachata."},
+  {id:"strictlysa0113",title:"Strictly Salsa Party",start:"2027-01-13T20:00",end:"2027-01-13T21:30",venue:"studiod",tag:"Social",details:"Monthly edition (second wednesday of the month). 8:00 PM - 9:30 PM. By Studio D (Tallahassee Latin Dance). Styles: Salsa. Price: $5."},
+  {id:"jemiraandb0123",title:"Jemira and Bambu Sensual Bachata Workshop and Social",start:"2027-01-23T20:00",end:"2027-01-24T00:00",venue:"studiod",tag:"Workshop",details:"Workshop 8:00 PM - 9:30 PM; social 9:30 PM - midnight. By Studio D (Tallahassee Latin Dance). Styles: Bachata, Salsa, Other Latin. Price: Workshop+social $20 advance / $25 door; social only $10 / $15."},
+  {id:"bachatafev0204",title:"Bachata Fever (Open Level Bachata + party)",start:"2027-02-04T20:00",end:"2027-02-05T00:00",venue:"studiod",tag:"Social",details:"Monthly edition (first thursday of the month). Class 8:00 PM - 9:30 PM; party 9:30 PM - midnight. By Studio D (Tallahassee Latin Dance). Styles: Bachata."},
+  {id:"strictlysa0210",title:"Strictly Salsa Party",start:"2027-02-10T20:00",end:"2027-02-10T21:30",venue:"studiod",tag:"Social",details:"Monthly edition (second wednesday of the month). 8:00 PM - 9:30 PM. By Studio D (Tallahassee Latin Dance). Styles: Salsa. Price: $5."},
+  {id:"bachatafev0304",title:"Bachata Fever (Open Level Bachata + party)",start:"2027-03-04T20:00",end:"2027-03-05T00:00",venue:"studiod",tag:"Social",details:"Monthly edition (first thursday of the month). Class 8:00 PM - 9:30 PM; party 9:30 PM - midnight. By Studio D (Tallahassee Latin Dance). Styles: Bachata."},
+  {id:"strictlysa0310",title:"Strictly Salsa Party",start:"2027-03-10T20:00",end:"2027-03-10T21:30",venue:"studiod",tag:"Social",details:"Monthly edition (second wednesday of the month). 8:00 PM - 9:30 PM. By Studio D (Tallahassee Latin Dance). Styles: Salsa. Price: $5."}
+],
+WEEKLY:[
+  {title:"Beginner and Intermediate Bachata Thursdays",days:[4],time:"8:00 PM",venue:"studiod",how:"weekly",off:["2027-01-07","2027-02-04","2027-03-04"],details:"Beginner 8:00 PM; Intermediate 9:00 PM. By Studio D (Tallahassee Latin Dance). Styles: Bachata. Price: $5 drop-in."}
+],
 UNMAPPED_SCHOOLS:[],
 DJS:[{name:"DJ Dev",plays:"Tallahassee Salsa Dancers socials at Studio D"}]};
 DATA["pensacola"]={
 AREAS:["Downtown Pensacola"],
 VENUES:{
-  phineas:{name:"Phineas Phogg’s at Seville Quarter",type:"night",area:"Downtown Pensacola",addr:"130 E Government St, Pensacola, FL 32502",lat:30.4103,lon:-87.2120,src:"check",seen:"2026-11-13",
-    about:"Noche Tropical Latin Night on Wednesdays by Latin Flavor Entertainment, with Salsa Basics taught by Hannah from 7 PM.",note:"Listed weekly through Dec 9 on two public calendars; confirm price with the organizer."}
+  phineas:{name:"Phineas Phogg’s at Seville Quarter",type:"night",area:"Downtown Pensacola",addr:"130 E Government St, Pensacola, FL 32502",lat:30.4103,lon:-87.212,src:"site",seen:"2026-12-09",
+    about:"Noche Tropical Latin Night on Wednesdays by Latin Flavor Entertainment, with Salsa Basics taught by Hannah from 7 PM."}
 },
 EVENTS:[],
 WEEKLY:[
-  {title:"Noche Tropical Latin Night",days:[3],time:"7:00 PM – 1:00 AM",venue:"phineas",how:"weekly",details:"Salsa Basics class with Hannah, then Latin social."}
+  {title:"Noche Tropical - Latin Night",days:[3],time:"7:00 PM – 9:00 PM",venue:"phineas",how:"weekly",details:"7:00 PM - 9:00 PM (venue page). By Latin Flavor Entertainment with Seville Quarter. Styles: Salsa, Bachata, Merengue. Missing: price."}
 ],
 UNMAPPED_SCHOOLS:[],
 DJS:[]};
@@ -1067,6 +1310,161 @@ SHAPES.DAB=[[[29.05,-81.25],[29.40,-81.25],[29.40,-81.085],[29.30,-81.045],[29.2
 SHAPES.TLH=[[[30.30,-84.45],[30.60,-84.45],[30.60,-84.10],[30.30,-84.10]]];
 SHAPES.PNS=[[[30.38,-87.40],[30.60,-87.40],[30.60,-87.05],[30.40,-87.05],[30.395,-87.15],[30.405,-87.21],[30.39,-87.28],[30.38,-87.32]]];
 
+// Chicago: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
+DATA["chicago"]={
+AREAS:["Chicago"],
+VENUES:{
+  mayambodanceco:{name:"Mayambo Dance Company studio",type:"event",area:"Chicago",addr:"2539 W. North Ave, Chicago, IL 60647",lat:41.9102,lon:-87.6911,src:"site",seen:"2026-12-04",
+    about:"Styles: Bachata, Other Latin, Salsa. Upcoming socials: Mayambo Holiday Social (Dec 19)."},
+  latinrhythmsac:{name:"Latin Rhythms Academy (assumed)",type:"event",area:"Chicago",addr:"210 N. Racine Ave, Chicago, IL 60607",lat:41.886,lon:-87.6569,src:"site",seen:"2026-12-09",
+    about:"Listed from the organizer’s own page. Upcoming socials: Latin Rhythms Social (Dec 12)."},
+  dennispasambad:{name:"Dennis PaSamba Dance Company studio (Six Corners)",type:"event",area:"Chicago",addr:"4820 W. Irving Park Rd, Chicago, IL 60641",lat:41.9535,lon:-87.7483,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Other Latin, Salsa. Upcoming socials: Dennis PaSamba Friday Night Dance Social (Dec 18)."},
+  saboracafniles:{name:"Sabor a Café Niles",type:"event",area:"Chicago",addr:"6873 N. Milwaukee Ave, Niles, IL 60714",lat:42.0063,lon:-87.7959,src:"site",seen:"2026-12-09",
+    about:"Styles: Salsa."},
+  latinstreetmus:{name:"Latin Street Music & Dancing studio (South Loop)",type:"event",area:"Chicago",addr:"600 W. Roosevelt Rd Ste 2W, Chicago, IL 60607",lat:41.8673,lon:-87.6423,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa."},
+  barcocinawestt:{name:"Barcocina West Town",type:"event",area:"Chicago",addr:"1814 W. Chicago Ave, Chicago, IL 60622",lat:41.896,lon:-87.6726,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Merengue, Salsa."},
+  hiltonrosemont:{name:"Hilton Rosemont/Chicago O’Hare",type:"event",area:"Chicago",addr:"5550 N. River Road, Rosemont, IL",lat:41.9797,lon:-87.8623,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Other Latin, Salsa."},
+  urbanitydancec:{name:"Urbanity Dance Chicago",type:"event",area:"Chicago",addr:"1611 N Sheffield Ave, 3rd Floor, Chicago, IL 60614",lat:41.9114,lon:-87.6531,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Kizomba, Other Latin, Salsa, Zouk."}
+},
+EVENTS:[
+  {id:"bachatalab1212",title:"Bachata Lab with Ronny (workshops)",start:"2026-12-12T16:00",end:"2026-12-12T19:00",venue:"latinstreetmus",tag:"Workshop",details:"4:00 PM - 7:00 PM (workshops at 4, 5, 6 PM). Styles: Bachata. Price: $25 one workshop, $60 full pass ($30 / $75 day of)."},
+  {id:"urbanityal1212",title:"Urbanity All Styles Holiday Social",start:"2026-12-12T20:00",end:"2026-12-13T02:00",venue:"urbanitydancec",tag:"Social",details:"8:00 PM - 2:00 AM. Styles: Salsa, Bachata, Kizomba, Zouk, Other Latin. Price: $25 full party; $10 social only after 10 PM."},
+  {id:"latinrhyth1212",title:"Latin Rhythms Social",start:"2026-12-12T21:00",end:"2026-12-13T01:00",venue:"latinrhythmsac",tag:"Social",details:"9:00 PM - 1:00 AM. By Latin Rhythms Academy of Dance & Performance."},
+  {id:"dennispasa1218",title:"Dennis PaSamba Friday Night Dance Social",start:"2026-12-18T19:00",end:"2026-12-18T23:00",venue:"dennispasambad",tag:"Social",details:"7:00 PM - 11:00 PM. Styles: Salsa, Bachata, Other Latin. Price: $15 (classes + social)."},
+  {id:"100salsach1218",title:"100% Salsa Christmas Party",start:"2026-12-18T21:00",end:"2026-12-19T01:30",venue:"latinstreetmus",tag:"Social",details:"9:00 PM - 1:30 AM (lessons 9 PM, music 10 PM). Styles: Salsa. Price: $10 advance (before Dec 17), $15 door."},
+  {id:"salsanavid1219",title:"Salsa Navidad: The Red & White Party",start:"2026-12-19T19:00",end:"2026-12-20T02:00",venue:"saboracafniles",tag:"Social",details:"7:00 PM - 2:00 AM (free salsa class 7:30-8 PM). By 4 Fantastic Events. Styles: Salsa. Price: No cover."},
+  {id:"mayambohol1219",title:"Mayambo Holiday Social",start:"2026-12-19T21:30",end:"2026-12-20T01:00",venue:"mayambodanceco",tag:"Social",details:"9:30 PM - 1:00 AM. Styles: Salsa, Bachata, Other Latin. Price: $10 early bird through Dec 18; $15 door."},
+  {id:"100bachata1227",title:"100% Bachata Social Pop-Up Vol. X: Happy Holidays",start:"2026-12-27T17:30",end:"2026-12-27T22:30",venue:"barcocinawestt",tag:"Social",details:"5:30 PM - 10:30 PM. By Latin Street Music & Dancing. Styles: Bachata, Salsa, Merengue. Price: $15 to Dec 19, $17 Dec 20-26, $20 door."},
+  {id:"tropicalne1231",title:"Tropical New Year’s Eve Gala 2027",start:"2026-12-31T20:00",end:"2027-01-01T03:00",venue:"hiltonrosemont",tag:"New Year’s",details:"8:00 PM - 3:00 AM (lessons 9 PM). By Latin Street Music & Dancing. Styles: Salsa, Bachata, Other Latin."}
+],
+WEEKLY:[],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Milwaukee: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
+DATA["milwaukee"]={
+AREAS:["Milwaukee"],
+VENUES:{
+  thecooperage:{name:"The Cooperage",type:"event",area:"Milwaukee",addr:"822 South Water Street, Milwaukee, WI 53204",lat:43.0227,lon:-87.9067,src:"site",seen:"2026-12-04",
+    about:"Styles: Bachata, Other Latin, Salsa. Upcoming socials: La Gozadera Social at The Cooperage (Dec 12); La Gozadera New Year’s Eve at The Cooperage (Dec 31)."}
+},
+EVENTS:[
+  {id:"lagozadera1212",title:"La Gozadera Social at The Cooperage",start:"2026-12-12T21:00",end:"2026-12-13T01:45",venue:"thecooperage",tag:"Social",details:"9:00 PM - 1:45 AM. By Salsabrositas Dance Studio. Price: $20 cash at door."},
+  {id:"lagozadera1231",title:"La Gozadera New Year’s Eve at The Cooperage",start:"2026-12-31T20:00",end:"2027-01-01T02:30",venue:"thecooperage",tag:"New Year’s",details:"8:00 PM - 2:30 AM. By Salsabrositas Dance Studio. Styles: Salsa, Bachata, Other Latin. Price: $15 presale / $20 door."}
+],
+WEEKLY:[],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Raleigh-Durham: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
+DATA["raleigh-durham"]={
+AREAS:["Raleigh-Durham"],
+VENUES:{
+  bazilindiancui:{name:"Bazil Indian Cuisine",type:"event",area:"Raleigh-Durham",addr:"6602 Glenwood Ave Suite 1, Raleigh, NC 27612",lat:35.8598,lon:-78.7076,src:"site",seen:"2026-12-04",
+    about:"Styles: Bachata, Merengue, Salsa. Upcoming socials: Más Salsa Social (Dec 12)."}
+},
+EVENTS:[
+  {id:"mssalsasoc1212",title:"Más Salsa Social",start:"2026-12-12T21:30",end:"2026-12-13T01:00",venue:"bazilindiancui",tag:"Social",details:"9:30 PM - 1:00 AM. By CoboBrothers Dance Co. Styles: Salsa, Bachata, Merengue. Price: $15 cash / $17 card."}
+],
+WEEKLY:[],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// London: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
+DATA["london"]={
+AREAS:["London"],
+VENUES:{
+},
+EVENTS:[
+  {id:"supermario1219",title:"Super Mario Saturday Social",start:"2026-12-19T15:00",end:"2026-12-19T19:00",venue:null,where:"Haverstock School, 24 Haverstock Hill, London NW3 2BQ",tag:"Social",details:"3:00 PM - 7:00 PM. By Salsa4Fun (Super Mario). Styles: Salsa, Other Latin. Price: 10.50 incl. fees (currency not shown)."}
+],
+WEEKLY:[],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Los Angeles: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
+DATA["los-angeles"]={
+AREAS:["Los Angeles"],
+VENUES:{
+  thegranadala:{name:"The Granada LA",type:"event",area:"Los Angeles",addr:"17 S. First Street, Alhambra, CA 91801",lat:34.0941,lon:-118.1276,src:"site",seen:"2026-12-04",
+    about:"Styles: Bachata, Salsa."},
+  hiltonlongbeac:{name:"Hilton Long Beach",type:"event",area:"Los Angeles",addr:"701 West Ocean Boulevard, Long Beach, CA 90831",lat:33.7674,lon:-118.2007,src:"site",seen:"2026-12-04",
+    about:"Styles: Bachata, Salsa, Zouk."},
+  danceruniversi:{name:"Dancer University Westwood Studio",type:"event",area:"Los Angeles",addr:"1256 Westwood Blvd, Los Angeles, CA 90024",lat:34.0577,lon:-118.4431,src:"site",seen:"2026-12-04",
+    about:"Styles: Bachata, Zouk."},
+  motivola:{name:"Motivo LA",type:"event",area:"Los Angeles",addr:"3509 Casitas Ave, Los Angeles, CA 90039",lat:34.1196,lon:-118.2559,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa. Upcoming socials: Noche Azul (Dec 11, Jan 8)."},
+  broxtonplaza:{name:"Broxton Plaza",type:"event",area:"Los Angeles",addr:"1036 Broxton Ave, Los Angeles, CA 90024",lat:34.0619,lon:-118.4465,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa. Upcoming socials: Free Salsa & Bachata Block Party in Westwood Village (Dec 26)."}
+},
+EVENTS:[
+  {id:"nocheazul1211",title:"Noche Azul",start:"2026-12-11T20:00",end:"2026-12-12T01:00",venue:"motivola",tag:"Social",details:"8:00 PM - 1:00 AM (class 8-9 PM). Styles: Salsa, Bachata. Price: Social $20 presale / $25 door; class + social $30 / $35."},
+  {id:"labachazou1212",title:"LA BachaZouk Winter Weekender 2026",start:"2026-12-12T13:00",end:"2026-12-13T03:00",venue:"danceruniversi",tag:"Social",details:"Sat from 1 PM; Sat social 10 PM - 3 AM; Sun to 10:30 PM. By L.A. BachaZouk. Styles: Bachata, Zouk."},
+  {id:"freesalsab1226",title:"Free Salsa & Bachata Block Party in Westwood Village",start:"2026-12-26T15:00",end:"2026-12-26T18:30",venue:"broxtonplaza",tag:"Social",details:"Salsa class 3 PM, bachata class 3:30 PM, social 4:00-6:30 PM. By Dancer University. Styles: Salsa, Bachata. Price: Free."},
+  {id:"nye2027not1231",title:"NYE 2027 \"No Time To Dance 007\" Salsa Bachata Zouk",start:"2026-12-31T20:00",end:"2027-01-01T03:00",venue:"hiltonlongbeac",tag:"New Year’s",details:"8:00 PM - 3:00 AM. By Salsainlongbeach (DJ Astro). Styles: Salsa, Bachata, Zouk."},
+  {id:"newyearsev12312",title:"New Year’s Eve at The Granada",start:"2026-12-31T20:45",end:"2027-01-01T03:00",venue:"thegranadala",tag:"New Year’s",details:"Doors 8:45 PM - 3:00 AM. Styles: Salsa, Bachata. Price: $35 online / $30 cash before Dec 15; $40 / $35 after."},
+  {id:"nocheazul0108",title:"Noche Azul",start:"2027-01-08T20:00",end:"2027-01-09T01:00",venue:"motivola",tag:"Social",details:"8:00 PM - 1:00 AM (class 8-9 PM). Styles: Salsa, Bachata. Price: Social $20 presale / $25 door; class + social $30 / $35."}
+],
+WEEKLY:[],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// San Diego: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
+DATA["san-diego"]={
+AREAS:["San Diego"],
+VENUES:{
+  melmanoenterta:{name:"Melómano Entertainment & Dance",type:"event",area:"San Diego",addr:"4255 Ruffin Road, Suite 200, San Diego, CA 92123",lat:32.8188,lon:-117.1258,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa. Upcoming socials: Melómano Winter White Debut Night (Dec 12)."}
+},
+EVENTS:[
+  {id:"melmanowin1212",title:"Melómano Winter White Debut Night",start:"2026-12-12T21:00",end:"2026-12-13T01:30",venue:"melmanoenterta",tag:"Social",details:"9:00 PM - 1:30 AM (page text also says dancing to 3 AM). Styles: Salsa, Bachata. Price: $20 cash cover."}
+],
+WEEKLY:[],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Houston: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
+DATA["houston"]={
+AREAS:["Houston"],
+VENUES:{
+  ivybarbistro2n:{name:"Ivy Bar & Bistro (2nd-floor rooftop)",type:"event",area:"Houston",addr:"2613 Potomac Drive, Houston, TX 77057",lat:29.7391,lon:-95.4885,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Merengue, Other Latin, Salsa. Upcoming socials: Bachata & Wine! Lessons and Party (Dec 11); Masquerade NYE Salsa Bachata Party on the Rooftop (Dec 31)."},
+  ignitionlounge:{name:"Ignition Lounge (inside Velocity Sim Racing)",type:"event",area:"Houston",addr:"2110 Edwards St, Houston, TX 77007",lat:29.7708,lon:-95.3792,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Salsa. Upcoming socials: Salsa Speakeasy Night: Lessons & Party (Dec 18)."}
+},
+EVENTS:[
+  {id:"bachatawin1211",title:"Bachata & Wine! Lessons and Party",start:"2026-12-11T21:00",end:"2026-12-12T01:00",venue:"ivybarbistro2n",tag:"Social",details:"9:00 PM - 1:00 AM. By Latin Dance Factory. Styles: Bachata, Salsa, Merengue, Other Latin. Price: $20 / $35 couple online; door $25 with classes, $20 social only."},
+  {id:"salsaspeak1218",title:"Salsa Speakeasy Night: Lessons & Party",start:"2026-12-18T20:45",end:"2026-12-19T00:30",venue:"ignitionlounge",tag:"Social",details:"Doors 8:45 PM; 9:00 PM - 12:30 AM. By Latin Dance Factory. Styles: Salsa, Bachata. Price: $20 / $35 couple / $25 two ladies online; $25 door (no cards)."},
+  {id:"masquerade1231",title:"Masquerade NYE Salsa Bachata Party on the Rooftop",start:"2026-12-31T20:15",end:"2027-01-01T02:00",venue:"ivybarbistro2n",tag:"New Year’s",details:"Doors 8:15 PM; 9:00 PM - 2:00 AM (lessons 9:30-10:30 PM). By Latin Dance Factory. Styles: Salsa, Bachata, Merengue, Other Latin. Price: $35 super early bird (to Dec 15), $40 early bird (to Dec 30), $50 door, plus fees; masks $10."}
+],
+WEEKLY:[],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Sarasota: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
+DATA["sarasota"]={
+AREAS:["Sarasota"],
+VENUES:{
+  sarasotaartmus:{name:"Sarasota Art Museum",type:"event",area:"Sarasota",addr:"1001 S Tamiami Trail, Sarasota, FL 34236",lat:27.3262,lon:-82.5297,src:"site",seen:"2026-12-09",
+    about:"Styles: Bachata, Merengue, Other Latin, Salsa."}
+},
+EVENTS:[
+  {id:"afterhours0330",title:"After Hours featuring Bachata Fuego SRQ",start:"2027-03-30T17:00",venue:"sarasotaartmus",tag:"Social",details:"Doors 5:00 PM; intro lesson 5:30 PM; social until 7:30 PM. By Sarasota Art Museum (with Bachata Fuego SRQ, DJ Coda). Styles: Salsa, Bachata, Merengue, Other Latin. Price: $25 members; $35 advance / $40 door non-members (includes museum admission)."}
+],
+WEEKLY:[],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Treasure Coast: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
+DATA["treasure-coast"]={
+AREAS:["Treasure Coast"],
+VENUES:{
+  vocosandpipera:{name:"voco Sandpiper All-Inclusive Resort (La Lucia Room)",type:"event",area:"Treasure Coast",addr:"4500 SE Pine Valley Street, Port St. Lucie, FL 34952",lat:27.2443,lon:-80.3106,src:"site",seen:"2026-12-09",
+    about:"Styles: Other Latin."}
+},
+EVENTS:[
+  {id:"nye2027dis1231",title:"NYE 2027 Disco Party & Latin Room",start:"2026-12-31T17:00",end:"2027-01-01T01:00",venue:"vocosandpipera",tag:"New Year’s",details:"5:00 PM - 1:00 AM. Styles: Other Latin. Price: $150 NYE Evening Pass plus fees."}
+],
+WEEKLY:[],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
 const RG=id=>REGIONS.find(r=>r.id===id);
 
 // ---------- shared helpers ----------
