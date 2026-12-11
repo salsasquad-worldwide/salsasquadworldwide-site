@@ -592,7 +592,13 @@ const COUNTRIES=[
   {id:"uk",name:"United Kingdom",code:"UK"},
   {id:"colombia",name:"Colombia",code:"CO"},
   {id:"cuba",name:"Cuba",code:"CU"},
-  {id:"japan",name:"Japan",code:"JP"}
+  {id:"japan",name:"Japan",code:"JP"},
+  {id:"netherlands",name:"Netherlands",code:"NL"},
+  {id:"denmark",name:"Denmark",code:"DK"},
+  {id:"italy",name:"Italy",code:"IT"},
+  {id:"canada",name:"Canada",code:"CA"},
+  {id:"croatia",name:"Croatia",code:"HR"},
+  {id:"czechia",name:"Czechia",code:"CZ"}
 ];
 const REGIONS=[
   {id:"miami",name:"Miami & South Florida",group:"Florida",towns:"Miami-Dade and Broward",lat:25.95,lon:-80.25,live:true,
@@ -611,6 +617,9 @@ const REGIONS=[
   {id:"treasure-coast",name:"Treasure Coast",group:"Florida",towns:"Port St. Lucie, Stuart, Fort Pierce and Vero Beach",lat:27.35,lon:-80.35,live:true,
    bounds:[[26.79,-80.8],[27.8,-79.86]],view:[[27.2,-80.39],[27.39,-80.27]],tiles:true,minZoom:9,
    foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Treasure Coast are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"west-palm-beach",name:"West Palm Beach",group:"Florida",towns:"West Palm Beach, Boynton Beach and Boca Raton",lat:26.71,lon:-80.06,live:true,
+   bounds:[[26.25, -80.45], [26.95, -79.95]],view:[[26.48, -80.12], [26.72, -80.04]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 2026). Weekly classes and Latin nights for West Palm Beach are coming soon. Pins are placed from street addresses and may be off by a block. Map data © OpenStreetMap contributors."},
   {id:"jacksonville",name:"Jacksonville",group:"Florida",towns:"Jacksonville and the Beaches",lat:30.33,lon:-81.66,live:true,
    bounds:[[29.95,-81.95],[30.55,-81.35]],view:[[30.18,-81.76],[30.34,-81.57]],tiles:false,minZoom:9,shapes:"JAX",lines:"JAX",
    foot:"Researched Nov 13, 2026 from organizer websites and Meetup pages plus public listings. Listings not confirmed by the organizer are marked “Confirm first.” The map is a simplified outline with the river and I-95, so use Directions for exact locations."},
@@ -631,19 +640,19 @@ const REGIONS=[
    foot:"Researched Nov 13, 2026 from public event listings and venue and organizer websites. Most New York listings are marked “Confirm first” until the organizer or a local chat confirms them. The map is a simplified outline, so use Directions for exact locations."},
   {id:"los-angeles",name:"Los Angeles",group:"More of the US",towns:"Los Angeles and nearby",lat:34.05,lon:-118.24,live:true,
    bounds:[[33.32,-118.9],[34.57,-117.68]],view:[[33.73,-118.49],[34.16,-118.09]],tiles:true,minZoom:9,
-   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Los Angeles are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+   foot:"From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are placed from street addresses and may be off by a block, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
   {id:"chicago",name:"Chicago",group:"More of the US",towns:"Chicago and nearby",lat:41.88,lon:-87.63,live:true,
    bounds:[[41.42,-88.31],[42.46,-87.18]],view:[[41.83,-87.9],[42.05,-87.59]],tiles:true,minZoom:9,
-   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Chicago are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+   foot:"From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are placed from street addresses and may be off by a block, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
   {id:"houston",name:"Houston",group:"More of the US",towns:"Houston and nearby",lat:29.76,lon:-95.37,live:true,
    bounds:[[29.29,-95.94],[30.22,-94.92]],view:[[29.7,-95.53],[29.81,-95.33]],tiles:true,minZoom:9,
-   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Houston are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+   foot:"From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are placed from street addresses and may be off by a block, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
   {id:"milwaukee",name:"Milwaukee",group:"More of the US",towns:"Milwaukee and nearby",lat:43.04,lon:-87.91,live:true,
    bounds:[[42.57,-88.36],[43.49,-87.46]],view:[[42.98,-87.95],[43.08,-87.87]],tiles:true,minZoom:9,
    foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Milwaukee are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
   {id:"san-diego",name:"San Diego",group:"More of the US",towns:"San Diego and nearby",lat:32.72,lon:-117.16,live:true,
    bounds:[[32.27,-117.61],[33.27,-116.68]],view:[[32.68,-117.2],[32.86,-117.09]],tiles:true,minZoom:9,
-   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for San Diego are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+   foot:"From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are placed from street addresses and may be off by a block, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
   {id:"raleigh-durham",name:"Raleigh-Durham",group:"More of the US",towns:"Raleigh, Durham and Chapel Hill",lat:35.85,lon:-78.79,live:true,
    bounds:[[35.4,-79.24],[36.31,-78.26]],view:[[35.81,-78.83],[35.9,-78.67]],tiles:true,minZoom:9,
    foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for Raleigh-Durham are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
@@ -657,8 +666,36 @@ const REGIONS=[
   {id:"london",country:"uk",name:"London",group:"United Kingdom",towns:"Greater London",lat:51.51,lon:-0.13,live:true,
    bounds:[[51.06,-0.58],[51.96,0.32]],view:[[51.47,-0.17],[51.55,-0.09]],tiles:true,minZoom:9,
    foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 9, 2026). Weekly classes and Latin nights for London are coming soon. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
-  {id:"cali",country:"colombia",name:"Cali",group:"Colombia",towns:"Cali and nearby"},
-  {id:"medellin",country:"colombia",name:"Medellín",group:"Colombia",towns:"Medellín and nearby"},
+  {id:"cali",country:"colombia",name:"Cali",group:"Colombia",towns:"Cali and nearby",live:true,
+   bounds:[[3.3, -76.65], [3.55, -76.42]],view:[[3.41, -76.56], [3.45, -76.52]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 2026). Weekly classes and Latin nights for Cali are coming soon. Pins are placed from street addresses and may be off by a block. Map data © OpenStreetMap contributors."},
+  {id:"medellin",country:"colombia",name:"Medellín",group:"Colombia",towns:"Medellín and nearby",live:true,
+   bounds:[[6.05, -75.75], [6.4, -75.4]],view:[[6.19, -75.59], [6.22, -75.56]],tiles:true,minZoom:9,
+   foot:"From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are placed from street addresses and may be off by a block, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"amsterdam",country:"netherlands",name:"Amsterdam",group:"Netherlands",towns:"Amsterdam",live:true,
+   bounds:[[52.2, 4.6], [52.55, 5.15]],view:[[52.355, 4.85], [52.4, 4.93]],tiles:true,minZoom:9,
+   foot:"From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are placed from street addresses and may be off by a block, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"copenhagen",country:"denmark",name:"Copenhagen",group:"Denmark",towns:"Copenhagen and Frederiksberg",live:true,
+   bounds:[[55.5, 12.2], [55.85, 12.75]],view:[[55.66, 12.5], [55.7, 12.59]],tiles:true,minZoom:9,
+   foot:"From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are placed from street addresses and may be off by a block, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"milan",country:"italy",name:"Milan",group:"Italy",towns:"Milan and Buccinasco",live:true,
+   bounds:[[45.25, 8.9], [45.65, 9.45]],view:[[45.41, 9.09], [45.44, 9.13]],tiles:true,minZoom:9,
+   foot:"From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are placed from street addresses and may be off by a block, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"montreal",country:"canada",name:"Montreal",group:"Canada",towns:"Montreal",live:true,
+   bounds:[[45.3, -73.95], [45.75, -73.3]],view:[[45.49, -73.59], [45.51, -73.55]],tiles:true,minZoom:9,
+   foot:"From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are placed from street addresses and may be off by a block, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"toronto",country:"canada",name:"Toronto",group:"Canada",towns:"Toronto and Burlington",live:true,
+   bounds:[[43.2, -80.0], [43.95, -79.0]],view:[[43.64, -79.42], [43.7, -79.36]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 2026). Weekly classes and Latin nights for Toronto are coming soon. Pins are placed from street addresses and may be off by a block. Map data © OpenStreetMap contributors."},
+  {id:"zagreb",country:"croatia",name:"Zagreb",group:"Croatia",towns:"Zagreb",live:true,
+   bounds:[[45.65, 15.75], [45.95, 16.2]],view:[[45.77, 15.89], [45.83, 16.02]],tiles:true,minZoom:9,
+   foot:"From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are placed from street addresses and may be off by a block, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."},
+  {id:"croatia-coast",country:"croatia",name:"Croatian coast",group:"Croatia",towns:"Rovinj, Pula and Tisno",live:true,
+   bounds:[[43.4, 13.3], [45.5, 16.2]],view:[[43.8, 13.6], [45.1, 15.65]],tiles:true,minZoom:7,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 2026). Weekly classes and Latin nights for the Croatian coast are coming soon. Pins are placed from street addresses and may be off by a block. Map data © OpenStreetMap contributors."},
+  {id:"prague",country:"czechia",name:"Prague",group:"Czechia",towns:"Prague",live:true,
+   bounds:[[49.9, 14.2], [50.2, 14.7]],view:[[50.06, 14.41], [50.09, 14.45]],tiles:true,minZoom:9,
+   foot:"One-off events from the Salsa Squad Research sheet, each checked on the organizer’s own page (Dec 2026). Weekly classes and Latin nights for Prague are coming soon. Pins are placed from street addresses and may be off by a block. Map data © OpenStreetMap contributors."},
   {id:"havana",country:"cuba",name:"Havana",group:"Cuba",towns:"Havana and nearby"},
   {id:"tokyo",country:"japan",name:"Tokyo",group:"Japan",towns:"Tokyo and nearby"}
 ];
@@ -1083,7 +1120,8 @@ WEEKLY:[
   {title:"Wednesday Bachata with AI Urbano",days:[3],time:"7:00 PM – 10:00 PM",venue:"dancefactory",how:"weekly",details:"By AI Urbano / Official Dance Theory. Styles: Bachata (urban). Price: $80 per 4-week track; $15 holiday drop-in."},
   {title:"Thursday Bachata with BSO",days:[4],time:"7:00 PM – 9:30 PM",venue:"dancefactory",how:"weekly",details:"By BSO Latin Dance. Styles: Bachata, Bachata (sensual). Price: $25 per class or $40 both; $10 first-class trial."},
   {title:"Ésmooth Wednesday Classes",days:[3],time:"6:30 PM – 9:30 PM",venue:"districtdance",how:"weekly",details:"By Ésmooth Motions (Julio Herrera). Styles: Bachata (sensual), Salsa (Cuban). Price: $15 per class."},
-  {title:"Dance Passion Wednesday Group Class",days:[3],time:"7:00 PM",venue:"dancepassion",how:"weekly",details:"By Dance Passion FL. Styles: Salsa, Bachata, ballroom. Price: $20."}
+  {title:"Dance Passion Wednesday Group Class",days:[3],time:"7:00 PM",venue:"dancepassion",how:"weekly",details:"By Dance Passion FL. Styles: Salsa, Bachata, ballroom. Price: $20."},
+  {title:"Saturday Latin Hustle",days:[6],time:"10:00 AM – 12:00 PM",venue:"dancefactory",how:"weekly",kind:"Class",details:"10:00 AM - 12:00 PM. By RELPro Events & Entertainment. Styles: Other Latin. Price not posted. Studio is 18+ (17 and under with a parent)."}
 ],
 UNMAPPED_SCHOOLS:[
   {name:"Tato Salsa Dance Studio",about:"Tampa school for salsa, bachata and On2 (tatosalsa.com)."},
@@ -1314,22 +1352,30 @@ SHAPES.PNS=[[[30.38,-87.40],[30.60,-87.40],[30.60,-87.05],[30.40,-87.05],[30.395
 DATA["chicago"]={
 AREAS:["Chicago"],
 VENUES:{
-  mayambodanceco:{name:"Mayambo Dance Company studio",type:"event",area:"Chicago",addr:"2539 W. North Ave, Chicago, IL 60647",lat:41.9102,lon:-87.6911,src:"site",seen:"2026-12-04",
-    about:"Styles: Bachata, Other Latin, Salsa. Upcoming socials: Mayambo Holiday Social (Dec 19)."},
+  mayambodanceco:{name:"Mayambo Dance Company studio",type:"school",area:"Chicago",addr:"2539 W. North Ave, Chicago, IL 60647",lat:41.9102,lon:-87.6911,src:"site",seen:"2026-12-09",
+    about:"Salsa On2 school with group classes Monday to Thursday. Mayambo Social: once a month on a Saturday, date varies (9:30 PM - 1:00 AM, $10 advance, about $15 door); dates on Mayambo’s own page. Styles: Salsa, Bachata, Other Latin. Upcoming socials: Mayambo Holiday Social (Dec 19)."},
   latinrhythmsac:{name:"Latin Rhythms Academy (assumed)",type:"event",area:"Chicago",addr:"210 N. Racine Ave, Chicago, IL 60607",lat:41.886,lon:-87.6569,src:"site",seen:"2026-12-09",
     about:"Listed from the organizer’s own page. Upcoming socials: Latin Rhythms Social (Dec 12)."},
-  dennispasambad:{name:"Dennis PaSamba Dance Company studio (Six Corners)",type:"event",area:"Chicago",addr:"4820 W. Irving Park Rd, Chicago, IL 60641",lat:41.9535,lon:-87.7483,src:"site",seen:"2026-12-09",
-    about:"Styles: Bachata, Other Latin, Salsa. Upcoming socials: Dennis PaSamba Friday Night Dance Social (Dec 18)."},
+  dennispasambad:{name:"Dennis PaSamba Dance Company studio (Six Corners)",type:"school",area:"Chicago",addr:"4820 W. Irving Park Rd, Chicago, IL 60641",lat:41.9535,lon:-87.7483,src:"site",seen:"2026-12-10",
+    about:"Salsa, bachata and cumbia classes Tuesday to Thursday and Saturday, plus a social on the first and third Friday. Studio closed Dec 21, 2026 - Jan 3, 2027. Upcoming socials: Friday Night Dance Social (Dec 18, Jan 15, Feb 5, Feb 19, Mar 5, Mar 19)."},
   saboracafniles:{name:"Sabor a Café Niles",type:"event",area:"Chicago",addr:"6873 N. Milwaukee Ave, Niles, IL 60714",lat:42.0063,lon:-87.7959,src:"site",seen:"2026-12-09",
     about:"Styles: Salsa."},
-  latinstreetmus:{name:"Latin Street Music & Dancing studio (South Loop)",type:"event",area:"Chicago",addr:"600 W. Roosevelt Rd Ste 2W, Chicago, IL 60607",lat:41.8673,lon:-87.6423,src:"site",seen:"2026-12-09",
-    about:"Styles: Bachata, Salsa."},
-  barcocinawestt:{name:"Barcocina West Town",type:"event",area:"Chicago",addr:"1814 W. Chicago Ave, Chicago, IL 60622",lat:41.896,lon:-87.6726,src:"site",seen:"2026-12-09",
-    about:"Styles: Bachata, Merengue, Salsa."},
+  latinstreetmus:{name:"Latin Street Music & Dancing studio (South Loop)",type:"school",area:"Chicago",addr:"600 W. Roosevelt Rd Ste 2W, Chicago, IL 60607",lat:41.8673,lon:-87.6423,src:"site",seen:"2026-12-10",
+    about:"Group classes Monday to Saturday: salsa On1 and On2, bachata, cumbia, cha-cha, pachanga and Cuban, levels A to C. Styles: Bachata, Salsa, Other Latin."},
+  barcocinawestt:{name:"Barcocina West Town",type:"night",area:"Chicago",addr:"1814 W. Chicago Ave, Chicago, IL 60622",lat:41.896,lon:-87.6726,src:"site",seen:"2026-12-09",
+    about:"Baila Tuesdays: salsa, bachata and cumbia with a free bachata class at 9 PM. Styles: Bachata, Merengue, Salsa."},
   hiltonrosemont:{name:"Hilton Rosemont/Chicago O’Hare",type:"event",area:"Chicago",addr:"5550 N. River Road, Rosemont, IL",lat:41.9797,lon:-87.8623,src:"site",seen:"2026-12-09",
     about:"Styles: Bachata, Other Latin, Salsa."},
-  urbanitydancec:{name:"Urbanity Dance Chicago",type:"event",area:"Chicago",addr:"1611 N Sheffield Ave, 3rd Floor, Chicago, IL 60614",lat:41.9114,lon:-87.6531,src:"site",seen:"2026-12-09",
-    about:"Styles: Bachata, Kizomba, Other Latin, Salsa, Zouk."}
+  urbanitydancec:{name:"Urbanity Dance Chicago",type:"school",area:"Chicago",addr:"1611 N Sheffield Ave, 3rd Floor, Chicago, IL 60614",lat:41.9114,lon:-87.6531,src:"site",seen:"2026-12-11",
+    about:"Studio with a Friday kizomba and urban kiz social on the second and fourth Friday. Styles: Bachata, Kizomba, Other Latin, Salsa, Zouk. Upcoming socials: Urbanity All Styles Holiday Social (Dec 12); Friday Kiz Social (Dec 11, Jan 8, Jan 22, Feb 12, Feb 26, Mar 12, Mar 26)."},
+  lavictoriabar:{name:"La Victoria Barra + Cocina Mexicana (Logan Square)",type:"night",area:"Chicago",addr:"2447 N Milwaukee Ave, Chicago, IL",lat:41.9263,lon:-87.7006,src:"site",seen:"2026-12-09",
+    about:"Tropical Wednesdays: salsa, bachata and cumbia, class at 9 PM."},
+  moescantinarn:{name:"Moe’s Cantina River North",type:"night",area:"Chicago",addr:"155 W Kinzie St, Chicago, IL",lat:41.8892,lon:-87.6333,src:"site",seen:"2026-12-09",
+    about:"Tropical Thursdays: bachata and salsa classes, then two rooms of dancing."},
+  lasfuenteslp:{name:"Las Fuentes (Lincoln Park)",type:"night",area:"Chicago",addr:"2558 N Halsted St, Chicago, IL",lat:41.9293,lon:-87.6493,src:"site",seen:"2026-12-09",
+    about:"Tropical Fridays and MX PR DR Saturdays, each with a beginner class at 9:30 PM. Cashless."},
+  stadiumclubmc:{name:"Stadium Club",type:"night",area:"Chicago",addr:"4750 Vernon Ave, McCook, IL 60525",lat:41.804,lon:-87.834,src:"site",seen:"2026-12-09",
+    about:"Salsa Sunday in December: free class at 6:30 PM with Itza Espinoza, then DJ Prieto. No cover."}
 },
 EVENTS:[
   {id:"bachatalab1212",title:"Bachata Lab with Ronny (workshops)",start:"2026-12-12T16:00",end:"2026-12-12T19:00",venue:"latinstreetmus",tag:"Workshop",details:"4:00 PM - 7:00 PM (workshops at 4, 5, 6 PM). Styles: Bachata. Price: $25 one workshop, $60 full pass ($30 / $75 day of)."},
@@ -1340,9 +1386,40 @@ EVENTS:[
   {id:"salsanavid1219",title:"Salsa Navidad: The Red & White Party",start:"2026-12-19T19:00",end:"2026-12-20T02:00",venue:"saboracafniles",tag:"Social",details:"7:00 PM - 2:00 AM (free salsa class 7:30-8 PM). By 4 Fantastic Events. Styles: Salsa. Price: No cover."},
   {id:"mayambohol1219",title:"Mayambo Holiday Social",start:"2026-12-19T21:30",end:"2026-12-20T01:00",venue:"mayambodanceco",tag:"Social",details:"9:30 PM - 1:00 AM. Styles: Salsa, Bachata, Other Latin. Price: $10 early bird through Dec 18; $15 door."},
   {id:"100bachata1227",title:"100% Bachata Social Pop-Up Vol. X: Happy Holidays",start:"2026-12-27T17:30",end:"2026-12-27T22:30",venue:"barcocinawestt",tag:"Social",details:"5:30 PM - 10:30 PM. By Latin Street Music & Dancing. Styles: Bachata, Salsa, Merengue. Price: $15 to Dec 19, $17 Dec 20-26, $20 door."},
-  {id:"tropicalne1231",title:"Tropical New Year’s Eve Gala 2027",start:"2026-12-31T20:00",end:"2027-01-01T03:00",venue:"hiltonrosemont",tag:"New Year’s",details:"8:00 PM - 3:00 AM (lessons 9 PM). By Latin Street Music & Dancing. Styles: Salsa, Bachata, Other Latin."}
+  {id:"tropicalne1231",title:"Tropical New Year’s Eve Gala 2027",start:"2026-12-31T20:00",end:"2027-01-01T03:00",venue:"hiltonrosemont",tag:"New Year’s",details:"8:00 PM - 3:00 AM (lessons 9 PM). By Latin Street Music & Dancing. Styles: Salsa, Bachata, Other Latin."},
+  {id:"dennispasa0115",title:"Dennis PaSamba Friday Night Dance Social",start:"2027-01-15T19:00",end:"2027-01-15T23:00",venue:"dennispasambad",tag:"Social",details:"7:00 PM - 11:00 PM. By Dennis PaSamba Dance Company. Styles: Salsa, Bachata, Other Latin. Price: $15 (classes + social). Classes: salsa 7:00, bachata 7:50, cumbia 8:40; open dancing 9:30-11 PM. No partner needed."},
+  {id:"dennispasa0205",title:"Dennis PaSamba Friday Night Dance Social",start:"2027-02-05T19:00",end:"2027-02-05T23:00",venue:"dennispasambad",tag:"Social",details:"7:00 PM - 11:00 PM. By Dennis PaSamba Dance Company. Styles: Salsa, Bachata, Other Latin. Price: $15 (classes + social). Classes: salsa 7:00, bachata 7:50, cumbia 8:40; open dancing 9:30-11 PM. No partner needed."},
+  {id:"dennispasa0219",title:"Dennis PaSamba Friday Night Dance Social",start:"2027-02-19T19:00",end:"2027-02-19T23:00",venue:"dennispasambad",tag:"Social",details:"7:00 PM - 11:00 PM. By Dennis PaSamba Dance Company. Styles: Salsa, Bachata, Other Latin. Price: $15 (classes + social). Classes: salsa 7:00, bachata 7:50, cumbia 8:40; open dancing 9:30-11 PM. No partner needed."},
+  {id:"dennispasa0305",title:"Dennis PaSamba Friday Night Dance Social",start:"2027-03-05T19:00",end:"2027-03-05T23:00",venue:"dennispasambad",tag:"Social",details:"7:00 PM - 11:00 PM. By Dennis PaSamba Dance Company. Styles: Salsa, Bachata, Other Latin. Price: $15 (classes + social). Classes: salsa 7:00, bachata 7:50, cumbia 8:40; open dancing 9:30-11 PM. No partner needed."},
+  {id:"dennispasa0319",title:"Dennis PaSamba Friday Night Dance Social",start:"2027-03-19T19:00",end:"2027-03-19T23:00",venue:"dennispasambad",tag:"Social",details:"7:00 PM - 11:00 PM. By Dennis PaSamba Dance Company. Styles: Salsa, Bachata, Other Latin. Price: $15 (classes + social). Classes: salsa 7:00, bachata 7:50, cumbia 8:40; open dancing 9:30-11 PM. No partner needed."},
+  {id:"urbanityki1211",title:"Urbanity Friday Kiz Social",start:"2026-12-11T20:00",end:"2026-12-12T00:00",venue:"urbanitydancec",tag:"Social",details:"Lesson 8:00 PM; social 9:00 PM - 12:00 AM. By Urbanity Dance Chicago. Styles: Kizomba, Other Latin. Price: $15. Urban kiz, tarraxo, kizomba and konpa. Guest teacher rotates."},
+  {id:"urbanityki0108",title:"Urbanity Friday Kiz Social",start:"2027-01-08T20:00",end:"2027-01-09T00:00",venue:"urbanitydancec",tag:"Social",details:"Lesson 8:00 PM; social 9:00 PM - 12:00 AM. By Urbanity Dance Chicago. Styles: Kizomba, Other Latin. Price: $15. Urban kiz, tarraxo, kizomba and konpa. Guest teacher rotates."},
+  {id:"urbanityki0122",title:"Urbanity Friday Kiz Social",start:"2027-01-22T20:00",end:"2027-01-23T00:00",venue:"urbanitydancec",tag:"Social",details:"Lesson 8:00 PM; social 9:00 PM - 12:00 AM. By Urbanity Dance Chicago. Styles: Kizomba, Other Latin. Price: $15. Urban kiz, tarraxo, kizomba and konpa. Guest teacher rotates."},
+  {id:"urbanityki0212",title:"Urbanity Friday Kiz Social",start:"2027-02-12T20:00",end:"2027-02-13T00:00",venue:"urbanitydancec",tag:"Social",details:"Lesson 8:00 PM; social 9:00 PM - 12:00 AM. By Urbanity Dance Chicago. Styles: Kizomba, Other Latin. Price: $15. Urban kiz, tarraxo, kizomba and konpa. Guest teacher rotates."},
+  {id:"urbanityki0226",title:"Urbanity Friday Kiz Social",start:"2027-02-26T20:00",end:"2027-02-27T00:00",venue:"urbanitydancec",tag:"Social",details:"Lesson 8:00 PM; social 9:00 PM - 12:00 AM. By Urbanity Dance Chicago. Styles: Kizomba, Other Latin. Price: $15. Urban kiz, tarraxo, kizomba and konpa. Guest teacher rotates."},
+  {id:"urbanityki0312",title:"Urbanity Friday Kiz Social",start:"2027-03-12T20:00",end:"2027-03-13T00:00",venue:"urbanitydancec",tag:"Social",details:"Lesson 8:00 PM; social 9:00 PM - 12:00 AM. By Urbanity Dance Chicago. Styles: Kizomba, Other Latin. Price: $15. Urban kiz, tarraxo, kizomba and konpa. Guest teacher rotates."},
+  {id:"urbanityki0326",title:"Urbanity Friday Kiz Social",start:"2027-03-26T20:00",end:"2027-03-27T00:00",venue:"urbanitydancec",tag:"Social",details:"Lesson 8:00 PM; social 9:00 PM - 12:00 AM. By Urbanity Dance Chicago. Styles: Kizomba, Other Latin. Price: $15. Urban kiz, tarraxo, kizomba and konpa. Guest teacher rotates."},
+  {id:"salsasunda1213",title:"Salsa Sunday at Stadium Club",start:"2026-12-13T18:00",end:"2026-12-13T23:00",venue:"stadiumclubmc",tag:"Social",details:"6:00 PM - 11:00 PM. By Stadium Club. Styles: Salsa, Bachata, Merengue, Other Latin. Price: Free, no cover. Class at 6:30 PM with Itza Espinoza; DJ Prieto. December dates."},
+  {id:"salsasunda1220",title:"Salsa Sunday at Stadium Club",start:"2026-12-20T18:00",end:"2026-12-20T23:00",venue:"stadiumclubmc",tag:"Social",details:"6:00 PM - 11:00 PM. By Stadium Club. Styles: Salsa, Bachata, Merengue, Other Latin. Price: Free, no cover. Class at 6:30 PM with Itza Espinoza; DJ Prieto. December dates."},
+  {id:"salsasunda1227",title:"Salsa Sunday at Stadium Club",start:"2026-12-27T18:00",end:"2026-12-27T23:00",venue:"stadiumclubmc",tag:"Social",details:"6:00 PM - 11:00 PM. By Stadium Club. Styles: Salsa, Bachata, Merengue, Other Latin. Price: Free, no cover. Class at 6:30 PM with Itza Espinoza; DJ Prieto. December dates."}
 ],
-WEEKLY:[],
+WEEKLY:[
+  {title:"Mayambo Level 4 class",days:[1],time:"7:00 PM – 8:30 PM",venue:"mayambodanceco",how:"weekly",kind:"Class",details:"7:00 PM - 8:30 PM. By Mayambo Dance Company. Styles: Salsa On2. Price not posted. Level 4, advanced intermediate. 4-week sessions."},
+  {title:"Mayambo Level 1 and 2 classes",days:[2],time:"6:30 PM – 9:30 PM",venue:"mayambodanceco",how:"weekly",kind:"Class",details:"6:30 PM - 9:30 PM. By Mayambo Dance Company. Styles: Salsa On2. Price not posted. Level 1 beginner 6:30-8:00 PM; Level 2 advanced beginner 8:00-9:30 PM."},
+  {title:"Mayambo The Throwdown (Level 5)",days:[3],time:"6:30 PM – 8:00 PM",venue:"mayambodanceco",how:"weekly",kind:"Class",details:"6:30 PM - 8:00 PM. By Mayambo Dance Company. Styles: Salsa On2. Price not posted. Weekly drop-in for dancers with 2+ years of On2."},
+  {title:"Mayambo Level 3 class",days:[4],time:"6:30 PM – 8:00 PM",venue:"mayambodanceco",how:"weekly",kind:"Class",details:"6:30 PM - 8:00 PM. By Mayambo Dance Company. Styles: Salsa On2. Price not posted. Level 3 intermediate."},
+  {title:"Dennis PaSamba Tuesday classes",days:[2],time:"7:00 PM – 9:00 PM",venue:"dennispasambad",how:"weekly",kind:"Class",off:["2026-12-22", "2026-12-29"],details:"7:00 PM Bachata 1; 8:00 PM Salsa 1. By Dennis PaSamba Dance Company. Styles: Salsa, Bachata. Price: $95 per 4-week series ($150 for two); from January $120 per person / $175 per pair. 4-week series, 55-minute classes, no partner needed. Closed Dec 21 - Jan 3; new beginner sessions start the week of Jan 4."},
+  {title:"Dennis PaSamba Wednesday classes",days:[3],time:"7:00 PM – 9:00 PM",venue:"dennispasambad",how:"weekly",kind:"Class",off:["2026-12-23", "2026-12-30"],details:"7:00 PM Bachata 2; 8:00 PM Salsa 2. By Dennis PaSamba Dance Company. Styles: Salsa, Bachata. Price: $95 per 4-week series ($150 for two); from January $120 per person / $175 per pair. 4-week series, no partner needed. Closed Dec 21 - Jan 3."},
+  {title:"Dennis PaSamba Thursday classes",days:[4],time:"7:00 PM – 9:00 PM",venue:"dennispasambad",how:"weekly",kind:"Class",off:["2026-12-24", "2026-12-31"],details:"7:00 PM Cumbia 1; 8:00 PM Bachata 1. By Dennis PaSamba Dance Company. Styles: Bachata, Other Latin. Price: $95 per 4-week series ($150 for two); from January $120 per person / $175 per pair. 4-week series, no partner needed. Closed Dec 21 - Jan 3."},
+  {title:"Dennis PaSamba Saturday classes",days:[6],time:"11:00 AM – 4:00 PM",venue:"dennispasambad",how:"weekly",kind:"Class",off:["2026-12-26", "2027-01-02"],details:"11:00 AM Salsa 2; 12:00 PM Bachata 2; 1:00 PM Salsa 1; 2:00 PM Bachata 1; 3:00 PM Cumbia 2. By Dennis PaSamba Dance Company. Styles: Salsa, Bachata, Other Latin. Price: $95 per 4-week series ($150 for two); from January $120 per person / $175 per pair. 4-week series, no partner needed. Closed Dec 21 - Jan 3."},
+  {title:"Latin Street group classes",days:[1, 2, 3, 4, 5],time:"6:00 PM – 10:05 PM",venue:"latinstreetmus",how:"weekly",kind:"Class",off:["2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01"],details:"Mon-Fri 6:00 PM - 10:05 PM (45-min classes at 6:00, 6:50, 7:40, 8:30, 9:20); Saturday 10:00 AM - 3:15 PM. By Latin Street Music & Dancing. Styles: Salsa, Bachata, Other Latin. Price: From $69 per course (own class page; advanced up to $110). 45-minute classes; which class runs on which weekday is on the studio’s own schedule. Closed Dec 24-26 and Dec 31 - Jan 2; Thursday and Friday classes this session end Dec 18."},
+  {title:"Latin Street Saturday classes",days:[6],time:"10:00 AM – 3:15 PM",venue:"latinstreetmus",how:"weekly",kind:"Class",off:["2026-12-26", "2027-01-02"],details:"Saturday 10:00 AM - 3:15 PM. Same courses as the weekday classes. Price: From $69 per course (advanced up to $110). This session’s Saturday classes end Dec 19; closed Dec 26 and Jan 2."},
+  {title:"Baila Tuesdays",days:[2],time:"8:00 PM – 2:00 AM",venue:"barcocinawestt",how:"weekly",kind:"Latin night",details:"8:00 PM - 2:00 AM. By Barcocina West Town. Styles: Salsa, Bachata, Other Latin. Price: $10 cover (free before 8:30 PM via organizer's text code), 21+. Free bachata class by Danni Mitchell at 9 PM; DJs Frankie J and Reydilla; cumbia too."},
+  {title:"Tropical Wednesdays",days:[3],time:"8:00 PM – 2:00 AM",venue:"lavictoriabar",how:"weekly",kind:"Latin night",details:"8:00 PM - 2:00 AM. By La Victoria. Styles: Salsa, Bachata, Other Latin. Price: $10 cover (free before 8:30 PM via organizer's text code). All-levels salsa class by Jeremy Geiger at 9 PM; 100% salsa set at 11 PM."},
+  {title:"Tropical Thursdays",days:[4],time:"8:30 PM – 2:00 AM",venue:"moescantinarn",how:"weekly",kind:"Latin night",details:"8:30 PM - 2:00 AM. By Moe's Cantina River North. Styles: Salsa, Bachata, Other Latin. Price: $10 cover (free before 9 PM via organizer's text code). Bachata class at 9 PM and salsa class at 9:30 PM. Main room 10 PM - 2 AM; second-floor room all bachata to 1 AM."},
+  {title:"Tropical Fridays",days:[5],time:"9:00 PM – 3:00 AM",venue:"lasfuenteslp",how:"weekly",kind:"Latin night",details:"9:00 PM - 3:00 AM. By Las Fuentes. Styles: Salsa, Bachata, Other Latin. Price: $10 cover (free before 9:30 PM via organizer's text code); cashless. Beginner salsa class by Christian Santos at 9:30 PM; bachata set at 11 PM; cumbia too."},
+  {title:"MX PR DR Saturdays",days:[6],time:"9:00 PM – 5:00 AM",venue:"lasfuenteslp",how:"weekly",kind:"Latin night",details:"9:00 PM - 5:00 AM. By Las Fuentes. Styles: Salsa, Bachata, Other Latin. Price: $10 cover. Beginner class at 9:30 PM (style rotates). Salsa, bachata and tropical 9 PM to midnight; after midnight mostly reggaeton and rock en español."}
+],
 UNMAPPED_SCHOOLS:[],
 DJS:[]};
 // Milwaukee: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
@@ -1387,16 +1464,48 @@ DJS:[]};
 DATA["los-angeles"]={
 AREAS:["Los Angeles"],
 VENUES:{
-  thegranadala:{name:"The Granada LA",type:"event",area:"Los Angeles",addr:"17 S. First Street, Alhambra, CA 91801",lat:34.0941,lon:-118.1276,src:"site",seen:"2026-12-04",
-    about:"Styles: Bachata, Salsa."},
+  thegranadala:{name:"The Granada LA",type:"night",area:"Los Angeles",addr:"17 S. First Street, Alhambra, CA 91801",lat:34.0941,lon:-118.1276,src:"site",seen:"2026-12-04",
+    about:"Latin music most nights. Friday bachata night with a Salsa Room; Saturday live salsa bands; classes included with entry. Closed Dec 24-25. Styles: Bachata, Salsa."},
   hiltonlongbeac:{name:"Hilton Long Beach",type:"event",area:"Los Angeles",addr:"701 West Ocean Boulevard, Long Beach, CA 90831",lat:33.7674,lon:-118.2007,src:"site",seen:"2026-12-04",
     about:"Styles: Bachata, Salsa, Zouk."},
-  danceruniversi:{name:"Dancer University Westwood Studio",type:"event",area:"Los Angeles",addr:"1256 Westwood Blvd, Los Angeles, CA 90024",lat:34.0577,lon:-118.4431,src:"site",seen:"2026-12-04",
-    about:"Styles: Bachata, Zouk."},
-  motivola:{name:"Motivo LA",type:"event",area:"Los Angeles",addr:"3509 Casitas Ave, Los Angeles, CA 90039",lat:34.1196,lon:-118.2559,src:"site",seen:"2026-12-09",
-    about:"Styles: Bachata, Salsa. Upcoming socials: Noche Azul (Dec 11, Jan 8)."},
+  danceruniversi:{name:"Dancer University Westwood Studio",type:"school",area:"Los Angeles",addr:"1256 Westwood Blvd, Los Angeles, CA 90024",lat:34.0577,lon:-118.4431,src:"site",seen:"2026-12-09",
+    about:"Salsa On1, bachata, kizomba and zouk classes Monday to Thursday, a free Saturday intro and a Sunday bachata course. 12-week courses start in January. Styles: Bachata, Salsa, Kizomba, Zouk."},
+  motivola:{name:"Motivo LA",type:"school",area:"Los Angeles",addr:"3509 Casitas Ave, Los Angeles, CA 90039",lat:34.1196,lon:-118.2559,src:"site",seen:"2026-12-06",
+    about:"Salsa On2 and bachata school in Atwater Village. Spring 2027 semester starts the week of Jan 4. Styles: Bachata, Salsa. Upcoming socials: Noche Azul, second Friday (Dec 11, Jan 8, Feb 12, Mar 12)."},
   broxtonplaza:{name:"Broxton Plaza",type:"event",area:"Los Angeles",addr:"1036 Broxton Ave, Los Angeles, CA 90024",lat:34.0619,lon:-118.4465,src:"site",seen:"2026-12-09",
-    about:"Styles: Bachata, Salsa. Upcoming socials: Free Salsa & Bachata Block Party in Westwood Village (Dec 26)."}
+    about:"Styles: Bachata, Salsa. Upcoming socials: Free Salsa & Bachata Block Party in Westwood Village (Dec 26)."},
+  danceruniversp:{name:"Dancer University Pico",type:"school",area:"Los Angeles",addr:"11660 W Pico Blvd, Los Angeles, CA 90064",lat:34.0355,lon:-118.4425,src:"site",seen:"2026-12-09",
+    about:"12-week bachata and salsa courses (no drop-ins), starting Jan 11-13."},
+  stevenssteakho:{name:"Stevens Steakhouse",type:"night",area:"Los Angeles",addr:"5332 Stevens Pl, Commerce, CA 90040",lat:33.998,lon:-118.153,src:"site",seen:"2026-12-08",
+    about:"Bachata classes and a bachata social on Wednesdays and Sundays. 18+ with ID."},
+  desafiodanceco:{name:"Desafio Dance Company studio",type:"school",area:"Los Angeles",addr:"1122 E Washington Blvd Suite B, Montebello, CA 90640",lat:34.003,lon:-118.097,src:"site",seen:"2026-12-08",
+    about:"Bachata on Tuesdays, Salsa On2 on Thursdays, with instructors Luis & Jess."},
+  lizliradanceac:{name:"Liz Lira Dance Academy",type:"school",area:"Los Angeles",addr:"3500 Overland Ave, Unit 210, Los Angeles, CA 90034",lat:34.024,lon:-118.406,src:"site",seen:"2026-12-09",
+    about:"Salsa and bachata classes Tuesday to Thursday and weekends. Upstairs next to Red Diamond Yoga."},
+  jazzitupstudio:{name:"Jazz It Up Studios (On2ourage)",type:"school",area:"Los Angeles",addr:"1309 Sartori Ave, Torrance, CA 90501",lat:33.834,lon:-118.312,src:"site",seen:"2026-12-11",
+    about:"On2ourage Salsa On2 classes on Mondays and Tuesdays."},
+  continentalclu:{name:"The Continental Club",type:"night",area:"Los Angeles",addr:"116 W 4th St, Los Angeles, CA 90013",lat:34.049,lon:-118.249,src:"site",seen:"2026-12-06",
+    about:"Monday salsa and bachata night downtown with classes first."},
+  santamonica121:{name:"1212 Santa Monica",type:"night",area:"Los Angeles",addr:"1212 3rd Street Promenade, Santa Monica, CA 90401",lat:34.0175,lon:-118.4975,src:"site",seen:"2026-12-09",
+    about:"Thursday salsa and bachata on two floors, classes by Dancer University."},
+  oletapaslb:{name:"Olé Tapas Bar & Kitchen",type:"night",area:"Los Angeles",addr:"140 Pine Ave #2, Long Beach, CA 90802",lat:33.7685,lon:-118.1925,src:"site",seen:"2026-12-04",
+    about:"Thursday salsa night with a live Latin band most weeks. 18+."},
+  lighthousecafe:{name:"The Lighthouse Café",type:"night",area:"Los Angeles",addr:"30 Pier Ave, Hermosa Beach, CA 90254",lat:33.862,lon:-118.4,src:"site",seen:"2026-12-04",
+    about:"Tuesday Salsa Night."},
+  rainstudiocity:{name:"Rain Bar & Lounge (Rain Studio City)",type:"night",area:"Los Angeles",addr:"12215 Ventura Blvd #211, Studio City, CA 91604",lat:34.1435,lon:-118.397,src:"site",seen:"2026-12-09",
+    about:"Thursday salsa and bachata: classes 8 PM, social 10 PM."},
+  vloungetarzana:{name:"V Lounge Bar & Nightclub",type:"night",area:"Los Angeles",addr:"6101 Reseda Blvd, Tarzana, CA 91355",lat:34.18,lon:-118.536,src:"site",seen:"2026-12-07",
+    about:"Latin Tuesdays with bachata and salsa classes. 21+."},
+  clublouieswv:{name:"Club Louie’s",type:"night",area:"Los Angeles",addr:"32001 Agoura Rd, Westlake Village, CA 91361",lat:34.146,lon:-118.804,src:"site",seen:"2026-12-07",
+    about:"Latin Wednesdays with three classes, then a social."},
+  arenasportsgri:{name:"Arena Sports Grill and Bar",type:"night",area:"Los Angeles",addr:"999 Enchanted Way #500, Simi Valley, CA 93065",lat:34.2717,lon:-118.7845,src:"site",seen:"2026-12-07",
+    about:"Thursday salsa and bachata with two classes, then a social. Free parking."},
+  elfloriditala:{name:"El Floridita",type:"night",area:"Los Angeles",addr:"1253 N Vine St, Los Angeles, CA 90038",lat:34.0937,lon:-118.327,src:"site",seen:"2026-12-04",
+    about:"Latin music most nights. Hollywood Cuban restaurant with a lesson at 8:30 PM and live salsa bands on Monday, Friday and Saturday. No cover with a dinner reservation."},
+  crowntheatre:{name:"Crown Theatre (Crown City Dance)",type:"school",area:"Los Angeles",addr:"140 S Rosemead Blvd, Pasadena, CA 91107",lat:34.144,lon:-118.073,src:"site",seen:"2026-12-06",
+    about:"Monday salsa and bachata social with classes first."},
+  sohodancela:{name:"Soho Dance LA",type:"night",area:"Los Angeles",addr:"1618 Cotner Ave, Los Angeles, CA 90025",lat:34.047,lon:-118.4465,src:"site",seen:"2026-12-07",
+    about:"Blen Blen on the second Saturday: four rooms for salsa, Cuban timba, bachata and kizomba."}
 },
 EVENTS:[
   {id:"nocheazul1211",title:"Noche Azul",start:"2026-12-11T20:00",end:"2026-12-12T01:00",venue:"motivola",tag:"Social",details:"8:00 PM - 1:00 AM (class 8-9 PM). Styles: Salsa, Bachata. Price: Social $20 presale / $25 door; class + social $30 / $35."},
@@ -1404,39 +1513,105 @@ EVENTS:[
   {id:"freesalsab1226",title:"Free Salsa & Bachata Block Party in Westwood Village",start:"2026-12-26T15:00",end:"2026-12-26T18:30",venue:"broxtonplaza",tag:"Social",details:"Salsa class 3 PM, bachata class 3:30 PM, social 4:00-6:30 PM. By Dancer University. Styles: Salsa, Bachata. Price: Free."},
   {id:"nye2027not1231",title:"NYE 2027 \"No Time To Dance 007\" Salsa Bachata Zouk",start:"2026-12-31T20:00",end:"2027-01-01T03:00",venue:"hiltonlongbeac",tag:"New Year’s",details:"8:00 PM - 3:00 AM. By Salsainlongbeach (DJ Astro). Styles: Salsa, Bachata, Zouk."},
   {id:"newyearsev12312",title:"New Year’s Eve at The Granada",start:"2026-12-31T20:45",end:"2027-01-01T03:00",venue:"thegranadala",tag:"New Year’s",details:"Doors 8:45 PM - 3:00 AM. Styles: Salsa, Bachata. Price: $35 online / $30 cash before Dec 15; $40 / $35 after."},
-  {id:"nocheazul0108",title:"Noche Azul",start:"2027-01-08T20:00",end:"2027-01-09T01:00",venue:"motivola",tag:"Social",details:"8:00 PM - 1:00 AM (class 8-9 PM). Styles: Salsa, Bachata. Price: Social $20 presale / $25 door; class + social $30 / $35."}
+  {id:"nocheazul0108",title:"Noche Azul",start:"2027-01-08T20:00",end:"2027-01-09T01:00",venue:"motivola",tag:"Social",details:"8:00 PM - 1:00 AM (class 8-9 PM). Styles: Salsa, Bachata. Price: Social $20 presale / $25 door; class + social $30 / $35."},
+  {id:"nocheazul0212",title:"Noche Azul",start:"2027-02-12T20:00",end:"2027-02-13T01:00",venue:"motivola",tag:"Social",details:"8 PM - 1 AM. By Motivo LA. Styles: Salsa, Bachata. Beginner On2 salsa and bachata class 8-9 PM; social 9:30 PM - 1 AM, 50/50. Price: Social $20 presale / $25 door; class + social $30 / $35."},
+  {id:"nocheazul0312",title:"Noche Azul",start:"2027-03-12T20:00",end:"2027-03-13T01:00",venue:"motivola",tag:"Social",details:"8 PM - 1 AM. By Motivo LA. Styles: Salsa, Bachata. Beginner On2 salsa and bachata class 8-9 PM; social 9:30 PM - 1 AM, 50/50. Price: Social $20 presale / $25 door; class + social $30 / $35."},
+  {id:"blenblen1212",title:"Blen Blen",start:"2026-12-12T20:00",end:"2026-12-13T02:00",venue:"sohodancela",tag:"Social",details:"8 PM - 2 AM (lessons 8-9 PM). Styles: Salsa, Bachata, Kizomba, Other Latin. Price not posted. Lessons 8-9 PM; four rooms: salsa, Cuban timba, bachata, and kizomba."},
+  {id:"blenblen0109",title:"Blen Blen",start:"2027-01-09T20:00",end:"2027-01-10T02:00",venue:"sohodancela",tag:"Social",details:"8 PM - 2 AM (lessons 8-9 PM). Styles: Salsa, Bachata, Kizomba, Other Latin. Price not posted. Lessons 8-9 PM; four rooms: salsa, Cuban timba, bachata, and kizomba."},
+  {id:"blenblen0213",title:"Blen Blen",start:"2027-02-13T20:00",end:"2027-02-14T02:00",venue:"sohodancela",tag:"Social",details:"8 PM - 2 AM (lessons 8-9 PM). Styles: Salsa, Bachata, Kizomba, Other Latin. Price not posted. Lessons 8-9 PM; four rooms: salsa, Cuban timba, bachata, and kizomba."},
+  {id:"blenblen0313",title:"Blen Blen",start:"2027-03-13T20:00",end:"2027-03-14T02:00",venue:"sohodancela",tag:"Social",details:"8 PM - 2 AM (lessons 8-9 PM). Styles: Salsa, Bachata, Kizomba, Other Latin. Price not posted. Lessons 8-9 PM; four rooms: salsa, Cuban timba, bachata, and kizomba."}
 ],
-WEEKLY:[],
+WEEKLY:[
+  {title:"Dancer University Monday classes",days:[1],time:"6:00 PM – 10:00 PM",venue:"danceruniversi",how:"weekly",kind:"Class",details:"6 PM Beginner Bachata; 7 PM Intermediate Bachata; 9 PM Intermediate Salsa On1. Styles: Salsa, Bachata. Price: $25 drop-in. 12-week courses from Jan 11, 2027 ($465)."},
+  {title:"Dancer University Tuesday classes",days:[2],time:"7:00 PM – 10:00 PM",venue:"danceruniversi",how:"weekly",kind:"Class",details:"7 PM Beginner Salsa On1; 7 PM Intermediate Bachata; 8 PM Beginner Salsa On1; 9 PM Intermediate Salsa On1. Styles: Salsa, Bachata. Price: $25 drop-in. 12-week courses from Jan 12, 2027 ($465)."},
+  {title:"Dancer University Wednesday classes",days:[3],time:"7:00 PM – 10:00 PM",venue:"danceruniversi",how:"weekly",kind:"Class",details:"7 PM Beginner Bachata; 7 PM Intermediate Salsa On1; 7 PM Open Level Kizomba; 8 PM Intermediate Bachata; 8 PM Open Level Tarraxinha; 9 PM Advanced Bachata. Styles: Salsa, Bachata, Kizomba. Price: $25 drop-in."},
+  {title:"Dancer University Thursday classes",days:[4],time:"7:00 PM – 9:00 PM",venue:"danceruniversi",how:"weekly",kind:"Class",details:"7 PM Beginner Salsa On1; 8 PM Salsa On1 Shines. Styles: Salsa. Price: $25 drop-in. 12-week courses from Jan 14, 2027, including Beginner Brazilian Zouk."},
+  {title:"Dancer University free Saturday intro classes",days:[6],time:"5:00 PM – 7:00 PM",venue:"danceruniversi",how:"weekly",kind:"Class",details:"5 PM Intro Salsa On1; 6 PM Intro Sensual Bachata. Styles: Salsa, Bachata. Price: Free. For new dancers; walk-ins welcome."},
+  {title:"Dancer University Sunday bachata course",days:[0],time:"6:00 PM – 8:00 PM",venue:"danceruniversi",how:"weekly",kind:"Class",off:["2026-12-13", "2026-12-20", "2026-12-27", "2027-01-03"],details:"6-8 PM Beginner Sensual Bachata (12-week course). Styles: Bachata. Price not posted. 12-week course starting Jan 10, not drop-in."},
+  {title:"Dancer University Pico courses",days:[1, 2, 3],time:"8:00 PM – 10:00 PM",venue:"danceruniversp",how:"weekly",kind:"Class",off:["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-29", "2026-12-30", "2027-01-04", "2027-01-05", "2027-01-06"],details:"Mon 8-10 PM Intermediate Plus Sensual Bachata (by approval); Tue 8-10 PM Intermediate Sensual Bachata; Wed 8-10 PM Beginner Salsa. Styles: Salsa, Bachata. Price: $465 per 12-week course ($485 Intermediate Plus). 12-week courses only, no drop-ins, starting Jan 11-13."},
+  {title:"Motivo Monday bachata classes",days:[1],time:"8:00 PM – 10:30 PM",venue:"motivola",how:"weekly",kind:"Class",off:["2026-12-14", "2026-12-21", "2026-12-28"],details:"8 PM Bachata Body Movement (all levels); 9 PM Bachata Level 1; 10-10:30 PM practice. Styles: Bachata. Price: $145 per 4 weeks (one style); first month $100. Spring 2027 schedule, from the week of Jan 4. Level 1 entry only in the first 4 weeks."},
+  {title:"Motivo Tuesday bachata classes",days:[2],time:"7:00 PM – 10:30 PM",venue:"motivola",how:"weekly",kind:"Class",off:["2026-12-15", "2026-12-22", "2026-12-29"],details:"7 PM Bachata Level 1; 8 PM Bachata Body Movement (all levels); 9 PM Bachata Level 2; 10-10:30 PM practice. Styles: Bachata. Price: $145 per 4 weeks (one style); first month $100. Spring 2027 schedule, from the week of Jan 4."},
+  {title:"Motivo Thursday Salsa On2 classes",days:[4],time:"7:00 PM – 10:30 PM",venue:"motivola",how:"weekly",kind:"Class",off:["2026-12-17", "2026-12-24", "2026-12-31"],details:"7 PM Salsa On2 Level 1; 8 PM Salsa On2 Styling (all levels); 9 PM Salsa On2 Level 2; 10-10:30 PM practice. Styles: Salsa. Price: $145 per 4 weeks (one style); first month $100. Spring 2027 schedule, from the week of Jan 4."},
+  {title:"Motivo Saturday Salsa On2 classes",days:[6],time:"11:00 AM – 1:30 PM",venue:"motivola",how:"weekly",kind:"Class",off:["2026-12-12", "2026-12-19", "2026-12-26", "2027-01-02"],details:"11 AM Salsa On2 Body Movement (all levels); 12 PM Salsa On2 Level 1; 1-1:30 PM practice. Styles: Salsa. Price: $145 per 4 weeks (one style); first month $100. Spring 2027 schedule, from the week of Jan 4."},
+  {title:"Bachata classes at Stevens Steakhouse",days:[0, 3],time:"8:00 PM – 10:00 PM",venue:"stevenssteakho",how:"weekly",kind:"Class",details:"8-9 PM beginner; 9-10 PM intermediate. By Bachata Dance Academy (Demetrio & Nicole). Styles: Bachata. Price: $15 day pass (both classes); $80 monthly unlimited. Drop-in; sometimes cancelled for holiday events. Arrive before 9 PM to avoid cover. 18+ with ID."},
+  {title:"Bachata master class course at Stevens Steakhouse",days:[1],time:"7:00 PM – 9:30 PM",venue:"stevenssteakho",how:"weekly",kind:"Class",off:["2026-12-14", "2026-12-21", "2026-12-28"],details:"7-8 PM Beginner Dominican; 8-9:30 PM Beginner Urban/Modern (Jan 4 2027 session). By Bachata Dance Academy (Demetrio & Nicole). Styles: Bachata. Price: $300 early registration (to Dec 13); $375 Dec 13-20. 3-month pre-registered course, not drop-in; next starts Jan 4 (registration closes Dec 21)."},
+  {title:"Bachata social at Stevens Steakhouse",days:[0, 3],time:"10:00 PM – 2:00 AM",venue:"stevenssteakho",how:"weekly",kind:"Social",details:"10 PM - 2 AM. By Bachata Dance Academy (Demetrio & Nicole). Styles: Bachata. After the bachata classes. 18+ with ID. Price: Free with class before 8:45 PM; otherwise a cover charge."},
+  {title:"Desafio Tuesday bachata classes",days:[2],time:"7:30 PM – 9:30 PM",venue:"desafiodanceco",how:"weekly",kind:"Class",details:"7:30 PM Bachata Basics/Beginners; 8:30 PM Bachata Intermediate (60 min each). Styles: Bachata. Price: $20 per class; 5 for $80, 10 for $144, 20 for $250."},
+  {title:"Desafio Thursday Salsa On2 classes",days:[4],time:"7:30 PM – 9:30 PM",venue:"desafiodanceco",how:"weekly",kind:"Class",details:"7:30 PM Salsa On2 Basics/Beginners; 8:30 PM Salsa On2 Intermediate; last Thursday of the month also 8:30 PM Cha Cha Cha Intermediate. Styles: Salsa, Other Latin. Price: $20 per class; 5 for $80, 10 for $144, 20 for $250."},
+  {title:"Liz Lira Tuesday classes",days:[2],time:"7:30 PM – 9:30 PM",venue:"lizliradanceac",how:"weekly",kind:"Class",details:"7:30 PM - 9:30 PM. Styles: Salsa, Bachata. Price: $29 per class. Intermediate Salsa 7:30-8:30 PM and Intermediate Bachata 8:30-9:30 PM."},
+  {title:"Liz Lira Wednesday beginner salsa",days:[3],time:"7:30 PM – 8:30 PM",venue:"lizliradanceac",how:"weekly",kind:"Class",details:"7:30 PM - 8:30 PM. Styles: Salsa. Price: $26 per class."},
+  {title:"Liz Lira Thursday salsa partner work",days:[4],time:"7:30 PM – 8:30 PM",venue:"lizliradanceac",how:"weekly",kind:"Class",details:"7:30 PM - 8:30 PM. Styles: Salsa. Price: $29 per class. Salsa On1 partner work with Zweli Barton."},
+  {title:"Liz Lira Saturday classes",days:[6],time:"12:00 PM – 3:00 PM",venue:"lizliradanceac",how:"weekly",kind:"Class",details:"12:00 PM - 3:00 PM. Styles: Salsa. Price: $26 per class. Salsa On2 for On1 dancers 12-1 PM, Beginner Salsa 1-2 PM, Intermediate Salsa 2-3 PM."},
+  {title:"Liz Lira Sunday classes",days:[0],time:"11:00 AM – 2:00 PM",venue:"lizliradanceac",how:"weekly",kind:"Class",details:"11:00 AM - 2:00 PM. Styles: Salsa, Bachata. Price: $26-$29 per class. Beginner salsa and bachata 11 AM - 12:45 PM; Salsa On2 Int/Adv 1-2 PM (not on Dec 13)."},
+  {title:"On2ourage Monday Salsa On2 shines",days:[1],time:"8:30 PM",venue:"jazzitupstudio",how:"weekly",kind:"Class",details:"8:30 PM. Styles: Salsa. Price: $20 drop-in; $160 10-class pass. Salsa On2 Shines Level 1 and Level 2."},
+  {title:"On2ourage Tuesday Salsa On2 partnerwork",days:[2],time:"8:30 PM",venue:"jazzitupstudio",how:"weekly",kind:"Class",details:"8:30 PM. Styles: Salsa. Price: $20 drop-in; $160 10-class pass. Adv Beginner Partnerwork L1 and Int Partnerwork L2. L1 is off Dec 22 and Dec 29."},
+  {title:"Monday Salsa & Bachata at The Continental Club",days:[1],time:"8:00 PM – 1:00 AM",venue:"continentalclu",how:"weekly",kind:"Latin night",details:"8 PM - 1 AM. By The Continental Club. Styles: Salsa, Bachata. Price: $15 (lesson + dancing). Beginner salsa class 8 PM, bachata class 8:45 PM, then 50/50 social."},
+  {title:"Salsa & Bachata Thursdays at 1212",days:[4],time:"9:00 PM – 1:30 AM",venue:"santamonica121",how:"weekly",kind:"Latin night",details:"9 PM - 1:30 AM (beginner bachata class 9-9:30 PM; Jan 7 2027 starts 8 PM). By Dancer University. Styles: Salsa, Bachata. Price: $14 online / $15 door (class included). Classes by Dancer University; social on two floors."},
+  {title:"Salsa & Bachata Thursdays at Olé",days:[4],time:"8:00 PM",venue:"oletapaslb",how:"weekly",kind:"Latin night",details:"From 8 PM. By Olé Tapas Bar & Kitchen. Styles: Salsa, Bachata, Merengue, Other Latin. Price: Lesson $10 or free with $20 food/drink; social free. Live Latin band most Thursdays; cumbia too. 18+. Listed through Dec 24 so far; end time not posted."},
+  {title:"Salsa Night at The Lighthouse Café",days:[2],time:"8:00 PM",venue:"lighthousecafe",how:"weekly",kind:"Latin night",details:"From 8 PM. Styles: Salsa, Bachata. Price not posted. Lesson at 8 PM. Listed through Dec 29; end time not posted."},
+  {title:"Salsa & Bachata Thursdays at Rain",days:[4],time:"8:00 PM – 2:00 AM",venue:"rainstudiocity",how:"weekly",kind:"Latin night",details:"8 PM - 2 AM (classes 8 PM, social 10 PM). By Rain Bar & Lounge. Styles: Salsa, Bachata. Price not posted."},
+  {title:"Latin Tuesdays at V Lounge",days:[2],time:"7:30 PM – 1:30 AM",venue:"vloungetarzana",how:"weekly",kind:"Latin night",details:"7:30 PM - 1:30 AM (classes 7:30-9:30 PM). By Salseros LA. Styles: Salsa, Bachata. Price: $15 classes incl. cover; $12 after 9:30 PM; 10-class pack $150. Bachata 7:30 PM, salsa 8:30 PM. 21+."},
+  {title:"Latin Wednesdays at Club Louie’s",days:[3],time:"6:30 PM – 1:00 AM",venue:"clublouieswv",how:"weekly",kind:"Latin night",details:"6:30 PM - 1 AM (classes 6:30-9 PM). By Salseros LA. Styles: Salsa, Bachata. Price: $15 for 3 classes incl. cover; $12 social after 9 PM. Classes 6:30 beginner salsa, 7:30 bachata, 8:15 intermediate salsa."},
+  {title:"Salsa & Bachata Thursdays in Simi Valley",days:[4],time:"7:30 PM – 1:00 AM",venue:"arenasportsgri",how:"weekly",kind:"Latin night",details:"7:30 PM - 1 AM (classes 7:30-9:30 PM). By Salseros LA. Styles: Salsa, Bachata. Price: $15 (2 classes + social); $12 after 9:30 PM. Free parking."},
+  {title:"Live salsa at El Floridita",days:[1, 5, 6],time:"8:30 PM – 1:30 AM",venue:"elfloriditala",how:"weekly",kind:"Live band",details:"8:30 PM - 1:30 AM. Styles: Salsa. Price: No cover with dinner reservation. Lesson 8:30 PM, live band 9:30 PM: Mon Fausto Cuevas y La Moderna, Fri Orquesta Sangre Nueva, Sat Conjunto Oye."},
+  {title:"Friday and Saturday at The Granada",days:[5, 6],time:"8:30 PM – 3:00 AM",venue:"thegranadala",how:"weekly",kind:"Latin night",off:["2026-12-25"],details:"8:30 PM - 3 AM. By The Granada LA (own group classes). Styles: Salsa, Bachata. Price: Fri $15 before 10 PM / $20 after; Sat $20 / $25 (classes included). Friday bachata night plus a Salsa Room; Saturday live salsa bands. Closed Dec 24-25."},
+  {title:"Salsa & Bachata Social at Crown City Dance",days:[1],time:"7:45 PM – 11:00 PM",venue:"crowntheatre",how:"weekly",kind:"Social",details:"7:45 PM - 11 PM. Styles: Salsa, Bachata. Price: Class + social $25; social only $10 online / $15 door. Beginner and intermediate classes 7:45 PM, DJ social 8:30-11 PM."}
+],
 UNMAPPED_SCHOOLS:[],
 DJS:[]};
 // San Diego: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
 DATA["san-diego"]={
 AREAS:["San Diego"],
 VENUES:{
-  melmanoenterta:{name:"Melómano Entertainment & Dance",type:"event",area:"San Diego",addr:"4255 Ruffin Road, Suite 200, San Diego, CA 92123",lat:32.8188,lon:-117.1258,src:"site",seen:"2026-12-09",
-    about:"Styles: Bachata, Salsa. Upcoming socials: Melómano Winter White Debut Night (Dec 12)."}
+  melmanoenterta:{name:"Melómano Entertainment & Dance",type:"school",area:"San Diego",addr:"4255 Ruffin Road, Suite 200, San Diego, CA 92123",lat:32.8188,lon:-117.1258,src:"site",seen:"2026-12-09",
+    about:"Salsa On2 and bachata school with classes Sunday, Monday, Wednesday, Thursday and Saturday, and a free intro on Sundays at 12 PM. Styles: Bachata, Salsa. Upcoming socials: Melómano Winter White Debut Night (Dec 12)."}
 },
 EVENTS:[
   {id:"melmanowin1212",title:"Melómano Winter White Debut Night",start:"2026-12-12T21:00",end:"2026-12-13T01:30",venue:"melmanoenterta",tag:"Social",details:"9:00 PM - 1:30 AM (page text also says dancing to 3 AM). Styles: Salsa, Bachata. Price: $20 cash cover."}
 ],
-WEEKLY:[],
+WEEKLY:[
+  {title:"Melómano Sunday classes and free intro",days:[0],time:"12:00 PM – 2:50 PM",venue:"melmanoenterta",how:"weekly",kind:"Class",details:"12:00 PM - 2:50 PM. Styles: Salsa, Bachata. Price: Free intro; first month $55 for new students. Free intro to salsa and bachata at 12 PM; then Salsa On2 and bachata levels 1 and 1.5."},
+  {title:"Melómano Monday classes",days:[1],time:"6:00 PM – 9:30 PM",venue:"melmanoenterta",how:"weekly",kind:"Class",details:"6:00 PM - 9:30 PM. Styles: Salsa, Bachata. Price: $175/month both styles. Bachata L2, Salsa On2 Cycle 1 (absolute beginners), Salsa On2 L2, Cycle 1.5, Bachata Cycle 3."},
+  {title:"Melómano Wednesday classes",days:[3],time:"6:00 PM – 9:00 PM",venue:"melmanoenterta",how:"weekly",kind:"Class",details:"6:00 PM - 9:00 PM. Styles: Salsa, Bachata. Price: $175/month both styles. Salsa On2 L2, Bachata L2, Bachata Cycle 2, Salsa On2 Cycle 3."},
+  {title:"Melómano Thursday classes",days:[4],time:"6:00 PM – 9:00 PM",venue:"melmanoenterta",how:"weekly",kind:"Class",details:"6:00 PM - 9:00 PM. Styles: Salsa, Bachata. Price: $175/month both styles. Bachata L2, Salsa On2 L2, Salsa On2 Cycle 2."},
+  {title:"Melómano Saturday classes",days:[6],time:"12:00 PM – 3:50 PM",venue:"melmanoenterta",how:"weekly",kind:"Class",details:"12:00 PM - 3:50 PM. Styles: Salsa, Bachata. Price: $175/month both styles. Salsa On2 L1 to L3, beginner On2 ladies styling, Bachata L1."}
+],
 UNMAPPED_SCHOOLS:[],
 DJS:[]};
 // Houston: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
 DATA["houston"]={
 AREAS:["Houston"],
 VENUES:{
-  ivybarbistro2n:{name:"Ivy Bar & Bistro (2nd-floor rooftop)",type:"event",area:"Houston",addr:"2613 Potomac Drive, Houston, TX 77057",lat:29.7391,lon:-95.4885,src:"site",seen:"2026-12-09",
-    about:"Styles: Bachata, Merengue, Other Latin, Salsa. Upcoming socials: Bachata & Wine! Lessons and Party (Dec 11); Masquerade NYE Salsa Bachata Party on the Rooftop (Dec 31)."},
+  ivybarbistro2n:{name:"Ivy Bar & Bistro (2nd-floor rooftop)",type:"night",area:"Houston",addr:"2613 Potomac Drive, Houston, TX 77057",lat:29.7391,lon:-95.4885,src:"site",seen:"2026-12-09",
+    about:"Rooftop Salsa & Bachata Under the Stars on Saturdays, with beginner lessons by Latin Dance Factory first. Styles: Bachata, Merengue, Other Latin, Salsa. Upcoming socials: Bachata & Wine! Lessons and Party (Dec 11); Masquerade NYE Salsa Bachata Party on the Rooftop (Dec 31)."},
   ignitionlounge:{name:"Ignition Lounge (inside Velocity Sim Racing)",type:"event",area:"Houston",addr:"2110 Edwards St, Houston, TX 77007",lat:29.7708,lon:-95.3792,src:"site",seen:"2026-12-09",
-    about:"Styles: Bachata, Salsa. Upcoming socials: Salsa Speakeasy Night: Lessons & Party (Dec 18)."}
+    about:"Styles: Bachata, Salsa. Upcoming socials: Salsa Speakeasy Night: Lessons & Party (Dec 18)."},
+  henkepillot:{name:"Henke & Pillot",type:"night",area:"Houston",addr:"809 Congress St, Houston, TX 77002",lat:29.7619,lon:-95.3613,src:"site",seen:"2026-12-10",
+    about:"Latin Dance Factory beginner salsa on Mondays and bachata on Tuesdays, each followed by a free social. Downtown near Market Square Park."},
+  posthouston:{name:"POST Houston (X Atrium / The Office, Suite 2050)",type:"night",area:"Houston",addr:"401 Franklin St, Houston, TX 77201",lat:29.7645,lon:-95.364,src:"site",seen:"2026-12-09",
+    about:"Salsa y Bachata Night on the third Thursday: salsa class 7-8 PM, bachata class 8-9 PM, social 9-10 PM. Free with RSVP."},
+  gloriasmidtown:{name:"Gloria’s Latin Cuisine Houston Midtown",type:"night",area:"Houston",addr:"2616 Louisiana St, Houston, TX 77006",lat:29.7488,lon:-95.38,src:"site",seen:"2026-12-09",
+    about:"Saturday salsa night, no cover; live Orquesta Mi Rumba every other Saturday. No lesson; dress code."},
+  simoneonsunset:{name:"Simone on Sunset",type:"night",area:"Houston",addr:"2418 Sunset Blvd, Houston, TX 77005",lat:29.719,lon:-95.414,src:"site",seen:"2026-12-10",
+    about:"Rice Village speakeasy behind a bookshelf, with a Wednesday salsa night and a Sunday bachata and salsa night."}
 },
 EVENTS:[
   {id:"bachatawin1211",title:"Bachata & Wine! Lessons and Party",start:"2026-12-11T21:00",end:"2026-12-12T01:00",venue:"ivybarbistro2n",tag:"Social",details:"9:00 PM - 1:00 AM. By Latin Dance Factory. Styles: Bachata, Salsa, Merengue, Other Latin. Price: $20 / $35 couple online; door $25 with classes, $20 social only."},
   {id:"salsaspeak1218",title:"Salsa Speakeasy Night: Lessons & Party",start:"2026-12-18T20:45",end:"2026-12-19T00:30",venue:"ignitionlounge",tag:"Social",details:"Doors 8:45 PM; 9:00 PM - 12:30 AM. By Latin Dance Factory. Styles: Salsa, Bachata. Price: $20 / $35 couple / $25 two ladies online; $25 door (no cards)."},
-  {id:"masquerade1231",title:"Masquerade NYE Salsa Bachata Party on the Rooftop",start:"2026-12-31T20:15",end:"2027-01-01T02:00",venue:"ivybarbistro2n",tag:"New Year’s",details:"Doors 8:15 PM; 9:00 PM - 2:00 AM (lessons 9:30-10:30 PM). By Latin Dance Factory. Styles: Salsa, Bachata, Merengue, Other Latin. Price: $35 super early bird (to Dec 15), $40 early bird (to Dec 30), $50 door, plus fees; masks $10."}
+  {id:"masquerade1231",title:"Masquerade NYE Salsa Bachata Party on the Rooftop",start:"2026-12-31T20:15",end:"2027-01-01T02:00",venue:"ivybarbistro2n",tag:"New Year’s",details:"Doors 8:15 PM; 9:00 PM - 2:00 AM (lessons 9:30-10:30 PM). By Latin Dance Factory. Styles: Salsa, Bachata, Merengue, Other Latin. Price: $35 super early bird (to Dec 15), $40 early bird (to Dec 30), $50 door, plus fees; masks $10."},
+  {id:"salsaybach1217",title:"Salsa y Bachata Night at POST",start:"2026-12-17T19:00",end:"2026-12-17T22:00",venue:"posthouston",tag:"Social",details:"7:00 PM - 10:00 PM. Styles: Salsa, Bachata. Price: Free with RSVP. Salsa class 7-8 PM, bachata class 8-9 PM, social 9-10 PM, by Jocelyn Munoz."},
+  {id:"salsaybach0121",title:"Salsa y Bachata Night at POST",start:"2027-01-21T19:00",end:"2027-01-21T22:00",venue:"posthouston",tag:"Social",details:"7:00 PM - 10:00 PM. Styles: Salsa, Bachata. Price: Free with RSVP. Salsa class 7-8 PM, bachata class 8-9 PM, social 9-10 PM, by Jocelyn Munoz."},
+  {id:"salsaybach0218",title:"Salsa y Bachata Night at POST",start:"2027-02-18T19:00",end:"2027-02-18T22:00",venue:"posthouston",tag:"Social",details:"7:00 PM - 10:00 PM. Styles: Salsa, Bachata. Price: Free with RSVP. Salsa class 7-8 PM, bachata class 8-9 PM, social 9-10 PM, by Jocelyn Munoz."},
+  {id:"salsaybach0318",title:"Salsa y Bachata Night at POST",start:"2027-03-18T19:00",end:"2027-03-18T22:00",venue:"posthouston",tag:"Social",details:"7:00 PM - 10:00 PM. Styles: Salsa, Bachata. Price: Free with RSVP. Salsa class 7-8 PM, bachata class 8-9 PM, social 9-10 PM, by Jocelyn Munoz."}
 ],
-WEEKLY:[],
+WEEKLY:[
+  {title:"Latin Dance Factory Monday salsa",days:[1],time:"7:00 PM – 11:00 PM",venue:"henkepillot",how:"weekly",kind:"Class + social",details:"Doors 7:15 PM; beginner salsa classes from 7 PM; free social 9:30 - 11 PM. By Latin Dance Factory. Styles: Salsa. Price not posted. Ages 18+, no partner needed."},
+  {title:"Latin Dance Factory Tuesday bachata",days:[2],time:"7:00 PM – 11:00 PM",venue:"henkepillot",how:"weekly",kind:"Class + social",details:"Doors 7:15 PM; 7 PM bachata for new beginners; 8:30 PM Bachata Beginner 2; 9:30 PM free Latin social. By Latin Dance Factory. Styles: Bachata, Salsa, Merengue, Other Latin. Price: $25 regular admission (cheaper with dance passes); social free with RSVP, $10 without. Social plays bachata, salsa, cumbia and merengue."},
+  {title:"Salsa & Bachata Under the Stars",days:[6],time:"9:00 PM – 1:00 AM",venue:"ivybarbistro2n",how:"weekly",kind:"Latin night",details:"9:00 PM - 1:00 AM. By Ivy Bar & Bistro. Styles: Salsa, Bachata, Merengue, Other Latin. Price not posted. Rooftop night. Beginner lessons first (class time not posted), then social."},
+  {title:"Salsa Night at Gloria’s",days:[6],time:"11:00 PM – 2:00 AM",venue:"gloriasmidtown",how:"weekly",kind:"Latin night",details:"11:00 PM - 2:00 AM. Styles: Salsa. Price: No cover. Live Orquesta Mi Rumba every other Saturday, alternating with DJs. No lesson; dress code."},
+  {title:"Speakeasy Salsa Night",days:[3],time:"7:15 PM – 11:30 PM",venue:"simoneonsunset",how:"weekly",kind:"Class + social",details:"7:15 - 8:30 PM salsa turns lesson; 8:30 PM new students; 9:30 PM party (to about 11:30 PM). By Simone on Sunset. Styles: Salsa, Bachata, Merengue, Other Latin. Price: Ladies free with RSVP ($10 without); gentlemen $20 class + social, $10 social only."},
+  {title:"Sunday Funday",days:[0],time:"6:00 PM – 12:00 AM",venue:"simoneonsunset",how:"weekly",kind:"Class + social",details:"6:00 PM - 12:00 AM. By Simone on Sunset. Styles: Salsa, Bachata. Price: $25 one class, $40 both (social included). 6 PM bachata class, 7 PM salsa class, 8 PM social."}
+],
 UNMAPPED_SCHOOLS:[],
 DJS:[]};
 // Sarasota: one-off events only for now (weekly listings coming soon). From the Salsa Squad Research sheet, Dec 9, 2026.
@@ -1463,6 +1638,250 @@ EVENTS:[
   {id:"nye2027dis1231",title:"NYE 2027 Disco Party & Latin Room",start:"2026-12-31T17:00",end:"2027-01-01T01:00",venue:"vocosandpipera",tag:"New Year’s",details:"5:00 PM - 1:00 AM. Styles: Other Latin. Price: $150 NYE Evening Pass plus fees."}
 ],
 WEEKLY:[],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// West Palm Beach: one-off events only for now. From the Salsa Squad Research sheet, Dec 11, 2026.
+DATA["west-palm-beach"]={
+AREAS:["Boynton Beach", "West Palm Beach"],
+VENUES:{
+  delrayballroom:{name:"The Delray Ballroom",type:"event",area:"Boynton Beach",addr:"1550 SW 8th Street, Boynton Beach, FL 33426",lat:26.51,lon:-80.075,src:"site",seen:"2026-12-09",
+    about:"Ballroom hosting a salsa and bachata New Year’s Eve party (Dec 31)."},
+  hiltonpbairpor:{name:"Hilton Palm Beach Airport",type:"event",area:"West Palm Beach",addr:"150 Australian Ave, West Palm Beach, FL 33406",lat:26.688,lon:-80.087,src:"site",seen:"2026-12-09",
+    about:"Home of West Palm SBK Fest (May 27-31, 2027)."}
+},
+EVENTS:[
+  {id:"nye2027sal1231",title:"NYE 2027 Salsa & Bachata at The Delray Ballroom",start:"2026-12-31T21:00",end:"2027-01-01T02:00",venue:"delrayballroom",tag:"New Year’s",details:"9:00 PM - 2:00 AM. By The Delray Ballroom (DJ 7Siete). Styles: Salsa, Bachata. Price not posted."},
+  {id:"westpalmsb0527",title:"West Palm SBK Fest",start:"2027-05-27",end:"2027-05-31",allDay:true,venue:"hiltonpbairpor",tag:"Festival",details:"Thu May 27, 9:00 PM - Mon May 31, 2027, 3:00 AM. Styles: Salsa, Bachata, Kizomba, Other Latin. Salsa, bachata and kizomba festival weekend. Price: Adult passes not posted yet."}
+],
+WEEKLY:[
+
+],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Amsterdam: from the Salsa Squad Research sheet, Dec 11, 2026. Pins are placed from street addresses and may be off by a block.
+DATA["amsterdam"]={
+AREAS:["Amsterdam"],
+VENUES:{
+  extremosdekroo:{name:"Extremos Dance at De Kroon",type:"school",area:"Amsterdam",addr:"Rembrandtplein 17-I, 1017 CT Amsterdam (enter via Heck’s Café, no. 15)",lat:52.3662,lon:4.8967,src:"site",seen:"2026-12-09",
+    about:"Extremos Dance salsa and bachata classes Monday to Thursday. 6-week beginner courses; intermediate and up drop-in. Upcoming socials: Latin Circus X-Mas (Dec 24)."},
+  extremosvrog:{name:"Extremos Dance at VROG",type:"school",area:"Amsterdam",addr:"Mr. Visserplein 7, 1011 RD Amsterdam",lat:52.3678,lon:4.903,src:"site",seen:"2026-12-09",
+    about:"Extremos Dance salsa classes Monday to Wednesday: intermediate, styling, musicality and On2."},
+  orchidhouseams:{name:"Orchid House",type:"school",area:"Amsterdam",addr:"Linnaeusstraat 2C, 1092 CK Amsterdam",lat:52.3603,lon:4.9241,src:"site",seen:"2026-12-09",
+    about:"Extremos Dance classes on Tuesday and Wednesday, and the Latin Orchid House social on Sundays. By the Oosterpark."},
+  mrdewitams:{name:"Extremos Dance at Mr. de Wit",type:"school",area:"Amsterdam",addr:"Baarsjesweg 202, 1057 HS Amsterdam",lat:52.3672,lon:4.8605,src:"site",seen:"2026-12-09",
+    about:"Extremos Dance Friday salsa classes in Amsterdam West."},
+  latinflowams:{name:"LatinFlow Academy studio",type:"school",area:"Amsterdam",addr:"Rigakade 10, 1013 BC Amsterdam",lat:52.3925,lon:4.88,src:"site",seen:"2026-12-09",
+    about:"Bachata and zouk practice night every Tuesday."}
+},
+EVENTS:[
+  {id:"latincircu1224",title:"Latin Circus X-Mas",start:"2026-12-24T21:00",end:"2026-12-25T03:00",venue:"extremosdekroo",tag:"Social",details:"21:00 - 03:00 (workshop 21:00-22:00). By Extremos Dance. Styles: Salsa, Bachata. Price: €12.50 early bird; €15 until Dec 24 12:00; €17.50 after. Workshop with Yasmin and Diego; rooms for salsa, sensual bachata and Cuban."}
+],
+WEEKLY:[
+  {title:"Extremos Monday classes at De Kroon",days:[1],time:"6:00 PM – 10:10 PM",venue:"extremosdekroo",how:"weekly",kind:"Class",details:"Classes start 18:00, 19:00, 20:05, 21:10. Styles: Salsa, Bachata. Price: 6-week course €99 (€119 after Jan 3); drop-in €18; try-out €5. Salsa and bachata, beginner to advanced. Next beginner block from Mon Jan 11, 2027."},
+  {title:"Extremos Monday salsa at VROG",days:[1],time:"7:00 PM – 10:10 PM",venue:"extremosvrog",how:"weekly",kind:"Class",details:"Classes start 19:00, 20:05, 21:10. Styles: Salsa. Price: Drop-in €18; courses €99. Salsa Int 2 (drop-in), Salsa Styling and Musicality Fundamentals (courses)."},
+  {title:"Extremos Tuesday classes at De Kroon",days:[2],time:"7:00 PM – 10:10 PM",venue:"extremosdekroo",how:"weekly",kind:"Class",details:"Classes start 19:00, 20:05, 21:10. Styles: Salsa, Bachata. Price: 6-week course €99 (€119 after Jan 3); drop-in €18; try-out €5. Salsa and bachata, beginner to intermediate."},
+  {title:"Extremos Tuesday bachata at Orchid House",days:[2],time:"7:00 PM – 10:10 PM",venue:"orchidhouseams",how:"weekly",kind:"Class",details:"Classes start 19:00, 20:05, 21:10. Styles: Bachata. Price: Course €99; drop-in €18. Bachata Beg 2 (course), Int 1 and Int 2 (drop-in)."},
+  {title:"Extremos Tuesday salsa at VROG",days:[2],time:"7:00 PM – 10:10 PM",venue:"extremosvrog",how:"weekly",kind:"Class",details:"Classes start 19:00, 20:05, 21:10. Styles: Salsa. Price: Drop-in €18; courses €99. Salsa Body Movement, Int 2 (drop-in), On2 Switch (course)."},
+  {title:"Extremos Wednesday classes at De Kroon",days:[3],time:"7:00 PM – 10:10 PM",venue:"extremosdekroo",how:"weekly",kind:"Class",details:"Classes start 19:00, 20:05, 21:10. Styles: Salsa, Bachata. Price: 6-week course €99 (€119 after Jan 3); drop-in €18; try-out €5. Salsa and bachata, beginner to advanced."},
+  {title:"Extremos Wednesday salsa at Orchid House",days:[3],time:"7:00 PM – 10:10 PM",venue:"orchidhouseams",how:"weekly",kind:"Class",details:"Classes start 19:00, 20:05, 21:10. Styles: Salsa. Price: Course €99; drop-in €18. Salsa Beg 1 and 2 (courses), Int 1 (drop-in)."},
+  {title:"Extremos Wednesday salsa at VROG",days:[3],time:"7:00 PM – 10:10 PM",venue:"extremosvrog",how:"weekly",kind:"Class",details:"Classes start 19:00, 20:05, 21:10. Styles: Salsa. Price: Drop-in €18; courses €99. Musicality (course), Int 2 and Advanced (drop-in)."},
+  {title:"Extremos Thursday classes at De Kroon",days:[4],time:"6:45 PM – 10:10 PM",venue:"extremosdekroo",how:"weekly",kind:"Class",details:"Classes start 18:45, 19:00, 20:05, 21:10. Styles: Salsa, Bachata. Price: 6-week course €99 (€119 after Jan 3); drop-in €18. Salsa and bachata, beginner to intermediate."},
+  {title:"Extremos Friday salsa at Mr. de Wit",days:[5],time:"7:00 PM – 10:10 PM",venue:"mrdewitams",how:"weekly",kind:"Class",details:"Classes start 19:00, 20:05, 21:10. Styles: Salsa. Price: Course €99; drop-in €18. Salsa Beg 1 (course), Int 1 and Int 2 (drop-in)."},
+  {title:"Latin Orchid House Sunday social",days:[0],time:"4:30 PM – 9:00 PM",venue:"orchidhouseams",how:"weekly",kind:"Social",details:"16:30 - 21:00. Styles: Salsa, Bachata. Free with sign-up, €5 at the door."},
+  {title:"LatinFlow bachata and zouk practice night",days:[2],time:"9:30 PM – 12:00 AM",venue:"latinflowams",how:"weekly",kind:"Social",details:"21:30 - 00:00. Styles: Bachata, Zouk. Price not posted."}
+],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Copenhagen: from the Salsa Squad Research sheet, Dec 11, 2026. Pins are placed from street addresses and may be off by a block.
+DATA["copenhagen"]={
+AREAS:["Copenhagen"],
+VENUES:{
+  kedelhallen:{name:"Kedelhallen (Salsa Libre)",type:"school",area:"Copenhagen",addr:"Nyelandsvej 75A, 2000 Frederiksberg",lat:55.6826,lon:12.518,src:"site",seen:"2026-12-11",
+    about:"Salsa Libre Cuban salsa courses on Sunday and Tuesday, Salsa Fridays and Salsa Sundays socials. Metro Fasanvej. Courses taught in English."},
+  oldirishpubcph:{name:"The Old Irish Pub Copenhagen (1st floor)",type:"night",area:"Copenhagen",addr:"Vesterbrogade 2D, 1620 København V",lat:55.6747,lon:12.5664,src:"site",seen:"2026-12-11",
+    about:"Salsa Libre Thursday classes upstairs, then Havana Nights."}
+},
+EVENTS:[
+
+],
+WEEKLY:[
+  {title:"Salsa Libre Sunday courses",days:[0],time:"2:00 PM – 7:00 PM",venue:"kedelhallen",how:"weekly",kind:"Class",details:"14:00 - 19:00 (levels start 14:00, 14:30, 16:00, 16:30, 17:30, 17:45). Styles: Salsa. Price: 700-900 DKK per 6-week course (under-30 discount). Cuban salsa, beginners to intermediate 3. Next terms start Sun Jan 10, 2027."},
+  {title:"Salsa Libre Tuesday courses",days:[2],time:"6:15 PM – 8:30 PM",venue:"kedelhallen",how:"weekly",kind:"Class",details:"18:15, 19:30. Styles: Salsa. Price: 700 DKK per 6-week course (600 under 30). Beginners L1 18:15 (new term Tue Jan 5, 2027), Intermediate L1 19:30."},
+  {title:"Salsa Libre Thursday courses",days:[4],time:"5:30 PM – 7:45 PM",venue:"oldirishpubcph",how:"weekly",kind:"Class",details:"17:30, 18:45. Styles: Salsa. Price: 700-900 DKK per course (under-30 discount). Intermediate L2 17:30, Advanced 18:45 (teacher approval)."},
+  {title:"Havana Nights",days:[4],time:"8:00 PM – 1:00 AM",venue:"oldirishpubcph",how:"weekly",kind:"Social",details:"20:00 - 01:00 (intro class 20:00, party 21:00). Styles: Salsa, Bachata, Merengue. Price: 80 DKK (60 under 30), class included. Beginner salsa intro, no partner needed. Reggaeton also played."},
+  {title:"Salsa Fridays",days:[5],time:"7:30 PM – 1:00 AM",venue:"kedelhallen",how:"weekly",kind:"Social",details:"Doors 19:30; intro class 20:00; social 20:45 - 01:00. Styles: Salsa, Bachata, Other Latin. Price: 80 DKK (60 under 30), class included. Salsa, timba, son cubano and Dominican bachata."},
+  {title:"Salsa Sundays",days:[0],time:"6:30 PM – 11:00 PM",venue:"kedelhallen",how:"weekly",kind:"Social",details:"Doors 18:30; classes 19:00; social 20:00 - 23:00. Styles: Salsa, Bachata, Other Latin. Price: 80 DKK (60 under 30), class included. Beginner salsa intro plus a rueda de casino workshop; social with salsa, son and Dominican bachata."}
+],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Milan (Buccinasco): from the Salsa Squad Research sheet, Dec 11, 2026. Pins are placed from street addresses and may be off by a block.
+DATA["milan"]={
+AREAS:["Buccinasco"],
+VENUES:{
+  sosaacademy:{name:"Sosa Academy",type:"school",area:"Buccinasco",addr:"Via Calatafimi 17/19, 20090 Buccinasco (MI)",lat:45.424,lon:9.11,src:"site",seen:"2026-12-09",
+    about:"Salsa and bachata school with classes Monday to Friday, next door to Camana Club. Upcoming socials: Latin Movement workshop weekend with evening socials (Dec 12-13, at Camana Club)."},
+  camanaclub:{name:"Camana Club",type:"night",area:"Buccinasco",addr:"Via Palermo 10, 20090 Buccinasco (MI)",lat:45.4235,lon:9.1095,src:"site",seen:"2026-12-09",
+    about:"Latin club with salsa and bachata on Friday, Saturday and Sunday nights. Upcoming: Latin Movement (Dec 12-13), Capodanno New Year’s Eve party (Dec 31)."}
+},
+EVENTS:[
+  {id:"latinmovem1212",title:"Latin Movement workshop weekend",start:"2026-12-12",end:"2026-12-13",allDay:true,venue:"camanaclub",tag:"Workshop",details:"Sat workshops (6 h, single class from 11:30 AM); Sun bootcamp (4 h); evening social both days. Price: Full pass €170; Saturday workshops €110; Sunday bootcamp €60 (€75 with dinner); single class €20. Workshop weekend with an evening social each day. By Sosa Academy."},
+  {id:"capodanno1231",title:"Capodanno at Camana Club",start:"2026-12-31T20:00",end:"2027-01-01T04:00",venue:"camanaclub",tag:"New Year’s",details:"Dinner 8 PM; dancing from 10 PM; closes 4 AM. Styles: Salsa, Bachata. Price: €80 dinner, toast and party; €35 entry from 11 PM; €20 after 1 AM. New Year’s Eve party; Fluo Party at 2:30 AM."}
+],
+WEEKLY:[
+  {title:"Sosa Academy Monday classes",days:[1],time:"7:15 PM – 11:15 PM",venue:"sosaacademy",how:"weekly",kind:"Class",details:"7:15 PM - 11:15 PM. Styles: Salsa, Bachata. Price not posted. Salsa Urban Fusion, Lady Style, Sosa Style On1 and On2, salsa and bachata levels."},
+  {title:"Sosa Academy Tuesday classes",days:[2],time:"7:15 PM – 12:15 AM",venue:"sosaacademy",how:"weekly",kind:"Class",details:"7:15 PM - 12:15 AM. Styles: Salsa, Bachata. Price not posted. Partnerwork On1/On2, bachata, salsa levels, musicality, Sosa Style On2."},
+  {title:"Sosa Academy Wednesday classes",days:[3],time:"7:15 PM – 11:15 PM",venue:"sosaacademy",how:"weekly",kind:"Class",details:"7:15 PM - 11:15 PM. Styles: Salsa, Bachata, Other Latin. Price not posted. Timba con reparto, musicality, bachata, salsa, man and lady style."},
+  {title:"Sosa Academy Thursday classes",days:[4],time:"7:15 PM – 10:15 PM",venue:"sosaacademy",how:"weekly",kind:"Class",details:"7:15 PM - 10:15 PM. Styles: Salsa, Bachata, Other Latin. Price not posted. Salsa fusion, advanced salsa, Tropical Gem, bachata, Afro y Rumba."},
+  {title:"Sosa Academy Friday classes",days:[5],time:"8:15 PM – 9:15 PM",venue:"sosaacademy",how:"weekly",kind:"Class",details:"8:15 PM - 9:15 PM. Styles: Salsa, Bachata. Price not posted. Salsa e bachata base; Salsa On2 transition."},
+  {title:"Camana and Friends Friday",days:[5],time:"10:30 PM – 3:00 AM",venue:"camanaclub",how:"weekly",kind:"Latin night",details:"10:30 PM - 3:00 AM. Styles: Salsa, Bachata. Price: €15 with drink and cloakroom."},
+  {title:"Camana Saturday Night",days:[6],time:"10:30 PM – 3:00 AM",venue:"camanaclub",how:"weekly",kind:"Latin night",details:"10:30 PM - 3:00 AM. Styles: Salsa, Bachata. Price: €15 with drink and cloakroom. About half salsa, half bachata."},
+  {title:"Domingo Latino",days:[0],time:"7:30 PM",venue:"camanaclub",how:"weekly",kind:"Latin night",details:"Buffet dinner 7:30-9 PM; warm-up 9 PM; salsa and bachata from 9:30 PM. Styles: Salsa, Bachata. Price: €15 dance only; €23 with dinner (each incl. drink and cloakroom). End time not posted."}
+],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Montreal: from the Salsa Squad Research sheet, Dec 11, 2026. Pins are placed from street addresses and may be off by a block.
+DATA["montreal"]={
+AREAS:["Montreal"],
+VENUES:{
+  santropez:{name:"San Tropez Dance + Fitness",type:"school",area:"Montreal",addr:"1222 Peel St, Montreal, QC H3B 2T6",lat:45.4995,lon:-73.572,src:"site",seen:"2026-12-09",
+    about:"Salsa and bachata classes every day of the week, downtown. Closed Dec 21, 2026 - Jan 3, 2027."}
+},
+EVENTS:[
+
+],
+WEEKLY:[
+  {title:"San Tropez Monday classes",days:[1],time:"6:00 PM – 10:00 PM",venue:"santropez",how:"weekly",kind:"Class",off:["2026-12-21", "2026-12-28"],details:"6:00 PM (last class starts 9:00 PM). Styles: Salsa, Bachata, Reggaeton. Price: $25 drop-in; $39 14-day intro. Bachata 4 6pm; Salsa 4 and Reggaeton 7pm; Salsa 3 and Bachata 2 8pm; Salsa 2 9pm. Closed Dec 21 - Jan 3."},
+  {title:"San Tropez Tuesday classes",days:[2],time:"7:00 PM – 9:00 PM",venue:"santropez",how:"weekly",kind:"Class",off:["2026-12-22", "2026-12-29"],details:"7:00 PM (last class starts 8:00 PM). Styles: Salsa, Bachata. Price: $25 drop-in; $39 14-day intro. Bachata 1 7pm; Salsa 1 8pm; Dominican bachata footwork 7pm every other Tuesday. Closed Dec 21 - Jan 3."},
+  {title:"San Tropez Wednesday classes",days:[3],time:"6:00 PM – 10:00 PM",venue:"santropez",how:"weekly",kind:"Class",off:["2026-12-23", "2026-12-30"],details:"6:00 PM (last class starts 9:00 PM). Styles: Salsa, Bachata. Price: $25 drop-in; $39 14-day intro. Bachata 1 6pm; Salsa 1 and Salsa 3 7pm; Bachata 3 8pm; Salsa 4 9pm. Closed Dec 21 - Jan 3."},
+  {title:"San Tropez Thursday classes",days:[4],time:"7:00 PM – 10:00 PM",venue:"santropez",how:"weekly",kind:"Class",off:["2026-12-24", "2026-12-31"],details:"7:00 PM (last class starts 9:00 PM). Styles: Salsa, Bachata, Merengue. Price: $25 drop-in; $39 14-day intro. Merengue intro 7pm; Salsa 2 and Bachata 1 8pm; Bachata 2 9pm. Closed Dec 21 - Jan 3."},
+  {title:"San Tropez Friday classes",days:[5],time:"6:00 PM – 10:00 PM",venue:"santropez",how:"weekly",kind:"Class",off:["2026-12-25", "2027-01-01"],details:"6:00 PM (last class starts 9:00 PM). Styles: Salsa, Bachata. Price: $25 drop-in; $39 14-day intro. Bachata 4 6pm; Salsa 1 and Salsa 3 7pm; Salsa 2 and Bachata 3 8pm; Bachata 2 9pm. Closed Dec 21 - Jan 3."},
+  {title:"San Tropez Saturday classes",days:[6],time:"4:00 PM – 6:00 PM",venue:"santropez",how:"weekly",kind:"Class",off:["2026-12-26", "2027-01-02"],details:"4:00 PM (last class starts 5:00 PM). Styles: Salsa, Bachata. Price: $25 drop-in; $39 14-day intro. Salsa 1 4pm; Bachata 1 5pm. Closed Dec 21 - Jan 3."},
+  {title:"San Tropez Sunday classes",days:[0],time:"1:00 PM – 7:00 PM",venue:"santropez",how:"weekly",kind:"Class",off:["2026-12-27", "2027-01-03"],details:"1:00 PM (last class starts 6:00 PM). Styles: Salsa, Bachata. Price: $25 drop-in; $39 14-day intro. Salsa 1 1pm; Bachata 1 2pm; Bachata 3 4pm; Bachata 2 5pm; Salsa 2 6pm. Closed Dec 21 - Jan 3."}
+],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Toronto: one-off events only for now. From the Salsa Squad Research sheet, Dec 11, 2026.
+DATA["toronto"]={
+AREAS:["Toronto"],
+VENUES:{
+  stepsdance:{name:"Steps Dance Studio",type:"school",area:"Toronto",addr:"889 Yonge St, Toronto, ON M4W 2H2",lat:43.6745,lon:-79.388,src:"check",seen:"2026-12-04",
+    about:"Salsa and bachata studio with a Saturday practica two or three times a month (3-5 PM, $5; dates vary). Upcoming socials: December Studio Party (Dec 12); Saturday Practica (Dec 19).",note:"Some listings give the address as 819 Yonge St."}
+},
+EVENTS:[
+  {id:"stepsdecem1212",title:"Steps December Studio Party",start:"2026-12-12T20:00",end:"2026-12-13T01:00",venue:"stepsdance",tag:"Social",details:"8:00 PM - 1:00 AM. Styles: Salsa, Bachata, Other Latin. Price: $15 advance / $20 door. Lessons 8-9 PM, social 9 PM - 1 AM; rooms for bachata, salsa and Latin hustle; shows."},
+  {id:"stepssatur1219",title:"Steps Saturday Practica",start:"2026-12-19T15:00",end:"2026-12-19T17:00",venue:"stepsdance",tag:"Social",details:"3:00 PM - 5:00 PM. Price: $5."}
+],
+WEEKLY:[
+
+],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Zagreb: from the Salsa Squad Research sheet, Dec 11, 2026. Pins are placed from street addresses and may be off by a block.
+DATA["zagreb"]={
+AREAS:["Zagreb"],
+VENUES:{
+  belezabar:{name:"Beleza bar (Kvatrić)",type:"school",area:"Zagreb",addr:"Ulica Grge Tuškana 37, 10000 Zagreb",lat:45.816,lon:15.993,src:"site",seen:"2026-12-09",
+    about:"Bachata Inspire bachata classes and Ladies Latin solo classes, Monday to Thursday."},
+  vrtictresnjevk:{name:"Dječji vrtić Trešnjevka (hall)",type:"school",area:"Zagreb",addr:"Ulica Huga Badalića 24, 10000 Zagreb",lat:45.799,lon:15.951,src:"site",seen:"2026-12-09",
+    about:"Bachata Inspire classes on Monday and Wednesday."},
+  osmalesnica:{name:"OŠ Malešnica",type:"school",area:"Zagreb",addr:"Ulica Ante Topića Mimare 36, 10000 Zagreb",lat:45.807,lon:15.898,src:"site",seen:"2026-12-09",
+    about:"Bachata Inspire classes on Tuesday and Thursday."},
+  fitnessxxl:{name:"Fitness XXL 1 (Zagreb Fair)",type:"school",area:"Zagreb",addr:"Paviljon 25, Zagreb Fair (Avenija Dubrovnik 15), 10000 Zagreb",lat:45.777,lon:15.973,src:"site",seen:"2026-12-09",
+    about:"Ladies Latin solo classes in Novi Zagreb, Tuesday and Thursday."},
+  bandoleros:{name:"Bandoleros studio (Srednja dvorana)",type:"school",area:"Zagreb",addr:"Magazinska 9a, 10000 Zagreb",lat:45.8025,lon:15.95,src:"site",seen:"2026-12-09",
+    about:"Salsa on Tuesday, kizomba on Wednesday and bachata on Friday."},
+  banderillas:{name:"Plesna škola Banderillas",type:"school",area:"Zagreb",addr:"Ulica Pavla Šubića 20, 10000 Zagreb",lat:45.8148,lon:16.007,src:"site",seen:"2026-12-09",
+    about:"Salsa, bachata and kizomba school; Monday group class."},
+  hotelzonar:{name:"Hotel Zonar",type:"event",area:"Zagreb",addr:"Trg Krešimira Ćosića 9, 10000 Zagreb",lat:45.804,lon:15.96,src:"site",seen:"2026-12-09",
+    about:"Home of the Zagreb Bachata Festival (Nov 19-21, 2027)."}
+},
+EVENTS:[
+  {id:"zagrebbach1119",title:"Zagreb Bachata Festival",start:"2027-11-19",end:"2027-11-21",allDay:true,venue:"hotelzonar",tag:"Festival",details:"By Zagreb Bachata Festival (with MEGA.dance, Bachailando). Styles: Bachata. Price: Early bird full pass €120; party pass €65. Fri Nov 19 - Sun Nov 21, 2027."}
+],
+WEEKLY:[
+  {title:"Bachata Inspire at Beleza bar",days:[2, 4],time:"7:00 PM – 10:00 PM",venue:"belezabar",how:"weekly",kind:"Class",details:"7:00 PM - 10:00 PM (beginner 7, intermediate 8, beginner-intermediate 9). Styles: Bachata. Price: €65/month (8 hours); trial €20."},
+  {title:"Bachata Inspire in Trešnjevka",days:[1, 3],time:"8:00 PM – 10:00 PM",venue:"vrtictresnjevk",how:"weekly",kind:"Class",details:"8:00 PM - 10:00 PM (intermediate 8, Solo to Partner beginner 9). Styles: Bachata. Price: €65/month; trial €20."},
+  {title:"Bachata Inspire in Malešnica",days:[2, 4],time:"7:00 PM – 10:00 PM",venue:"osmalesnica",how:"weekly",kind:"Class",details:"7:00 PM - 10:00 PM. Styles: Bachata. Price: €65/month; trial €20."},
+  {title:"Ladies Latin at Beleza bar",days:[1, 3],time:"7:00 PM – 10:00 PM",venue:"belezabar",how:"weekly",kind:"Class",details:"7:00 PM - 10:00 PM (Strast 7, Plamen 8, intermediate 9). Styles: Salsa, Bachata, Other Latin. Price: €65/month; trial €20. Women-only solo Latin classes. Strast is salsa and bachata; Plamen is cha-cha, samba, kizomba and more."},
+  {title:"Ladies Latin in Novi Zagreb",days:[2, 4],time:"8:00 PM – 10:00 PM",venue:"fitnessxxl",how:"weekly",kind:"Class",details:"8:00 PM - 10:00 PM. Styles: Salsa, Bachata. Price: €65/month. Women-only."},
+  {title:"Bandoleros classes",days:[2, 3, 5],time:"7:00 PM – 10:00 PM",venue:"bandoleros",how:"weekly",kind:"Class",details:"7:00 PM - 10:00 PM (beginner 7:00-8:30, intermediate 8:30-10:00). By Udruga plesača Bandoleros. Styles: Salsa, Kizomba, Bachata. Price: Free 60-minute trial. Tuesday salsa, Wednesday kizomba, Friday bachata."},
+  {title:"Banderillas Monday class",days:[1],time:"8:00 PM – 9:30 PM",venue:"banderillas",how:"weekly",kind:"Class",details:"8:00 PM - 9:30 PM. Styles: Salsa, Bachata, Kizomba. Price: €45/month (€40 students and pensioners)."}
+],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Croatian coast: one-off festivals only for now. From the Salsa Squad Research sheet, Dec 11, 2026.
+DATA["croatia-coast"]={
+AREAS:["Rovinj", "Pula", "Tisno"],
+VENUES:{
+  tobaccofactory:{name:"Adris Old Tobacco Factory",type:"event",area:"Rovinj",addr:"Obala Vladimira Nazora 2, 52210 Rovinj",lat:45.077,lon:13.64,src:"site",seen:"2026-12-09",
+    about:"Main venue of the Croatian Summer Salsa Festival and the Summer Bachata Festival (June 2027)."},
+  domhrvatskih:{name:"Dom Hrvatskih branitelja",type:"event",area:"Pula",addr:"Leharova 1, 52100 Pula",lat:44.869,lon:13.848,src:"site",seen:"2026-12-09",
+    about:"Main venue of the Latina Istriana Festival (Aug 19-24, 2027); seaside socials at Jardin Garden."},
+  jazinebeach:{name:"Jazine Beach",type:"event",area:"Tisno",addr:"Put Jazine 318F, 22240 Tisno",lat:43.804,lon:15.629,src:"site",seen:"2026-12-09",
+    about:"El Sol Tisno Dance City festival (Sep 15-20, 2027)."}
+},
+EVENTS:[
+  {id:"summerbach0604",title:"Summer Bachata Festival",start:"2027-06-04",end:"2027-06-07",allDay:true,venue:"tobaccofactory",tag:"Festival",details:"Jun 4-7, 2027. By Salsa Adria Produkcije d.o.o.. Styles: Bachata. Price not posted. Venues: Villas Rubin Resort, Katarina Island and the Old Tobacco Factory."},
+  {id:"croatiansu0607",title:"Croatian Summer Salsa Festival",start:"2027-06-07",end:"2027-06-14",allDay:true,venue:"tobaccofactory",tag:"Festival",details:"Jun 7-14, 2027. By Salsa Adria Produkcije d.o.o.. Styles: Salsa, Bachata. Price not posted."},
+  {id:"latinaistr0819",title:"Latina Istriana Festival",start:"2027-08-19",end:"2027-08-24",allDay:true,venue:"domhrvatskih",tag:"Festival",details:"Aug 19-24, 2027. By Musicality d.o.o.. Styles: Salsa, Bachata, Kizomba. Price not posted. 23rd edition."},
+  {id:"elsoltisno0915",title:"El Sol Tisno Dance City",start:"2027-09-15",end:"2027-09-20",allDay:true,venue:"jazinebeach",tag:"Festival",details:"Sep 15-20, 2027. Styles: Salsa, Bachata, Kizomba, Other Latin. Price not posted. Lineup not announced yet."}
+],
+WEEKLY:[
+
+],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Prague: one-off events only for now. From the Salsa Squad Research sheet, Dec 11, 2026.
+DATA["prague"]={
+AREAS:["Prague"],
+VENUES:{
+  hanserestenoz:{name:"Taneční studio Hanser Estenoz",type:"school",area:"Prague",addr:"Londýnská 624/32, 120 00 Praha 2",lat:50.074,lon:14.432,src:"site",seen:"2026-12-04",
+    about:"Dance studio. Upcoming: Rumba guaguancó workshop (Dec 12)."}
+},
+EVENTS:[
+  {id:"rumbaguagu1212",title:"Rumba guaguancó workshop",start:"2026-12-12T11:00",venue:"hanserestenoz",tag:"Workshop",details:"11:00 AM. Styles: Other Latin. Price: 999 CZK (899.10 CZK for studio students). Workshop, max 15 people. End time not posted."}
+],
+WEEKLY:[
+
+],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Medellín: from the Salsa Squad Research sheet, Dec 11, 2026. Pins are placed from street addresses and may be off by a block.
+DATA["medellin"]={
+AREAS:["El Poblado"],
+VENUES:{
+  dancefree:{name:"DANCEFREE",type:"school",area:"El Poblado",addr:"Calle 10A #40-27, El Poblado, Medellín",lat:6.2085,lon:-75.569,src:"site",seen:"2026-12-11",
+    about:"Salsa and bachata classes Monday to Wednesday and socials Thursday to Saturday, two rooms. 18+ with ID, no partner needed."},
+  rumbaysalsa:{name:"Rumba y Salsa",type:"school",area:"El Poblado",addr:"Calle 10 #38-49, 2nd floor, El Poblado, Medellín",lat:6.2095,lon:-75.571,src:"site",seen:"2026-12-11",
+    about:"Free beginner class Monday to Friday at 5 PM."},
+  timbale:{name:"Timbalé",type:"school",area:"El Poblado",addr:"Carrera 47 #9 Sur-122, El Poblado, Medellín (3rd floor, Colegio San José de Las Vegas preschool)",lat:6.1975,lon:-75.577,src:"site",seen:"2026-12-11",
+    about:"Lunes Casa Abierta: open house every Monday at 7 PM."}
+},
+EVENTS:[
+
+],
+WEEKLY:[
+  {title:"DANCEFREE salsa class",days:[1, 3],time:"8:00 PM – 10:30 PM",venue:"dancefree",how:"weekly",kind:"Class",details:"8:00 PM - 9:30 PM class; 9:30 PM - 10:30 PM practice (doors 7:45 PM). Styles: Salsa. Price: 20.000 COP; free with membership. Three levels; 18+ with ID, no partner needed."},
+  {title:"DANCEFREE bachata class",days:[2],time:"8:00 PM – 10:30 PM",venue:"dancefree",how:"weekly",kind:"Class",off:["2026-12-22"],details:"8:00 PM - 9:30 PM class; 9:30 PM - 10:30 PM practice (doors 7:45 PM). Styles: Bachata. Price: 20.000 COP; free with membership. Three levels; 18+. No class Dec 22."},
+  {title:"Rumba y Salsa free beginner class",days:[1, 2, 3, 4, 5],time:"5:00 PM",venue:"rumbaysalsa",how:"weekly",kind:"Class",details:"5:00 PM. Styles: Salsa, Bachata. Price: Free. End time not posted."},
+  {title:"DANCEFREE social",days:[4, 5, 6],time:"8:15 PM – 2:00 AM",venue:"dancefree",how:"weekly",kind:"Class + social",off:["2026-12-24"],details:"Classes 8:15-9:30 PM; social 9:30 PM - 12:00 AM Thu, 9:30 PM - 2:00 AM Fri-Sat. Styles: Salsa, Bachata. Price: 17.000 COP; 7.000 COP before 7:30 PM; free with membership. Two rooms, salsa and bachata. Ends 12 AM on Thursday, 2 AM Friday and Saturday. 18+. No social Dec 24."},
+  {title:"Timbalé Lunes Casa Abierta",days:[1],time:"7:00 PM",venue:"timbale",how:"weekly",kind:"Social",details:"7:00 PM. Styles: Salsa, Bachata. Price: Voluntary contribution for newcomers; free for students. End time not posted."}
+],
+UNMAPPED_SCHOOLS:[],
+DJS:[]};
+// Cali: one-off events only for now. From the Salsa Squad Research sheet, Dec 11, 2026.
+DATA["cali"]={
+AREAS:["Cali"],
+VENUES:{
+  salsodromo:{name:"Salsódromo (Calle 5 parade route)",type:"event",area:"Cali",addr:"Calle 5 between Carreras 24 and 36, Cali",lat:3.4296,lon:-76.541,src:"site",seen:"2026-12-11",
+    about:"Salsódromo parade on Dec 25; stadium show at Estadio Olímpico Pascual Guerrero."}
+},
+EVENTS:[
+  {id:"salsodromo1225",title:"Salsódromo (Feria de Cali)",start:"2026-12-25T14:00",end:"2026-12-25T22:00",venue:"salsodromo",tag:"Festival",details:"Parade 2:00-6:00 PM; stadium show 7:00-10:00 PM. By Alcaldía de Cali. Styles: Salsa. Salsa schools’ parade, for watching, not a social. Stadium show ticket price not posted. Price: Parade free; stadium show ticketed."}
+],
+WEEKLY:[
+
+],
 UNMAPPED_SCHOOLS:[],
 DJS:[]};
 const RG=id=>REGIONS.find(r=>r.id===id);
