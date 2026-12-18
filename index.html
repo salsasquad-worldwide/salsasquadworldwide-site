@@ -1943,12 +1943,26 @@ for(const id in PEOPLE1){const d=DATA[id],x=PEOPLE1[id];if(!d)continue;
   d.DJS=(d.DJS||[]).concat(x.djs||[]);
   d.INSTRUCTORS=(d.INSTRUCTORS||[]).concat(x.instructors||[]);
 }
+// Dec 18, 2026: São Paulo, Brazil (Verified sheet rows). Nothing removed. Supports publicNote on venues and weekly nights.
+const RF5={"newCountries": [{"id": "brazil", "name": "Brazil", "code": "BR"}], "newRegions": [{"id": "sao-paulo", "country": "brazil", "name": "São Paulo", "group": "Brazil", "towns": "São Paulo", "lat": -23.55, "lon": -46.64, "live": true, "bounds": [[-24.05, -47.14], [-23.05, -46.14]], "view": [[-23.575, -46.675], [-23.48, -46.62]], "tiles": true, "minZoom": 9, "foot": "From the Salsa Squad Research sheet; every listing checked on the organizer’s or venue’s own page (Dec 2026). Pins are approximate, so use Directions. Confirm with the organizer before you go. Map data © OpenStreetMap contributors."}], "newAreas": {"sao-paulo": ["Bela Vista (Bixiga)", "Consolação", "Imirim"]}, "regions": {"sao-paulo": {"venues": {"velhopietro": {"name": "Velho Pietro Centro Latino", "type": "night", "area": "Bela Vista (Bixiga)", "addr": "Rua Treze de Maio 192, Bela Vista, São Paulo", "lat": -23.56, "lon": -46.645, "src": "site", "seen": "2026-12-18", "about": "Styles: Salsa, Bachata, Merengue. Latin club in Bixiga with a Saturday Noche Latina.", "ig": "velhopietro", "web": "https://velhopietro.com", "note": "Pin is approximate; use Directions for the exact spot."}, "funilariabixi": {"name": "Funilaria Bixiga", "type": "night", "area": "Bela Vista (Bixiga)", "addr": "Rua Rui Barbosa 572, Bela Vista, São Paulo", "lat": -23.5612, "lon": -46.6472, "src": "site", "seen": "2026-12-18", "about": "Styles: Salsa. Home of Quimbará Quarta Latina on Wednesdays, with a live Cuban band, DJs and a dance class.", "note": "Pin is approximate; use Directions for the exact spot."}, "solumescola": {"name": "Solum Escola de Dança", "type": "school", "area": "Consolação", "addr": "Rua da Consolação 1741, Consolação, São Paulo 01301-100", "lat": -23.5555, "lon": -46.661, "src": "site", "seen": "2026-12-18", "about": "Styles: Zouk. Dance school with a Thursday intermediate zouk class.", "web": "https://solum.com.br", "note": "Pin is approximate; use Directions for the exact spot."}, "interacto": {"name": "Interacto Academia de Dança", "type": "school", "area": "Imirim", "addr": "Avenida Imirim 1957, Imirim, São Paulo 02465-200", "lat": -23.4925, "lon": -46.644, "src": "site", "seen": "2026-12-18", "about": "Styles: Bachata, Salsa, Zouk. Dance school with Wednesday evening classes.", "web": "https://interactodancas.com.br", "note": "Pin is approximate; use Directions for the exact spot."}}, "addWeekly": [{"title": "Noche Latina at Velho Pietro (Saturday)", "days": [6], "time": "10:00 PM – 5:00 AM", "venue": "velhopietro", "how": "weekly", "kind": "Latin night", "details": "10:00 PM - 5:00 AM. By Velho Pietro. Styles: Salsa, Bachata, Merengue. Price: women free until midnight; R$20 on the guest list, R$30 at the door."}, {"title": "Quimbará Quarta Latina (Wednesday)", "days": [3], "time": "From 10:00 PM", "venue": "funilariabixi", "how": "weekly", "kind": "Latin night", "details": "From 10:00 PM. Live Cuban band Quimbará, DJs and a dance class by Bárbara Rodrigues and Kleire Tavares. Styles: Salsa. Price: first 50 people free, then R$20 at the door or R$15 in advance. Check their Instagram for the January restart date."}, {"title": "Solum zouk class (Thursday)", "days": [4], "time": "8:10 PM – 9:10 PM", "venue": "solumescola", "how": "weekly", "kind": "Class", "details": "8:10 - 9:10 PM, intermediate level. By Solum Escola de Dança. Styles: Zouk."}, {"title": "Interacto bachata, salsa and zouk class (Wednesday)", "days": [3], "time": "7:30 PM", "venue": "interacto", "how": "weekly", "kind": "Class", "details": "From 7:30 PM. By Interacto Academia de Dança. Styles: Bachata, Salsa, Zouk."}], "unmapped": []}}};
+RF5.newCountries.forEach(c=>{if(!COUNTRIES.some(x=>x.id===c.id))COUNTRIES.push(c)});
+RF5.newRegions.forEach(n=>{const r=REGIONS.find(x=>x.id===n.id);if(r)Object.assign(r,n);else REGIONS.push(n)});
+for(const id in RF5.newAreas)if(!DATA[id])DATA[id]={AREAS:RF5.newAreas[id].slice(),VENUES:{},EVENTS:[],WEEKLY:[],UNMAPPED_SCHOOLS:[],DJS:[]};
+for(const id in RF5.regions){const d=DATA[id],x=RF5.regions[id];if(!d)continue;
+  Object.assign(d.VENUES,x.venues||{});
+  for(const k in (x.venueUpdates||{}))if(d.VENUES[k])Object.assign(d.VENUES[k],x.venueUpdates[k]);
+  for(const [v,t,u] of (x.weeklyUpdates||[]))d.WEEKLY.filter(w=>w.venue===v&&w.title===t).forEach(w=>Object.assign(w,u));
+  d.WEEKLY=d.WEEKLY.concat(x.addWeekly||[]);
+  d.UNMAPPED_SCHOOLS=d.UNMAPPED_SCHOOLS.concat(x.unmapped||[]);
+  for(const v of Object.values(d.VENUES))if(!d.AREAS.includes(v.area))d.AREAS.push(v.area);
+}
 })();
 
 // ---------- shared helpers ----------
 const DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DOWL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const MONL=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const pubNote=n=>n?String(n).replace(/https?:\/\/\S+|www\.\S+/gi,"").replace(/\s+/g," ").trim():"";
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const parse=s=>{const [d,t]=s.split("T");const [y,m,dd]=d.split("-").map(Number);const [h,mi]=(t||"0:0").split(":").map(Number);return new Date(y,m-1,dd,h,mi)};
 const day0=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
@@ -2175,7 +2189,7 @@ $("list").addEventListener("click",e=>{const r=e.target.closest(".row");if(r)ope
 const sheet=$("sheet");
 function openSheet(id,scroll){
   const v=D&&D.VENUES[id];if(!v)return;const t=TYPE[v.type];
-  const wk=D.WEEKLY.filter(x=>x.venue===id).map(x=>`<div><b>${esc(x.title)}</b><span>${x.days.map(d=>DOW[d]).join(" & ")} · ${esc(x.time)}${howTxt[x.how]}<br>${esc(x.details)}</span></div>`);
+  const wk=D.WEEKLY.filter(x=>x.venue===id).map(x=>`<div><b>${esc(x.title)}</b><span>${x.days.map(d=>DOW[d]).join(" & ")} · ${esc(x.time)}${howTxt[x.how]}<br>${esc(x.details)}${pubNote(x.publicNote)?`<br><em>${esc(pubNote(x.publicNote))}</em>`:""}</span></div>`);
   const sp=upcoming.filter(e=>e.venue===id).map(e=>`<div class="sp"><b>${esc(e.title)}</b><span>${esc(when(e))}<br>${esc(e.details)}</span></div>`);
   const q=encodeURIComponent(v.name+", "+v.addr);
   $("s-body").innerHTML=`
@@ -2184,6 +2198,7 @@ function openSheet(id,scroll){
     <p class="addr">${esc(v.addr)}</p>
     ${v.seen?`<p class="hint" style="margin:-4px 0 10px">${esc(seenTxt(v))}</p>`:""}
     ${v.src==="check"?`<div class="warnbox">Confirm: ${esc(v.note||"Location not confirmed.")}</div>`:""}
+    ${pubNote(v.publicNote)?`<div class="warnbox">${esc(pubNote(v.publicNote))}</div>`:""}
     <p class="about">${esc(v.about)}</p>
     ${sp.length||wk.length?`<div class="on">${sp.join("")}${wk.join("")}</div>`:""}
     <div class="actions">
