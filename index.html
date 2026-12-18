@@ -1916,6 +1916,12 @@ for(const id in RF2){const d=DATA[id],x=RF2[id];if(!d)continue;
   d.EVENTS.sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0);
   for(const v of Object.values(d.VENUES))if(!d.AREAS.includes(v.area))d.AREAS.push(v.area);
 }
+const RF3={"miami":{"venues":{"misalsacarreta":{"name":"Mi Salsa Dance Studio at La Carreta Hialeah","type":"school","area":"Doral & West","addr":"Salón Tropical, La Carreta Hialeah, 5350 W 16th Ave, Hialeah, FL 33012","lat":25.87091,"lon":-80.31557,"src":"site","seen":"2026-12-17","about":"Styles: Salsa.","ig":"mi.salsa"}},"addWeekly":[{"title":"Mi Salsa Dance Studio classes","days":[1,3],"time":"8:00 PM – 10:00 PM","venue":"misalsacarreta","how":"weekly","kind":"Class","details":"8:00 PM - 10:00 PM. By Mi Salsa Dance Studio. Styles: Salsa."}]},"houston":{"venues":{"barboheme":{"name":"Bar Boheme","type":"night","area":"Houston","addr":"307 Fairview St, Houston, TX 77006","lat":29.74799,"lon":-95.38606,"src":"site","seen":"2026-12-17","about":"Styles: Salsa, Other Latin.","web":"https://www.barboheme.com/"}},"addWeekly":[{"title":"Latin Nights with Grupo Kache","days":[5],"time":"9:00 PM – 2:00 AM","venue":"barboheme","how":"weekly","kind":"Latin night","details":"9:00 PM - 2:00 AM. Live band Grupo Kache. Styles: Salsa, Other Latin."}]}};
+for(const id in RF3){const d=DATA[id],x=RF3[id];if(!d)continue;
+  Object.assign(d.VENUES,x.venues||{});
+  d.WEEKLY=d.WEEKLY.concat(x.addWeekly||[]);
+  for(const v of Object.values(d.VENUES))if(!d.AREAS.includes(v.area))d.AREAS.push(v.area);
+}
 })();
 
 // ---------- shared helpers ----------
