@@ -359,6 +359,10 @@ body.split #map{height:min(78vh,820px)}
 
         <h2 class="sec-h">DJs &amp; bands</h2>
         <div class="list" id="djs"></div>
+
+        <h2 class="sec-h" id="inst-h">Instructors &amp; private lessons</h2>
+        <div class="list" id="instructors"></div>
+        <p class="hint" id="people-note"></p>
       </div>
 
       <p class="foot" id="a-foot"></p>
@@ -1922,6 +1926,11 @@ for(const id in RF3){const d=DATA[id],x=RF3[id];if(!d)continue;
   d.WEEKLY=d.WEEKLY.concat(x.addWeekly||[]);
   for(const v of Object.values(d.VENUES))if(!d.AREAS.includes(v.area))d.AREAS.push(v.area);
 }
+const RF4={"cali":{"djs":[{"name":"Leo Muñoz (Salsa en Vinilos)","ig":"leovinilo","plays":"Salsa DJ, plays vinyl"},{"name":"Cadencia","ig":"cadenciaorquesta","plays":"Salsa band from Cali, takes bookings"},{"name":"Danfel DJ","ig":"danfeldj","plays":"Salsa DJ, interactive rumba, plays Salsa en el Boulevard del Río"}],"instructors":[]},"tampa-bay":{"djs":[],"instructors":[{"name":"Isaac Hawkins","ig":"i.dance.good","about":"Dance instructor, salsa and bachata social dancer"},{"name":"Denisse Cambria","ig":"denissecambria","about":"Professional salsa dancer, director of Iroko Dance Academy"}]},"west-palm-beach":{"djs":[],"instructors":[{"name":"Tasha Rodriguez","ig":"tasha.rodriguez_dancer","about":"Instructor and choreographer, founder of Rhythms Dance Studio"}]},"dallas":{"djs":[],"instructors":[{"name":"De’Jon Polanski (Tropik Vybe)","ig":"dejonpolanski_tropikvybe","about":"Salsa instructor, classes and online lessons"}]},"medellin":{"djs":[{"name":"DJ Chino Gómez","ig":"chinogomez.dj","plays":"Salsa DJ with animation and percussion, takes bookings"}],"instructors":[{"name":"Leydi Calle","ig":"leydicallebachata","about":"Bachata teacher, private lessons and workshops","private":true},{"name":"Brando Fares","ig":"brandofaresdancer","about":"Salsa and bachata instructor and choreographer"}]},"miami":{"djs":[{"name":"DJ Celso El 24/7","ig":"djcelsoel247","plays":"Resident salsa DJ at El Maní Salsa; weddings and private events"}],"instructors":[]},"mexico-city":{"djs":[{"name":"DJ Rayo México","ig":"djrayo_mexico","plays":"Bachata DJ and playlist curator"}],"instructors":[]},"barcelona":{"djs":[],"instructors":[{"name":"Laura Bachata","ig":"laura__bachata","about":"Sensual bachata teacher: couples, lady style and private lessons","private":true}]},"bogota":{"djs":[],"instructors":[{"name":"Luis & Camila","ig":"luisycamila.bachata","about":"Bachata teachers and choreographers (couple)"}]},"madrid":{"djs":[],"instructors":[{"name":"Saúl y Nuri","ig":"saulynuri.bachazouk","about":"Bachazouk instructors (couple)"},{"name":"Mateo Fuentes","ig":"mateofuentesbachata","about":"Traditional Dominican bachata, teaches Tuesdays at Escuela La Malanga"},{"name":"Jose y Layla","ig":"joseylaylabachata","about":"Sensual bachata teachers, run Revels Dance Studio"}]},"copenhagen":{"djs":[{"name":"DJ VJ (Danzaholic)","ig":"vj_danzaholic","plays":"Bachata DJ and certified instructor"}],"instructors":[{"name":"Benjamin & Sara","ig":"benjaminysara_bachata","about":"Bachata instructors (couple)"}]},"paris":{"djs":[],"instructors":[{"name":"Diger & Marie","ig":"digermarie.bachata","about":"Official bachata sensual instructors, Sweet Bachata studio"}]},"tokyo":{"djs":[],"instructors":[{"name":"Karin La Japonesa","ig":"karin_bachata","about":"Bachata instructor, lessons by DM (also Yokohama and Numazu)"},{"name":"Misaki","ig":"salsamisaki","about":"Salsa dancer, lessons"}]},"melbourne":{"djs":[{"name":"DJ Ramzy","ig":"djramzy8","plays":"International bachata DJ, Melbourne Bachata Festival director"}],"instructors":[]},"berlin":{"djs":[],"instructors":[{"name":"Vassil","ig":"vassil.dancer","about":"Salsa instructor, German salsa champion"}]},"atlanta":{"djs":[],"instructors":[{"name":"Fuquan & Candace (Fuego y Hielo)","ig":"fuegoyhielodance","about":"Salsa and bachata classes and private lessons","private":true}]},"new-york":{"djs":[],"instructors":[{"name":"Yesica (NYC salsa coach)","ig":"dancewithyessie","about":"Salsa coach"}]},"houston":{"djs":[],"instructors":[{"name":"@jasmingissell","ig":"jasmingissell","about":"Bachata instructor"}]}};
+for(const id in RF4){const d=DATA[id],x=RF4[id];if(!d)continue;
+  d.DJS=(d.DJS||[]).concat(x.djs||[]);
+  d.INSTRUCTORS=(d.INSTRUCTORS||[]).concat(x.instructors||[]);
+}
 })();
 
 // ---------- shared helpers ----------
@@ -2053,7 +2062,11 @@ function enterRegion(r){
   filter="all";area="";document.querySelectorAll(".chip[data-f]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.f==="all"));
   areaSel.innerHTML=`<option value="">All neighborhoods</option>`+D.AREAS.map(a=>`<option value="${esc(a)}">${esc(a)}</option>`).join("");
   $("unmapped").innerHTML=D.UNMAPPED_SCHOOLS.map(s=>`<div class="plain"><b>${esc(s.name)}</b><small>${esc(s.about)}${s.ig?` <a class="ig" href="https://www.instagram.com/${s.ig}/" target="_blank" rel="noopener">@${esc(s.ig)}</a>`:""}</small></div>`).join("");
-  $("djs").innerHTML=D.DJS.map(d=>`<div class="plain"><b>${esc(d.name)}</b><small>${esc(d.plays)}${d.ig?` <a class="ig" href="https://www.instagram.com/${d.ig}/" target="_blank" rel="noopener">@${esc(d.ig)}</a>`:""}</small></div>`).join("");
+  $("djs").innerHTML=(D.DJS||[]).map(d=>`<div class="plain"><b>${esc(d.name)}</b><small>${esc(d.plays)}${d.ig?` <a class="ig" href="https://www.instagram.com/${d.ig}/" target="_blank" rel="noopener">@${esc(d.ig)}</a>`:""}</small></div>`).join("");
+  const INS=D.INSTRUCTORS||[];$("inst-h").hidden=$("instructors").hidden=!INS.length;
+  $("instructors").innerHTML=INS.map(t=>`<div class="plain"><b>${esc(t.name)}</b><small>${t.private?"Private lessons. ":""}${esc(t.about)}${t.ig?` <a class="ig" href="https://www.instagram.com/${t.ig}/" target="_blank" rel="noopener">@${esc(t.ig)}</a>`:""}</small></div>`).join("");
+  $("people-note").hidden=!((D.DJS||[]).length||INS.length);
+  $("people-note").innerHTML=`DJs and instructors are listed from their own public Instagram profiles. Want your listing changed or removed? Email <b>${esc(CONTACT.email)}</b>${CONTACT.ig?` or DM <b>@${esc(CONTACT.ig)}</b> on Instagram`:""} and we’ll take it down.`;
   if(map){map.remove();map=null}mapFitted=false;render(false);
 }
 
